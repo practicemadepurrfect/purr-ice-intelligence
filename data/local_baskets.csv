@@ -1,0 +1,522 @@
+site_label,pet,practice,pid,miles,group,url,is_client,total,booster,kennel_cough,consult,nail_clip,prescription,dental_third
+South Moor Vets - Kingsbridge,Dog (10-25kg),South Moor Vets,client,0,Your practice,,1,383.67,75.0,52.5,60.0,28.5,21.0,146.67
+South Moor Vets - Kingsbridge,Cat,South Moor Vets,client,0,Your practice,,1,338.17,82.0,,60.0,28.5,21.0,146.67
+South Moor Vets - Modbury,Dog (10-25kg),South Moor Vets,client,0,Your practice,,1,383.67,75.0,52.5,60.0,28.5,21.0,146.67
+South Moor Vets - Modbury,Cat,South Moor Vets,client,0,Your practice,,1,338.17,82.0,,60.0,28.5,21.0,146.67
+South Moor Vets - Ivybridge,Dog (10-25kg),South Moor Vets,client,0,Your practice,,1,383.67,75.0,52.5,60.0,28.5,21.0,146.67
+South Moor Vets - Ivybridge,Cat,South Moor Vets,client,0,Your practice,,1,338.17,82.0,,60.0,28.5,21.0,146.67
+South Moor Vets - Dartington,Dog (10-25kg),South Moor Vets,client,0,Your practice,,1,383.67,75.0,52.5,60.0,28.5,21.0,146.67
+South Moor Vets - Dartington,Cat,South Moor Vets,client,0,Your practice,,1,338.17,82.0,,60.0,28.5,21.0,146.67
+South Moor Vets - Saltash (opening),Dog (10-25kg),South Moor Vets,client,0,Your practice,,1,383.67,75.0,52.5,60.0,28.5,21.0,146.67
+South Moor Vets - Saltash (opening),Cat,South Moor Vets,client,0,Your practice,,1,338.17,82.0,,60.0,28.5,21.0,146.67
+Stellar Vets - Littlehampton,Dog (10-25kg),Stellar Vets,client,0,Your practice,,1,497.87,93.15,58.0,70.49,33.99,21.0,221.24
+Stellar Vets - Littlehampton,Cat,Stellar Vets,client,0,Your practice,,1,431.83,93.15,,70.49,33.99,21.0,213.2
+Fauna Vets - Northwood,Dog (10-25kg),Fauna Vets,client,0,Your practice,,1,431.0,84.5,75.0,67.5,33.0,21.0,150.0
+Fauna Vets - Northwood,Cat,Fauna Vets,client,0,Your practice,,1,356.0,84.5,,67.5,33.0,21.0,150.0
+Huntsbridge Vets - Huntingdon,Dog (10-25kg),Huntsbridge Vets,client,0,Your practice,,1,368.33,75.0,70.0,60.0,15.0,20.0,128.33
+Huntsbridge Vets - Huntingdon,Cat,Huntsbridge Vets,client,0,Your practice,,1,260.0,70.0,,60.0,15.0,20.0,95.0
+Saltburn Vets - Saltburn,Dog (10-25kg),Clevedale Veterinary Practice – Guisborough Veterinary Surgery,p5,4.7,VetPartners,https://www.clevedalevets.co.uk/prices,0,328.1,58.0,44.6,52.5,22.0,21.0,130.0
+Saltburn Vets - Saltburn,Cat,Clevedale Veterinary Practice – Guisborough Veterinary Surgery,p5,4.7,VetPartners,https://www.clevedalevets.co.uk/prices,0,251.6,62.5,,52.5,22.0,21.0,93.6
+Saltburn Vets - Saltburn,Dog (10-25kg),Clevedale Veterinary Practice Upleatham Veterinary Surgery,p1,2.1,VetPartners,https://www.clevedalevets.co.uk/prices,0,328.1,58.0,44.6,52.5,22.0,21.0,130.0
+Saltburn Vets - Saltburn,Cat,Clevedale Veterinary Practice Upleatham Veterinary Surgery,p1,2.1,VetPartners,https://www.clevedalevets.co.uk/prices,0,251.6,62.5,,52.5,22.0,21.0,93.6
+Saltburn Vets - Saltburn,Dog (10-25kg),Marske Veterinary Centre,p2,2.2,CVS,https://www.cvsvets.com/yorkshire-and-humber/marske-veterinary-centre/pricing,0,471.63,84.0,60.0,67.0,30.0,27.0,203.63
+Saltburn Vets - Saltburn,Cat,Marske Veterinary Centre,p2,2.2,CVS,https://www.cvsvets.com/yorkshire-and-humber/marske-veterinary-centre/pricing,0,372.36,84.0,,67.0,30.0,27.0,164.36
+Saltburn Vets - Saltburn,Dog (10-25kg),White Cross Vets - Redcar,p4,4.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-redcar/prices,0,410.0,63.0,63.0,55.0,33.0,31.0,165.0
+Saltburn Vets - Saltburn,Cat,White Cross Vets - Redcar,p4,4.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-redcar/prices,0,347.0,63.0,,55.0,33.0,31.0,165.0
+Saltburn Vets - Saltburn,Dog (10-25kg),Wilton House Vets - Guisborough,p3,4.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/wilton-house-vets-guisborough/prices,0,380.0,63.0,53.0,59.0,30.0,30.0,145.0
+Saltburn Vets - Saltburn,Cat,Wilton House Vets - Guisborough,p3,4.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/wilton-house-vets-guisborough/prices,0,327.0,63.0,,59.0,30.0,30.0,145.0
+Heath Vets - Burgess Hill,Dog (10-25kg),Mid Sussex Veterinary Clinic Mid Sussex Veterinary Clinic,p12,2.3,VetPartners,https://www.midsussexvets.co.uk/prices,0,358.92,62.7,50.2,59.53,30.0,20.4,136.09
+Heath Vets - Burgess Hill,Cat,Mid Sussex Veterinary Clinic Mid Sussex Veterinary Clinic,p12,2.3,VetPartners,https://www.midsussexvets.co.uk/prices,0,291.93,69.44,,59.53,30.0,20.4,112.56
+Heath Vets - Burgess Hill,Dog (10-25kg),Ark Veterinary Centre - Burgess Hill,p9,0.2,CVS,https://www.cvsvets.com/south-east/ark-veterinary-centre-burgess-hill/pricing,0,461.63,81.0,54.0,66.0,30.0,27.0,203.63
+Heath Vets - Burgess Hill,Cat,Ark Veterinary Centre - Burgess Hill,p9,0.2,CVS,https://www.cvsvets.com/south-east/ark-veterinary-centre-burgess-hill/pricing,0,368.36,81.0,,66.0,30.0,27.0,164.36
+Heath Vets - Burgess Hill,Dog (10-25kg),Cootes Vets - Burgess Hill,p10,0.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/cootes-vets-burgess-hill/prices,0,502.67,75.0,67.0,63.0,33.0,33.0,231.67
+Heath Vets - Burgess Hill,Cat,Cootes Vets - Burgess Hill,p10,0.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/cootes-vets-burgess-hill/prices,0,435.67,75.0,,63.0,33.0,33.0,231.67
+Taylor Vets - Brackley Market Place,Dog (10-25kg),Banbury Vets for Pets,p50,8.8,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-banbury/,0,345.73,68.0,57.0,62.0,21.0,21.4,116.33
+Taylor Vets - Brackley Market Place,Cat,Banbury Vets for Pets,p50,8.8,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-banbury/,0,290.73,70.0,,62.0,21.0,21.4,116.33
+Taylor Vets - Brackley Market Place,Dog (10-25kg),Bicester Vets for Pets,p49,8.6,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-bicester/,0,345.73,68.0,57.0,62.0,21.0,21.4,116.33
+Taylor Vets - Brackley Market Place,Cat,Bicester Vets for Pets,p49,8.6,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-bicester/,0,290.73,70.0,,62.0,21.0,21.4,116.33
+Taylor Vets - Brackley Market Place,Dog (10-25kg),Croft Vets - Brackley,p40,0.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/croft-vets-brackley/prices,0,424.0,70.0,57.0,67.0,33.0,32.0,165.0
+Taylor Vets - Brackley Market Place,Cat,Croft Vets - Brackley,p40,0.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/croft-vets-brackley/prices,0,367.0,70.0,,67.0,33.0,32.0,165.0
+Taylor Vets - Brackley Market Place,Dog (10-25kg),Hart Vet Hospital Bicester,p47,8.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/hart-vet-hospital-bicester/prices,0,499.33,85.0,73.0,69.0,35.0,34.0,203.33
+Taylor Vets - Brackley Market Place,Cat,Hart Vet Hospital Bicester,p47,8.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/hart-vet-hospital-bicester/prices,0,426.33,85.0,,69.0,35.0,34.0,203.33
+Taylor Vets - Brackley Market Place,Dog (10-25kg),Hawthorne Lodge Vets - Banbury,p48,8.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/hawthorne-lodge-vets-banbury/prices,0,470.23,70.0,53.0,67.0,43.0,33.9,203.33
+Taylor Vets - Brackley Market Place,Cat,Hawthorne Lodge Vets - Banbury,p48,8.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/hawthorne-lodge-vets-banbury/prices,0,417.23,70.0,,67.0,43.0,33.9,203.33
+Taylor Vets - Brackley Market Place,Dog (10-25kg),Mansion Hill Vets - Banbury,p41,5.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/mansion-hill-vets-banbury/prices,0,401.0,67.0,63.0,63.0,30.0,33.0,145.0
+Taylor Vets - Brackley Market Place,Cat,Mansion Hill Vets - Banbury,p41,5.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/mansion-hill-vets-banbury/prices,0,338.0,67.0,,63.0,30.0,33.0,145.0
+Taylor Vets - Brackley Market Place,Dog (10-25kg),The Vet Centre Maids Moreton,p45,7.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-vet-centre-maids-moreton/prices,0,442.0,75.0,67.0,67.0,33.0,35.0,165.0
+Taylor Vets - Brackley Market Place,Cat,The Vet Centre Maids Moreton,p45,7.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-vet-centre-maids-moreton/prices,0,375.0,75.0,,67.0,33.0,35.0,165.0
+Taylor Vets - Middleton Cheney,Dog (10-25kg),Banbury Vets for Pets,p50,3.6,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-banbury/,0,345.73,68.0,57.0,62.0,21.0,21.4,116.33
+Taylor Vets - Middleton Cheney,Cat,Banbury Vets for Pets,p50,3.6,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-banbury/,0,290.73,70.0,,62.0,21.0,21.4,116.33
+Taylor Vets - Middleton Cheney,Dog (10-25kg),Hawthorne Lodge Vets - Banbury,p48,3.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/hawthorne-lodge-vets-banbury/prices,0,470.23,70.0,53.0,67.0,43.0,33.9,203.33
+Taylor Vets - Middleton Cheney,Cat,Hawthorne Lodge Vets - Banbury,p48,3.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/hawthorne-lodge-vets-banbury/prices,0,417.23,70.0,,67.0,43.0,33.9,203.33
+Taylor Vets - Middleton Cheney,Dog (10-25kg),Mansion Hill Vets - Banbury,p41,0.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/mansion-hill-vets-banbury/prices,0,401.0,67.0,63.0,63.0,30.0,33.0,145.0
+Taylor Vets - Middleton Cheney,Cat,Mansion Hill Vets - Banbury,p41,0.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/mansion-hill-vets-banbury/prices,0,338.0,67.0,,63.0,30.0,33.0,145.0
+Taylor Vets - Towcester,Dog (10-25kg),Northampton Sixfields Vets for Pets,p58,7.3,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-northampton-sixfields/,0,346.67,73.0,53.0,69.0,23.0,27.0,101.67
+Taylor Vets - Towcester,Cat,Northampton Sixfields Vets for Pets,p58,7.3,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-northampton-sixfields/,0,291.0,74.0,,69.0,23.0,27.0,98.0
+Taylor Vets - Towcester,Cat,Northampton Vets for Pets Hospital,p60,7.6,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-northampton/vetsforpets-northampton/,0,339.73,80.0,,75.0,30.0,21.4,133.33
+Taylor Vets - Towcester,Dog (10-25kg),Northlands Veterinary Hospital Northampton,p63,9.0,VetPartners,https://www.northlands-vets.co.uk/prices,0,411.41,63.0,60.0,65.0,20.0,40.0,163.41
+Taylor Vets - Towcester,Cat,Northlands Veterinary Hospital Northampton,p63,9.0,VetPartners,https://www.northlands-vets.co.uk/prices,0,318.67,60.0,,65.0,20.0,40.0,133.67
+Taylor Vets - Towcester,Dog (10-25kg),Northlands Veterinary Hospital Cat and Rabbit Clinic,p59,7.4,VetPartners,https://www.northlands-vets.co.uk/prices,0,411.41,63.0,60.0,65.0,20.0,40.0,163.41
+Taylor Vets - Towcester,Cat,Northlands Veterinary Hospital Cat and Rabbit Clinic,p59,7.4,VetPartners,https://www.northlands-vets.co.uk/prices,0,318.67,60.0,,65.0,20.0,40.0,133.67
+Taylor Vets - Towcester,Dog (10-25kg),The Vet Centre Maids Moreton,p45,8.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-vet-centre-maids-moreton/prices,0,442.0,75.0,67.0,67.0,33.0,35.0,165.0
+Taylor Vets - Towcester,Cat,The Vet Centre Maids Moreton,p45,8.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-vet-centre-maids-moreton/prices,0,375.0,75.0,,67.0,33.0,35.0,165.0
+Taylor Vets - Towcester,Dog (10-25kg),Abington Park Vets - Abington,p64,9.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/abington-park-vets-abington/prices,0,416.0,75.0,55.0,69.0,40.0,32.0,145.0
+Taylor Vets - Towcester,Cat,Abington Park Vets - Abington,p64,9.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/abington-park-vets-abington/prices,0,361.0,75.0,,69.0,40.0,32.0,145.0
+Taylor Vets - Towcester,Dog (10-25kg),Rhodes Vets - Far Cotton,p57,7.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/rhodes-vets-far-cotton/prices,0,473.33,75.0,63.0,69.0,35.0,28.0,203.33
+Taylor Vets - Towcester,Cat,Rhodes Vets - Far Cotton,p57,7.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/rhodes-vets-far-cotton/prices,0,410.33,75.0,,69.0,35.0,28.0,203.33
+Taylor Vets - Towcester,Dog (10-25kg),Rhodes Vets - Kingsthorpe,p62,9.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/rhodes-vets-kingsthorpe/prices,0,473.33,75.0,63.0,69.0,35.0,28.0,203.33
+Taylor Vets - Towcester,Cat,Rhodes Vets - Kingsthorpe,p62,9.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/rhodes-vets-kingsthorpe/prices,0,410.33,75.0,,69.0,35.0,28.0,203.33
+Taylor Vets - Towcester,Dog (10-25kg),The Vet Centre Potterspury,p55,6.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-vet-centre-potterspury/prices,0,442.0,75.0,67.0,67.0,33.0,35.0,165.0
+Taylor Vets - Towcester,Cat,The Vet Centre Potterspury,p55,6.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-vet-centre-potterspury/prices,0,375.0,75.0,,67.0,33.0,35.0,165.0
+Cherry Blossom Vets - Belfast,Dog (10-25kg),Gortlands Veterinary Clinic – Gortlands Veterinary Clinic,p70,1.9,VetPartners,https://www.gortlandsvets.com/prices,0,294.33,48.0,43.0,43.0,27.5,23.5,109.33
+Cherry Blossom Vets - Belfast,Cat,Gortlands Veterinary Clinic – Gortlands Veterinary Clinic,p70,1.9,VetPartners,https://www.gortlandsvets.com/prices,0,229.0,43.0,,43.0,27.5,23.5,92.0
+Cherry Blossom Vets - Belfast,Dog (10-25kg),Cedargrove Vets - Castlereagh,p68,0.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/cedargrove-vets-castlereagh/prices,0,335.33,49.0,53.0,45.0,25.0,35.0,128.33
+Cherry Blossom Vets - Belfast,Cat,Cedargrove Vets - Castlereagh,p68,0.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/cedargrove-vets-castlereagh/prices,0,279.0,49.0,,45.0,25.0,35.0,125.0
+Cherry Blossom Vets - Belfast,Dog (10-25kg),Clare Vet Clinic Cavehill,p78,3.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/clare-vet-clinic-cavehill/prices,0,290.5,49.0,49.0,45.0,25.0,22.5,100.0
+Cherry Blossom Vets - Belfast,Cat,Clare Vet Clinic Cavehill,p78,3.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/clare-vet-clinic-cavehill/prices,0,228.17,49.0,,45.0,25.0,22.5,86.67
+Cherry Blossom Vets - Belfast,Dog (10-25kg),Garden Lodge Vets - Stormont,p72,2.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/garden-lodge-vets-stormont/prices,0,399.0,49.0,69.0,50.0,30.0,36.0,165.0
+Cherry Blossom Vets - Belfast,Cat,Garden Lodge Vets - Stormont,p72,2.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/garden-lodge-vets-stormont/prices,0,330.0,49.0,,50.0,30.0,36.0,165.0
+Cherry Blossom Vets - Belfast,Dog (10-25kg),Gardenlodge Vets - Holywood,p77,3.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/gardenlodge-vets-holywood/prices,0,399.0,49.0,69.0,50.0,30.0,36.0,165.0
+Cherry Blossom Vets - Belfast,Cat,Gardenlodge Vets - Holywood,p77,3.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/gardenlodge-vets-holywood/prices,0,330.0,49.0,,50.0,30.0,36.0,165.0
+Cherry Blossom Vets - Belfast,Dog (10-25kg),Hollygate Vets - Carryduff,p81,4.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/hollygate-vets-carryduff/prices,0,330.0,49.0,59.0,45.0,27.0,34.0,116.0
+Cherry Blossom Vets - Belfast,Cat,Hollygate Vets - Carryduff,p81,4.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/hollygate-vets-carryduff/prices,0,267.0,49.0,,45.0,27.0,34.0,112.0
+South Moor Vets - Kingsbridge,Dog (10-25kg),Dart Vale Veterinary Centre - Dartmouth,p97,9.6,CVS,https://www.cvsvets.com/south-west/dart-vale-veterinary-centre-dartmouth/pricing,0,481.89,84.0,56.0,69.0,33.0,27.0,212.89
+South Moor Vets - Kingsbridge,Cat,Dart Vale Veterinary Centre - Dartmouth,p97,9.6,CVS,https://www.cvsvets.com/south-west/dart-vale-veterinary-centre-dartmouth/pricing,0,384.83,84.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Kingsbridge,Dog (10-25kg),Filham Park Veterinary Centre,p96,9.4,CVS,https://www.cvsvets.com/south-west/filham-park-veterinary-centre/pricing,0,470.89,77.0,51.0,70.0,33.0,27.0,212.89
+South Moor Vets - Kingsbridge,Cat,Filham Park Veterinary Centre,p96,9.4,CVS,https://www.cvsvets.com/south-west/filham-park-veterinary-centre/pricing,0,378.83,77.0,,70.0,33.0,27.0,171.83
+South Moor Vets - Modbury,Dog (10-25kg),Filham Park Veterinary Centre,p96,2.4,CVS,https://www.cvsvets.com/south-west/filham-park-veterinary-centre/pricing,0,470.89,77.0,51.0,70.0,33.0,27.0,212.89
+South Moor Vets - Modbury,Cat,Filham Park Veterinary Centre,p96,2.4,CVS,https://www.cvsvets.com/south-west/filham-park-veterinary-centre/pricing,0,378.83,77.0,,70.0,33.0,27.0,171.83
+South Moor Vets - Modbury,Dog (10-25kg),Elm Vets - Plymstock,p99,8.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-plymstock/prices,0,437.0,75.0,60.0,63.0,35.0,39.0,165.0
+South Moor Vets - Modbury,Cat,Elm Vets - Plymstock,p99,8.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-plymstock/prices,0,377.0,75.0,,63.0,35.0,39.0,165.0
+South Moor Vets - Modbury,Dog (10-25kg),Plymouth Vets - Plympton,p98,6.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plympton/prices,0,416.0,75.0,75.0,67.0,33.0,21.0,145.0
+South Moor Vets - Modbury,Cat,Plymouth Vets - Plympton,p98,6.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plympton/prices,0,341.0,75.0,,67.0,33.0,21.0,145.0
+South Moor Vets - Modbury,Dog (10-25kg),Plymouth Vets - Plymstock,p100,9.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plymstock/prices,0,416.0,75.0,75.0,67.0,33.0,21.0,145.0
+South Moor Vets - Modbury,Cat,Plymouth Vets - Plymstock,p100,9.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plymstock/prices,0,341.0,75.0,,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Dog (10-25kg),Filham Park Veterinary Centre,p96,1.1,CVS,https://www.cvsvets.com/south-west/filham-park-veterinary-centre/pricing,0,470.89,77.0,51.0,70.0,33.0,27.0,212.89
+South Moor Vets - Ivybridge,Cat,Filham Park Veterinary Centre,p96,1.1,CVS,https://www.cvsvets.com/south-west/filham-park-veterinary-centre/pricing,0,378.83,77.0,,70.0,33.0,27.0,171.83
+South Moor Vets - Ivybridge,Dog (10-25kg),Elm Vets - Plymstock,p99,6.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-plymstock/prices,0,437.0,75.0,60.0,63.0,35.0,39.0,165.0
+South Moor Vets - Ivybridge,Cat,Elm Vets - Plymstock,p99,6.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-plymstock/prices,0,377.0,75.0,,63.0,35.0,39.0,165.0
+South Moor Vets - Ivybridge,Dog (10-25kg),Plymouth Vets - Plympton,p98,4.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plympton/prices,0,416.0,75.0,75.0,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Cat,Plymouth Vets - Plympton,p98,4.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plympton/prices,0,341.0,75.0,,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Dog (10-25kg),Plymouth Vets - Plymstock,p100,7.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plymstock/prices,0,416.0,75.0,75.0,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Cat,Plymouth Vets - Plymstock,p100,7.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plymstock/prices,0,341.0,75.0,,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Dog (10-25kg),Woodlands Veterinary Hospital,p108,8.5,CVS,https://www.cvsvets.com/south-west/woodlands-veterinary-hospital/pricing,0,469.89,77.0,51.0,69.0,33.0,27.0,212.89
+South Moor Vets - Ivybridge,Cat,Woodlands Veterinary Hospital,p108,8.5,CVS,https://www.cvsvets.com/south-west/woodlands-veterinary-hospital/pricing,0,377.83,77.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Ivybridge,Dog (10-25kg),Elm Vets - Plymouth,p110,9.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-plymouth/prices,0,437.0,75.0,60.0,63.0,35.0,39.0,165.0
+South Moor Vets - Ivybridge,Cat,Elm Vets - Plymouth,p110,9.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-plymouth/prices,0,377.0,75.0,,63.0,35.0,39.0,165.0
+South Moor Vets - Ivybridge,Dog (10-25kg),Plymouth Vets - Lipson,p105,8.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-lipson/prices,0,416.0,75.0,75.0,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Cat,Plymouth Vets - Lipson,p105,8.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-lipson/prices,0,341.0,75.0,,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Dog (10-25kg),Plymouth Vets - Plymouth,p102,8.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plymouth/prices,0,416.0,75.0,75.0,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Cat,Plymouth Vets - Plymouth,p102,8.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plymouth/prices,0,341.0,75.0,,67.0,33.0,21.0,145.0
+South Moor Vets - Ivybridge,Dog (10-25kg),Rosehill Vets - Plymouth,p111,9.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/rosehill-vets-plymouth/prices,0,440.67,75.0,60.0,67.0,37.0,40.0,161.67
+South Moor Vets - Ivybridge,Cat,Rosehill Vets - Plymouth,p111,9.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/rosehill-vets-plymouth/prices,0,369.0,75.0,,67.0,37.0,40.0,150.0
+South Moor Vets - Dartington,Dog (10-25kg),Medivet Torquay Moor Ln,p125,9.3,Medivet,https://www.medivetgroup.com/vet-practices/torquay-moor-ln/,0,327.67,65.0,54.0,56.0,25.0,21.0,106.67
+South Moor Vets - Dartington,Cat,Medivet Torquay Moor Ln,p125,9.3,Medivet,https://www.medivetgroup.com/vet-practices/torquay-moor-ln/,0,258.33,73.0,,56.0,25.0,21.0,83.33
+South Moor Vets - Dartington,Dog (10-25kg),Newton Abbot Vets for Pets,p123,9.0,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-newton-abbot/,0,415.83,79.0,65.0,62.0,30.5,21.0,158.33
+South Moor Vets - Dartington,Cat,Newton Abbot Vets for Pets,p123,9.0,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-newton-abbot/,0,303.0,79.0,,62.0,30.5,21.0,110.5
+South Moor Vets - Dartington,Dog (10-25kg),Torquay Vets for Pets,p121,8.3,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-devon/vets-for-pets-torquay/,0,417.0,79.0,79.0,59.0,30.0,15.0,155.0
+South Moor Vets - Dartington,Cat,Torquay Vets for Pets,p121,8.3,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-devon/vets-for-pets-torquay/,0,331.33,79.0,,59.0,30.0,15.0,148.33
+South Moor Vets - Dartington,Dog (10-25kg),Dart Vale Veterinary Centre - Dartmouth,p97,8.9,CVS,https://www.cvsvets.com/south-west/dart-vale-veterinary-centre-dartmouth/pricing,0,481.89,84.0,56.0,69.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Dart Vale Veterinary Centre - Dartmouth,p97,8.9,CVS,https://www.cvsvets.com/south-west/dart-vale-veterinary-centre-dartmouth/pricing,0,384.83,84.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),Filham Park Veterinary Centre,p96,9.2,CVS,https://www.cvsvets.com/south-west/filham-park-veterinary-centre/pricing,0,470.89,77.0,51.0,70.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Filham Park Veterinary Centre,p96,9.2,CVS,https://www.cvsvets.com/south-west/filham-park-veterinary-centre/pricing,0,378.83,77.0,,70.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),Dart Vale Veterinary Centre - Ashburton,p115,5.2,CVS,https://www.cvsvets.com/south-west/dart-vale-veterinary-centre-ashburton/pricing,0,481.89,84.0,56.0,69.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Dart Vale Veterinary Centre - Ashburton,p115,5.2,CVS,https://www.cvsvets.com/south-west/dart-vale-veterinary-centre-ashburton/pricing,0,384.83,84.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),Dart Vale Veterinary Hospital - Totnes,p113,1.7,CVS,https://www.cvsvets.com/south-west/dart-vale-veterinary-hospital-totnes/pricing,0,481.89,84.0,56.0,69.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Dart Vale Veterinary Hospital - Totnes,p113,1.7,CVS,https://www.cvsvets.com/south-west/dart-vale-veterinary-hospital-totnes/pricing,0,384.83,84.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),Seymour Veterinary Hospital - Totnes,p114,2.2,CVS,https://www.cvsvets.com/south-west/seymour-veterinary-hospital-totnes/pricing,0,469.89,77.0,51.0,69.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Seymour Veterinary Hospital - Totnes,p114,2.2,CVS,https://www.cvsvets.com/south-west/seymour-veterinary-hospital-totnes/pricing,0,377.83,77.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),Silverton Veterinary Centre - Brixham,p127,9.4,CVS,https://www.cvsvets.com/south-west/silverton-veterinary-centre-brixham/pricing,0,469.89,77.0,51.0,69.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Silverton Veterinary Centre - Brixham,p127,9.4,CVS,https://www.cvsvets.com/south-west/silverton-veterinary-centre-brixham/pricing,0,377.83,77.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),Dart Vale Veterinary Centre - Paignton,p119,7.2,CVS,https://www.cvsvets.com/south-west/paignton/dart-vale-veterinary-centre-paignton/pricing,0,481.89,84.0,56.0,69.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Dart Vale Veterinary Centre - Paignton,p119,7.2,CVS,https://www.cvsvets.com/south-west/paignton/dart-vale-veterinary-centre-paignton/pricing,0,384.83,84.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),Seymour Veterinary Centre - Preston,p118,7.0,CVS,https://www.cvsvets.com/south-west/paignton/seymour-veterinary-centre-preston/pricing,0,469.89,77.0,51.0,69.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Seymour Veterinary Centre - Preston,p118,7.0,CVS,https://www.cvsvets.com/south-west/paignton/seymour-veterinary-centre-preston/pricing,0,377.83,77.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),Silverton Veterinary Centre - Paignton,p117,6.9,CVS,https://www.cvsvets.com/south-west/paignton/silverton-veterinary-centre-paignton/pricing,0,469.89,77.0,51.0,69.0,33.0,27.0,212.89
+South Moor Vets - Dartington,Cat,Silverton Veterinary Centre - Paignton,p117,6.9,CVS,https://www.cvsvets.com/south-west/paignton/silverton-veterinary-centre-paignton/pricing,0,377.83,77.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Dartington,Dog (10-25kg),South Devon Vet Hospital Abbotskerswell,p116,6.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/south-devon-vet-hospital-abbotskerswell/prices,0,400.0,75.0,57.0,63.0,23.0,37.0,145.0
+South Moor Vets - Dartington,Cat,South Devon Vet Hospital Abbotskerswell,p116,6.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/south-devon-vet-hospital-abbotskerswell/prices,0,343.0,75.0,,63.0,23.0,37.0,145.0
+South Moor Vets - Dartington,Dog (10-25kg),South Devon Vets - Kingsteignton,p124,9.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/south-devon-vets-kingsteignton/prices,0,412.0,75.0,57.0,63.0,35.0,37.0,145.0
+South Moor Vets - Dartington,Cat,South Devon Vets - Kingsteignton,p124,9.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/south-devon-vets-kingsteignton/prices,0,355.0,75.0,,63.0,35.0,37.0,145.0
+South Moor Vets - Dartington,Dog (10-25kg),South Devon Vets - Torquay,p120,8.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/south-devon-vets-torquay/prices,0,412.0,75.0,57.0,63.0,35.0,37.0,145.0
+South Moor Vets - Dartington,Cat,South Devon Vets - Torquay,p120,8.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/south-devon-vets-torquay/prices,0,355.0,75.0,,63.0,35.0,37.0,145.0
+South Moor Vets - Saltash (opening),Dog (10-25kg),Luxstowe Vets Torpoint,p130,2.4,VetPartners,https://www.luxstowevet.co.uk/prices,0,342.33,61.12,61.11,57.61,24.42,21.4,116.67
+South Moor Vets - Saltash (opening),Cat,Luxstowe Vets Torpoint,p130,2.4,VetPartners,https://www.luxstowevet.co.uk/prices,0,279.51,59.41,,57.61,24.42,21.4,116.67
+South Moor Vets - Saltash (opening),Dog (10-25kg),Woodlands Veterinary Hospital,p108,3.6,CVS,https://www.cvsvets.com/south-west/woodlands-veterinary-hospital/pricing,0,469.89,77.0,51.0,69.0,33.0,27.0,212.89
+South Moor Vets - Saltash (opening),Cat,Woodlands Veterinary Hospital,p108,3.6,CVS,https://www.cvsvets.com/south-west/woodlands-veterinary-hospital/pricing,0,377.83,77.0,,69.0,33.0,27.0,171.83
+South Moor Vets - Saltash (opening),Dog (10-25kg),Elm Vets - Plymouth,p110,2.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-plymouth/prices,0,437.0,75.0,60.0,63.0,35.0,39.0,165.0
+South Moor Vets - Saltash (opening),Cat,Elm Vets - Plymouth,p110,2.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-plymouth/prices,0,377.0,75.0,,63.0,35.0,39.0,165.0
+South Moor Vets - Saltash (opening),Dog (10-25kg),Plymouth Vets - Lipson,p105,4.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-lipson/prices,0,416.0,75.0,75.0,67.0,33.0,21.0,145.0
+South Moor Vets - Saltash (opening),Cat,Plymouth Vets - Lipson,p105,4.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-lipson/prices,0,341.0,75.0,,67.0,33.0,21.0,145.0
+South Moor Vets - Saltash (opening),Dog (10-25kg),Plymouth Vets - Plymouth,p102,4.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plymouth/prices,0,416.0,75.0,75.0,67.0,33.0,21.0,145.0
+South Moor Vets - Saltash (opening),Cat,Plymouth Vets - Plymouth,p102,4.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/plymouth-vets-plymouth/prices,0,341.0,75.0,,67.0,33.0,21.0,145.0
+South Moor Vets - Saltash (opening),Dog (10-25kg),Rosehill Vets - Plymouth,p111,3.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/rosehill-vets-plymouth/prices,0,440.67,75.0,60.0,67.0,37.0,40.0,161.67
+South Moor Vets - Saltash (opening),Cat,Rosehill Vets - Plymouth,p111,3.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/rosehill-vets-plymouth/prices,0,369.0,75.0,,67.0,37.0,40.0,150.0
+South Moor Vets - Saltash (opening),Dog (10-25kg),Albert Cottage Vets - Saltash,p128,1.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/albert-cottage-vets-saltash/prices,0,400.0,70.0,60.0,60.0,30.0,35.0,145.0
+South Moor Vets - Saltash (opening),Cat,Albert Cottage Vets - Saltash,p128,1.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/albert-cottage-vets-saltash/prices,0,340.0,70.0,,60.0,30.0,35.0,145.0
+South Moor Vets - Saltash (opening),Dog (10-25kg),Elm Vets - St Budeaux,p129,1.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-st-budeaux/prices,0,437.0,75.0,60.0,63.0,35.0,39.0,165.0
+South Moor Vets - Saltash (opening),Cat,Elm Vets - St Budeaux,p129,1.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/elm-vets-st-budeaux/prices,0,377.0,75.0,,63.0,35.0,39.0,165.0
+Burford Lane Vets - Lymm,Cat,Warrington (Latchford) Vets for Pets,p139,4.8,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-warrington/vets-for-pets-warrington/,0,263.67,70.0,,55.0,23.0,19.0,96.67
+Burford Lane Vets - Lymm,Dog (10-25kg),Rutland House – Grappenhall,p136,4.0,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Burford Lane Vets - Lymm,Cat,Rutland House – Grappenhall,p136,4.0,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Burford Lane Vets - Lymm,Dog (10-25kg),Birchwood Vets,p138,4.4,VetPartners,https://www.birchwoodvets.co.uk/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Burford Lane Vets - Lymm,Cat,Birchwood Vets,p138,4.4,VetPartners,https://www.birchwoodvets.co.uk/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Burford Lane Vets - Lymm,Dog (10-25kg),Lymm Veterinary Surgery,p133,1.8,VetPartners,https://www.lymmvets.co.uk/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Burford Lane Vets - Lymm,Cat,Lymm Veterinary Surgery,p133,1.8,VetPartners,https://www.lymmvets.co.uk/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Burford Lane Vets - Lymm,Dog (10-25kg),Rutland House – Culcheth,p140,5.0,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Burford Lane Vets - Lymm,Cat,Rutland House – Culcheth,p140,5.0,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Burford Lane Vets - Lymm,Dog (10-25kg),Station House Veterinary Centre,p137,4.1,VetPartners,https://www.halevets.com/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Burford Lane Vets - Lymm,Cat,Station House Veterinary Centre,p137,4.1,VetPartners,https://www.halevets.com/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Burford Lane Vets - Lymm,Dog (10-25kg),All Creatures Veterinary Centre - Warrington,p134,3.4,CVS,https://www.cvsvets.com/north-west/all-creatures-veterinary-centre-warrington/pricing,0,465.63,84.0,56.0,65.0,30.0,27.0,203.63
+Burford Lane Vets - Lymm,Cat,All Creatures Veterinary Centre - Warrington,p134,3.4,CVS,https://www.cvsvets.com/north-west/all-creatures-veterinary-centre-warrington/pricing,0,370.36,84.0,,65.0,30.0,27.0,164.36
+Sandymoor Vets - Runcorn,Dog (10-25kg),Medivet Warrington,p176,3.4,Medivet,https://www.medivetgroup.com/vet-practices/warrington/,0,360.33,75.0,62.0,58.0,24.0,21.0,120.33
+Sandymoor Vets - Runcorn,Cat,Medivet Warrington,p176,3.4,Medivet,https://www.medivetgroup.com/vet-practices/warrington/,0,281.33,70.0,,58.0,24.0,21.0,108.33
+Sandymoor Vets - Runcorn,Cat,Warrington (Latchford) Vets for Pets,p139,4.8,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-warrington/vets-for-pets-warrington/,0,263.67,70.0,,55.0,23.0,19.0,96.67
+Sandymoor Vets - Runcorn,Dog (10-25kg),Rutland House – Penketh,p162,2.7,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Sandymoor Vets - Runcorn,Cat,Rutland House – Penketh,p162,2.7,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Sandymoor Vets - Runcorn,Dog (10-25kg),Beech House Veterinary Hospital,p143,3.8,VetPartners,https://www.warringtonvets.co.uk/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Sandymoor Vets - Runcorn,Cat,Beech House Veterinary Hospital,p143,3.8,VetPartners,https://www.warringtonvets.co.uk/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Sandymoor Vets - Runcorn,Dog (10-25kg),Willows Veterinary Group Orford Lane Veterinary Surgery,p146,4.8,VetPartners,https://www.orfordvets.co.uk/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Sandymoor Vets - Runcorn,Cat,Willows Veterinary Group Orford Lane Veterinary Surgery,p146,4.8,VetPartners,https://www.orfordvets.co.uk/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Sandymoor Vets - Runcorn,Dog (10-25kg),Runcorn Vets for Pets,p191,2.0,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-cheshire/vets4pets-runcorn/,0,336.67,70.0,52.0,53.0,24.0,21.0,116.67
+Sandymoor Vets - Runcorn,Cat,Runcorn Vets for Pets,p191,2.0,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-cheshire/vets4pets-runcorn/,0,284.67,70.0,,53.0,24.0,21.0,116.67
+Sandymoor Vets - Runcorn,Dog (10-25kg),Rutland House – Halton View,p195,2.9,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Sandymoor Vets - Runcorn,Cat,Rutland House – Halton View,p195,2.9,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Sandymoor Vets - Runcorn,Dog (10-25kg),Laurels Veterinary Surgery,p193,2.8,VetPartners,https://www.runcornvets.co.uk/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Sandymoor Vets - Runcorn,Cat,Laurels Veterinary Surgery,p193,2.8,VetPartners,https://www.runcornvets.co.uk/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Sandymoor Vets - Runcorn,Dog (10-25kg),Rees Veterinary Centre,p144,5.0,CVS,https://www.cvsvets.com/north-west/rees-veterinary-centre/pricing,0,465.63,84.0,56.0,65.0,30.0,27.0,203.63
+Sandymoor Vets - Runcorn,Cat,Rees Veterinary Centre,p144,5.0,CVS,https://www.cvsvets.com/north-west/rees-veterinary-centre/pricing,0,370.36,84.0,,65.0,30.0,27.0,164.36
+Sandymoor Vets - Runcorn,Dog (10-25kg),Andale Vets - Widnes,p198,4.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/andale-vets-widnes/prices,0,414.0,75.0,65.0,55.0,37.0,37.0,145.0
+Sandymoor Vets - Runcorn,Cat,Andale Vets - Widnes,p198,4.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/andale-vets-widnes/prices,0,349.0,75.0,,55.0,37.0,37.0,145.0
+Sandymoor Vets - Runcorn,Dog (10-25kg),Ashcroft Vets - Frodsham,p197,4.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/ashcroft-vets-frodsham/prices,0,457.33,75.0,63.0,55.0,28.0,33.0,203.33
+Sandymoor Vets - Runcorn,Cat,Ashcroft Vets - Frodsham,p197,4.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/ashcroft-vets-frodsham/prices,0,394.33,75.0,,55.0,28.0,33.0,203.33
+Sandymoor Vets - Runcorn,Dog (10-25kg),White Cross Vets - Widnes,p196,4.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-widnes/prices,0,440.0,75.0,75.0,59.0,35.0,31.0,165.0
+Sandymoor Vets - Runcorn,Cat,White Cross Vets - Widnes,p196,4.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-widnes/prices,0,365.0,75.0,,59.0,35.0,31.0,165.0
+Westbrook Vets - Warrington,Dog (10-25kg),Medivet Newton le Willows,p178,3.4,Medivet,https://www.medivetgroup.com/vet-practices/newton-le-willows/,0,327.67,70.0,58.0,58.0,22.0,21.0,98.67
+Westbrook Vets - Warrington,Cat,Medivet Newton le Willows,p178,3.4,Medivet,https://www.medivetgroup.com/vet-practices/newton-le-willows/,0,265.67,69.0,,58.0,22.0,21.0,95.67
+Westbrook Vets - Warrington,Dog (10-25kg),Medivet Warrington,p176,1.8,Medivet,https://www.medivetgroup.com/vet-practices/warrington/,0,360.33,75.0,62.0,58.0,24.0,21.0,120.33
+Westbrook Vets - Warrington,Cat,Medivet Warrington,p176,1.8,Medivet,https://www.medivetgroup.com/vet-practices/warrington/,0,281.33,70.0,,58.0,24.0,21.0,108.33
+Westbrook Vets - Warrington,Cat,Warrington (Latchford) Vets for Pets,p139,3.4,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-warrington/vets-for-pets-warrington/,0,263.67,70.0,,55.0,23.0,19.0,96.67
+Westbrook Vets - Warrington,Cat,Warrington Riverside Vets for Pets,p152,1.4,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-warrington/vets4pets-warrington-riverside/,0,301.73,68.0,,56.0,28.0,21.4,128.33
+Westbrook Vets - Warrington,Dog (10-25kg),Rutland House – Penketh,p162,1.9,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Westbrook Vets - Warrington,Cat,Rutland House – Penketh,p162,1.9,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Westbrook Vets - Warrington,Dog (10-25kg),Rutland House – Grappenhall,p136,4.2,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Westbrook Vets - Warrington,Cat,Rutland House – Grappenhall,p136,4.2,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Westbrook Vets - Warrington,Dog (10-25kg),Beech House Veterinary Hospital,p143,2.8,VetPartners,https://www.warringtonvets.co.uk/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Westbrook Vets - Warrington,Cat,Beech House Veterinary Hospital,p143,2.8,VetPartners,https://www.warringtonvets.co.uk/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Westbrook Vets - Warrington,Dog (10-25kg),Birchwood Vets,p138,4.3,VetPartners,https://www.birchwoodvets.co.uk/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Westbrook Vets - Warrington,Cat,Birchwood Vets,p138,4.3,VetPartners,https://www.birchwoodvets.co.uk/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Westbrook Vets - Warrington,Dog (10-25kg),Willows Veterinary Group Orford Lane Veterinary Surgery,p146,1.9,VetPartners,https://www.orfordvets.co.uk/prices,0,353.42,60.0,60.0,57.76,26.03,21.0,128.63
+Westbrook Vets - Warrington,Cat,Willows Veterinary Group Orford Lane Veterinary Surgery,p146,1.9,VetPartners,https://www.orfordvets.co.uk/prices,0,281.54,66.5,,57.76,26.03,21.0,110.25
+Westbrook Vets - Warrington,Dog (10-25kg),Rutland House – Culcheth,p140,4.5,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Westbrook Vets - Warrington,Cat,Rutland House – Culcheth,p140,4.5,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Westbrook Vets - Warrington,Dog (10-25kg),Rutland House – Halton View,p195,4.1,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Westbrook Vets - Warrington,Cat,Rutland House – Halton View,p195,4.1,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Westbrook Vets - Warrington,Dog (10-25kg),Rutland House – Haydock Village,p213,4.4,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Westbrook Vets - Warrington,Cat,Rutland House – Haydock Village,p213,4.4,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Westbrook Vets - Warrington,Dog (10-25kg),Rutland House – Veterinary Hospital,p200,3.5,VetPartners,https://rutlandhousevets.co.uk/prices,0,369.45,64.5,51.95,60.73,26.92,21.0,144.35
+Westbrook Vets - Warrington,Cat,Rutland House – Veterinary Hospital,p200,3.5,VetPartners,https://rutlandhousevets.co.uk/prices,0,318.03,70.8,,60.73,26.92,21.0,138.58
+Westbrook Vets - Warrington,Dog (10-25kg),Rees Veterinary Centre,p144,2.0,CVS,https://www.cvsvets.com/north-west/rees-veterinary-centre/pricing,0,465.63,84.0,56.0,65.0,30.0,27.0,203.63
+Westbrook Vets - Warrington,Cat,Rees Veterinary Centre,p144,2.0,CVS,https://www.cvsvets.com/north-west/rees-veterinary-centre/pricing,0,370.36,84.0,,65.0,30.0,27.0,164.36
+Westbrook Vets - Warrington,Dog (10-25kg),Golborne Vets - Golborne,p182,4.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/golborne-vets-golborne/prices,0,379.0,67.0,63.0,55.0,28.0,21.0,145.0
+Westbrook Vets - Warrington,Cat,Golborne Vets - Golborne,p182,4.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/golborne-vets-golborne/prices,0,316.0,67.0,,55.0,28.0,21.0,145.0
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Acton,p243,2.7,Medivet,https://www.medivetgroup.com/vet-practices/acton/,0,393.33,83.0,69.0,67.0,25.0,21.0,128.33
+PetPeople Vets - East Sheen,Cat,Medivet Acton,p243,2.7,Medivet,https://www.medivetgroup.com/vet-practices/acton/,0,303.33,76.0,,67.0,25.0,21.0,114.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Barnes White Hart Ln,p228,0.3,Medivet,https://www.medivetgroup.com/vet-practices/barnes-white-hart-ln/,0,395.33,80.0,66.0,70.0,25.0,21.0,133.33
+PetPeople Vets - East Sheen,Cat,Medivet Barnes White Hart Ln,p228,0.3,Medivet,https://www.medivetgroup.com/vet-practices/barnes-white-hart-ln/,0,311.0,78.0,,70.0,25.0,21.0,117.0
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Barnes,p230,1.0,Medivet,https://www.medivetgroup.com/vet-practices/barnes/,0,398.33,82.0,68.0,69.0,25.0,21.0,133.33
+PetPeople Vets - East Sheen,Cat,Medivet Barnes,p230,1.0,Medivet,https://www.medivetgroup.com/vet-practices/barnes/,0,316.33,83.0,,69.0,25.0,21.0,118.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Battersea,p276,4.0,Medivet,https://www.medivetgroup.com/vet-practices/battersea/,0,394.67,84.0,70.0,60.0,25.0,21.0,134.67
+PetPeople Vets - East Sheen,Cat,Medivet Battersea,p276,4.0,Medivet,https://www.medivetgroup.com/vet-practices/battersea/,0,316.67,84.0,,60.0,25.0,21.0,126.67
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Fulham,p242,2.6,Medivet,https://www.medivetgroup.com/vet-practices/fulham/,0,460.33,100.0,83.0,78.0,26.0,21.0,152.33
+PetPeople Vets - East Sheen,Cat,Medivet Fulham,p242,2.6,Medivet,https://www.medivetgroup.com/vet-practices/fulham/,0,375.33,111.0,,78.0,26.0,21.0,139.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Kingston,p263,3.6,Medivet,https://www.medivetgroup.com/vet-practices/kingston/,0,358.0,77.0,64.0,64.0,25.0,21.0,107.0
+PetPeople Vets - East Sheen,Cat,Medivet Kingston,p263,3.6,Medivet,https://www.medivetgroup.com/vet-practices/kingston/,0,290.33,72.0,,64.0,25.0,21.0,108.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Notting Hill,p288,4.4,Medivet,https://www.medivetgroup.com/vet-practices/notting-hill/,0,403.0,88.0,73.0,74.0,26.0,21.0,121.0
+PetPeople Vets - East Sheen,Cat,Medivet Notting Hill,p288,4.4,Medivet,https://www.medivetgroup.com/vet-practices/notting-hill/,0,341.67,98.0,,74.0,26.0,21.0,122.67
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Old Isleworth,p249,2.9,Medivet,https://www.medivetgroup.com/vet-practices/old-isleworth/,0,373.67,82.0,68.0,66.0,25.0,21.0,111.67
+PetPeople Vets - East Sheen,Cat,Medivet Old Isleworth,p249,2.9,Medivet,https://www.medivetgroup.com/vet-practices/old-isleworth/,0,295.67,82.0,,66.0,25.0,21.0,101.67
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Parsons Green,p241,2.5,Medivet,https://www.medivetgroup.com/vet-practices/parsons-green/,0,419.33,92.0,76.0,75.0,26.0,21.0,129.33
+PetPeople Vets - East Sheen,Cat,Medivet Parsons Green,p241,2.5,Medivet,https://www.medivetgroup.com/vet-practices/parsons-green/,0,347.67,112.0,,75.0,26.0,21.0,113.67
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Roehampton,p232,1.4,Medivet,https://www.medivetgroup.com/vet-practices/roehampton/,0,378.0,73.0,61.0,70.0,25.0,21.0,128.0
+PetPeople Vets - East Sheen,Cat,Medivet Roehampton,p232,1.4,Medivet,https://www.medivetgroup.com/vet-practices/roehampton/,0,302.0,72.0,,70.0,25.0,21.0,114.0
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Southfields,p246,2.8,Medivet,https://www.medivetgroup.com/vet-practices/southfields/,0,399.0,81.0,67.0,70.0,25.0,21.0,135.0
+PetPeople Vets - East Sheen,Cat,Medivet Southfields,p246,2.8,Medivet,https://www.medivetgroup.com/vet-practices/southfields/,0,324.0,79.0,,70.0,25.0,21.0,129.0
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Teddington,p277,4.0,Medivet,https://www.medivetgroup.com/vet-practices/teddington/,0,352.67,70.0,58.0,67.0,25.0,21.0,111.67
+PetPeople Vets - East Sheen,Cat,Medivet Teddington,p277,4.0,Medivet,https://www.medivetgroup.com/vet-practices/teddington/,0,292.0,70.0,,67.0,25.0,21.0,109.0
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Twickenham,p264,3.6,Medivet,https://www.medivetgroup.com/vet-practices/twickenham/,0,377.33,81.0,67.0,67.0,25.0,21.0,116.33
+PetPeople Vets - East Sheen,Cat,Medivet Twickenham,p264,3.6,Medivet,https://www.medivetgroup.com/vet-practices/twickenham/,0,303.33,72.0,,67.0,25.0,21.0,118.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet West Kensington,p247,2.8,Medivet,https://www.medivetgroup.com/vet-practices/west-kensington/,0,444.0,100.0,83.0,80.0,26.0,21.0,134.0
+PetPeople Vets - East Sheen,Cat,Medivet West Kensington,p247,2.8,Medivet,https://www.medivetgroup.com/vet-practices/west-kensington/,0,364.33,98.0,,80.0,26.0,21.0,139.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Whitton,p291,4.5,Medivet,https://www.medivetgroup.com/vet-practices/whitton/,0,392.67,82.0,68.0,66.0,25.0,21.0,130.67
+PetPeople Vets - East Sheen,Cat,Medivet Whitton,p291,4.5,Medivet,https://www.medivetgroup.com/vet-practices/whitton/,0,308.33,82.0,,66.0,25.0,21.0,114.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Medivet Wimbledon,p265,3.6,Medivet,https://www.medivetgroup.com/vet-practices/wimbledon/,0,375.67,75.0,62.0,70.0,22.0,21.0,125.67
+PetPeople Vets - East Sheen,Cat,Medivet Wimbledon,p265,3.6,Medivet,https://www.medivetgroup.com/vet-practices/wimbledon/,0,297.33,78.0,,70.0,22.0,21.0,106.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Brentford Vets for Pets,p244,2.7,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-brentford/,0,343.73,64.0,64.0,49.0,29.0,21.4,116.33
+PetPeople Vets - East Sheen,Cat,Brentford Vets for Pets,p244,2.7,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-brentford/,0,279.73,64.0,,49.0,29.0,21.4,116.33
+PetPeople Vets - East Sheen,Dog (10-25kg),Wimbledon Vets for Pets,p278,4.0,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-wimbledon/,0,419.8,75.5,75.5,59.0,39.8,20.0,150.0
+PetPeople Vets - East Sheen,Dog (10-25kg),Alcombe Vets - Ealing,p267,3.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-ealing/prices,0,430.0,80.0,70.0,69.0,30.0,36.0,145.0
+PetPeople Vets - East Sheen,Cat,Alcombe Vets - Ealing,p267,3.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-ealing/prices,0,360.0,80.0,,69.0,30.0,36.0,145.0
+PetPeople Vets - East Sheen,Dog (10-25kg),Alcombe Vets - Osterley,p272,3.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-osterley/prices,0,430.0,80.0,70.0,69.0,30.0,36.0,145.0
+PetPeople Vets - East Sheen,Cat,Alcombe Vets - Osterley,p272,3.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-osterley/prices,0,360.0,80.0,,69.0,30.0,36.0,145.0
+PetPeople Vets - East Sheen,Dog (10-25kg),Alcombe Vets - Whitton,p290,4.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-whitton/prices,0,430.0,80.0,70.0,69.0,30.0,36.0,145.0
+PetPeople Vets - East Sheen,Cat,Alcombe Vets - Whitton,p290,4.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-whitton/prices,0,360.0,80.0,,69.0,30.0,36.0,145.0
+PetPeople Vets - East Sheen,Dog (10-25kg),New Malden Vets - New Malden,p293,4.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/new-malden-vets-new-malden/prices,0,479.67,67.0,55.0,60.0,33.0,33.0,231.67
+PetPeople Vets - East Sheen,Cat,New Malden Vets - New Malden,p293,4.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/new-malden-vets-new-malden/prices,0,424.67,67.0,,60.0,33.0,33.0,231.67
+PetPeople Vets - East Sheen,Dog (10-25kg),The Avenue Vet Ealing,p286,4.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-avenue-vet-ealing/prices,0,430.0,80.0,70.0,69.0,30.0,36.0,145.0
+PetPeople Vets - East Sheen,Cat,The Avenue Vet Ealing,p286,4.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-avenue-vet-ealing/prices,0,360.0,80.0,,69.0,30.0,36.0,145.0
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Acton,p243,3.1,Medivet,https://www.medivetgroup.com/vet-practices/acton/,0,393.33,83.0,69.0,67.0,25.0,21.0,128.33
+PetPeople Vets - Richmond,Cat,Medivet Acton,p243,3.1,Medivet,https://www.medivetgroup.com/vet-practices/acton/,0,303.33,76.0,,67.0,25.0,21.0,114.33
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Barnes White Hart Ln,p228,1.8,Medivet,https://www.medivetgroup.com/vet-practices/barnes-white-hart-ln/,0,395.33,80.0,66.0,70.0,25.0,21.0,133.33
+PetPeople Vets - Richmond,Cat,Medivet Barnes White Hart Ln,p228,1.8,Medivet,https://www.medivetgroup.com/vet-practices/barnes-white-hart-ln/,0,311.0,78.0,,70.0,25.0,21.0,117.0
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Barnes,p230,2.5,Medivet,https://www.medivetgroup.com/vet-practices/barnes/,0,398.33,82.0,68.0,69.0,25.0,21.0,133.33
+PetPeople Vets - Richmond,Cat,Medivet Barnes,p230,2.5,Medivet,https://www.medivetgroup.com/vet-practices/barnes/,0,316.33,83.0,,69.0,25.0,21.0,118.33
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Fulham,p242,4.1,Medivet,https://www.medivetgroup.com/vet-practices/fulham/,0,460.33,100.0,83.0,78.0,26.0,21.0,152.33
+PetPeople Vets - Richmond,Cat,Medivet Fulham,p242,4.1,Medivet,https://www.medivetgroup.com/vet-practices/fulham/,0,375.33,111.0,,78.0,26.0,21.0,139.33
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Kingston,p263,3.0,Medivet,https://www.medivetgroup.com/vet-practices/kingston/,0,358.0,77.0,64.0,64.0,25.0,21.0,107.0
+PetPeople Vets - Richmond,Cat,Medivet Kingston,p263,3.0,Medivet,https://www.medivetgroup.com/vet-practices/kingston/,0,290.33,72.0,,64.0,25.0,21.0,108.33
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Old Isleworth,p249,1.4,Medivet,https://www.medivetgroup.com/vet-practices/old-isleworth/,0,373.67,82.0,68.0,66.0,25.0,21.0,111.67
+PetPeople Vets - Richmond,Cat,Medivet Old Isleworth,p249,1.4,Medivet,https://www.medivetgroup.com/vet-practices/old-isleworth/,0,295.67,82.0,,66.0,25.0,21.0,101.67
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Parsons Green,p241,4.1,Medivet,https://www.medivetgroup.com/vet-practices/parsons-green/,0,419.33,92.0,76.0,75.0,26.0,21.0,129.33
+PetPeople Vets - Richmond,Cat,Medivet Parsons Green,p241,4.1,Medivet,https://www.medivetgroup.com/vet-practices/parsons-green/,0,347.67,112.0,,75.0,26.0,21.0,113.67
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Roehampton,p232,2.6,Medivet,https://www.medivetgroup.com/vet-practices/roehampton/,0,378.0,73.0,61.0,70.0,25.0,21.0,128.0
+PetPeople Vets - Richmond,Cat,Medivet Roehampton,p232,2.6,Medivet,https://www.medivetgroup.com/vet-practices/roehampton/,0,302.0,72.0,,70.0,25.0,21.0,114.0
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Southfields,p246,4.1,Medivet,https://www.medivetgroup.com/vet-practices/southfields/,0,399.0,81.0,67.0,70.0,25.0,21.0,135.0
+PetPeople Vets - Richmond,Cat,Medivet Southfields,p246,4.1,Medivet,https://www.medivetgroup.com/vet-practices/southfields/,0,324.0,79.0,,70.0,25.0,21.0,129.0
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Teddington,p277,3.1,Medivet,https://www.medivetgroup.com/vet-practices/teddington/,0,352.67,70.0,58.0,67.0,25.0,21.0,111.67
+PetPeople Vets - Richmond,Cat,Medivet Teddington,p277,3.1,Medivet,https://www.medivetgroup.com/vet-practices/teddington/,0,292.0,70.0,,67.0,25.0,21.0,109.0
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Twickenham,p264,2.2,Medivet,https://www.medivetgroup.com/vet-practices/twickenham/,0,377.33,81.0,67.0,67.0,25.0,21.0,116.33
+PetPeople Vets - Richmond,Cat,Medivet Twickenham,p264,2.2,Medivet,https://www.medivetgroup.com/vet-practices/twickenham/,0,303.33,72.0,,67.0,25.0,21.0,118.33
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet West Kensington,p247,4.2,Medivet,https://www.medivetgroup.com/vet-practices/west-kensington/,0,444.0,100.0,83.0,80.0,26.0,21.0,134.0
+PetPeople Vets - Richmond,Cat,Medivet West Kensington,p247,4.2,Medivet,https://www.medivetgroup.com/vet-practices/west-kensington/,0,364.33,98.0,,80.0,26.0,21.0,139.33
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Whitton,p291,2.9,Medivet,https://www.medivetgroup.com/vet-practices/whitton/,0,392.67,82.0,68.0,66.0,25.0,21.0,130.67
+PetPeople Vets - Richmond,Cat,Medivet Whitton,p291,2.9,Medivet,https://www.medivetgroup.com/vet-practices/whitton/,0,308.33,82.0,,66.0,25.0,21.0,114.33
+PetPeople Vets - Richmond,Dog (10-25kg),Medivet Wimbledon,p265,4.7,Medivet,https://www.medivetgroup.com/vet-practices/wimbledon/,0,375.67,75.0,62.0,70.0,22.0,21.0,125.67
+PetPeople Vets - Richmond,Cat,Medivet Wimbledon,p265,4.7,Medivet,https://www.medivetgroup.com/vet-practices/wimbledon/,0,297.33,78.0,,70.0,22.0,21.0,106.33
+PetPeople Vets - Richmond,Dog (10-25kg),Brentford Vets for Pets,p244,1.6,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-brentford/,0,343.73,64.0,64.0,49.0,29.0,21.4,116.33
+PetPeople Vets - Richmond,Cat,Brentford Vets for Pets,p244,1.6,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-brentford/,0,279.73,64.0,,49.0,29.0,21.4,116.33
+PetPeople Vets - Richmond,Dog (10-25kg),Alcombe Vets - Ealing,p267,3.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-ealing/prices,0,430.0,80.0,70.0,69.0,30.0,36.0,145.0
+PetPeople Vets - Richmond,Cat,Alcombe Vets - Ealing,p267,3.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-ealing/prices,0,360.0,80.0,,69.0,30.0,36.0,145.0
+PetPeople Vets - Richmond,Dog (10-25kg),Alcombe Vets - Osterley,p272,2.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-osterley/prices,0,430.0,80.0,70.0,69.0,30.0,36.0,145.0
+PetPeople Vets - Richmond,Cat,Alcombe Vets - Osterley,p272,2.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-osterley/prices,0,360.0,80.0,,69.0,30.0,36.0,145.0
+PetPeople Vets - Richmond,Dog (10-25kg),Alcombe Vets - Whitton,p290,3.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-whitton/prices,0,430.0,80.0,70.0,69.0,30.0,36.0,145.0
+PetPeople Vets - Richmond,Cat,Alcombe Vets - Whitton,p290,3.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/alcombe-vets-whitton/prices,0,360.0,80.0,,69.0,30.0,36.0,145.0
+PetPeople Vets - Richmond,Dog (10-25kg),New Malden Vets - New Malden,p293,4.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/new-malden-vets-new-malden/prices,0,479.67,67.0,55.0,60.0,33.0,33.0,231.67
+PetPeople Vets - Richmond,Cat,New Malden Vets - New Malden,p293,4.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/new-malden-vets-new-malden/prices,0,424.67,67.0,,60.0,33.0,33.0,231.67
+PetPeople Vets - Richmond,Dog (10-25kg),The Avenue Vet Ealing,p286,3.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-avenue-vet-ealing/prices,0,430.0,80.0,70.0,69.0,30.0,36.0,145.0
+PetPeople Vets - Richmond,Cat,The Avenue Vet Ealing,p286,3.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-avenue-vet-ealing/prices,0,360.0,80.0,,69.0,30.0,36.0,145.0
+Stellar Vets - Littlehampton,Dog (10-25kg),Medivet Littlehampton Fitzalan Rd,p434,0.2,Medivet,https://www.medivetgroup.com/vet-practices/littlehampton-fitzalan-rd/,0,409.67,80.0,66.0,70.0,24.0,21.0,148.67
+Stellar Vets - Littlehampton,Cat,Medivet Littlehampton Fitzalan Rd,p434,0.2,Medivet,https://www.medivetgroup.com/vet-practices/littlehampton-fitzalan-rd/,0,305.0,80.0,,70.0,24.0,21.0,110.0
+Stellar Vets - Littlehampton,Dog (10-25kg),Medivet Rustington,p436,1.5,Medivet,https://www.medivetgroup.com/vet-practices/rustington/,0,409.67,80.0,66.0,70.0,24.0,21.0,148.67
+Stellar Vets - Littlehampton,Cat,Medivet Rustington,p436,1.5,Medivet,https://www.medivetgroup.com/vet-practices/rustington/,0,305.0,80.0,,70.0,24.0,21.0,110.0
+Stellar Vets - Littlehampton,Dog (10-25kg),West Sussex - Felpham Veterinary Centre,p439,4.2,CVS,https://www.cvsvets.com/south-east/west-sussex-felpham-veterinary-centre/pricing,0,495.63,102.0,66.0,68.0,29.0,27.0,203.63
+Stellar Vets - Littlehampton,Cat,West Sussex - Felpham Veterinary Centre,p439,4.2,CVS,https://www.cvsvets.com/south-east/west-sussex-felpham-veterinary-centre/pricing,0,390.36,102.0,,68.0,29.0,27.0,164.36
+Stellar Vets - Littlehampton,Dog (10-25kg),West Sussex - Rustington Veterinary Centre,p435,1.5,CVS,https://www.cvsvets.com/south-east/west-sussex-rustington-veterinary-centre/pricing,0,495.63,102.0,66.0,68.0,29.0,27.0,203.63
+Stellar Vets - Littlehampton,Cat,West Sussex - Rustington Veterinary Centre,p435,1.5,CVS,https://www.cvsvets.com/south-east/west-sussex-rustington-veterinary-centre/pricing,0,390.36,102.0,,68.0,29.0,27.0,164.36
+Stellar Vets - Littlehampton,Dog (10-25kg),Downland Vets - Barnham,p441,4.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/downland-vets-barnham/prices,0,475.33,85.0,63.0,67.0,37.0,40.0,183.33
+Stellar Vets - Littlehampton,Cat,Downland Vets - Barnham,p441,4.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/downland-vets-barnham/prices,0,412.33,85.0,,67.0,37.0,40.0,183.33
+Horsforth Vets - Horsforth,Dog (10-25kg),Bradford Idle (Eccleshill) Vets for Pets,p476,3.7,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-bradford/vets-for-pets-bradford-idle-eccleshill/,0,387.5,75.0,71.0,64.0,31.0,32.5,114.0
+Horsforth Vets - Horsforth,Cat,Bradford Idle (Eccleshill) Vets for Pets,p476,3.7,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-bradford/vets-for-pets-bradford-idle-eccleshill/,0,316.5,75.0,,64.0,31.0,32.5,114.0
+Horsforth Vets - Horsforth,Dog (10-25kg),Leeds Kirkstall Vets for Pets,p463,1.8,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-leeds/vetsforpets-leeds-kirkstall/,0,358.5,70.0,52.5,55.0,30.0,21.0,130.0
+Horsforth Vets - Horsforth,Cat,Leeds Kirkstall Vets for Pets,p463,1.8,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-leeds/vetsforpets-leeds-kirkstall/,0,302.67,70.0,,55.0,30.0,21.0,126.67
+Horsforth Vets - Horsforth,Dog (10-25kg),Beechwood Veterinary Group Chapel Allerton,p480,4.5,VetPartners,https://www.beechwoodvets.com/prices,0,340.33,52.5,50.0,52.5,26.0,21.0,138.33
+Horsforth Vets - Horsforth,Dog (10-25kg),Beechwood Veterinary Group Headingley Surgery,p466,2.5,VetPartners,https://www.beechwoodvets.com/prices,0,340.33,52.5,50.0,52.5,26.0,21.0,138.33
+Horsforth Vets - Horsforth,Dog (10-25kg),Holly House Vets - Hospital Moortown,p478,4.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/holly-house-vets-hospital-moortown/prices,0,422.73,63.0,55.0,55.0,39.0,27.4,183.33
+Horsforth Vets - Horsforth,Cat,Holly House Vets - Hospital Moortown,p478,4.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/holly-house-vets-hospital-moortown/prices,0,367.73,63.0,,55.0,39.0,27.4,183.33
+Horsforth Vets - Horsforth,Dog (10-25kg),Holly House Vets - Moor Allerton,p477,3.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/holly-house-vets-moor-allerton/prices,0,435.33,63.0,55.0,55.0,39.0,40.0,183.33
+Horsforth Vets - Horsforth,Cat,Holly House Vets - Moor Allerton,p477,3.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/holly-house-vets-moor-allerton/prices,0,380.33,63.0,,55.0,39.0,40.0,183.33
+Horsforth Vets - Horsforth,Dog (10-25kg),Towerwood Vets - Cookridge,p464,2.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/towerwood-vets-cookridge/prices,0,379.33,67.0,47.0,53.0,37.0,22.0,153.33
+Horsforth Vets - Horsforth,Cat,Towerwood Vets - Cookridge,p464,2.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/towerwood-vets-cookridge/prices,0,332.33,67.0,,53.0,37.0,22.0,153.33
+Horsforth Vets - Horsforth,Dog (10-25kg),Towerwood Vets - Greengates,p470,2.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/towerwood-vets-greengates/prices,0,379.33,67.0,47.0,53.0,37.0,22.0,153.33
+Horsforth Vets - Horsforth,Cat,Towerwood Vets - Greengates,p470,2.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/towerwood-vets-greengates/prices,0,332.33,67.0,,53.0,37.0,22.0,153.33
+Horsforth Vets - Horsforth,Dog (10-25kg),White Cross Vets - Eccleshill,p475,3.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-eccleshill/prices,0,410.0,63.0,63.0,55.0,33.0,31.0,165.0
+Horsforth Vets - Horsforth,Cat,White Cross Vets - Eccleshill,p475,3.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-eccleshill/prices,0,347.0,63.0,,55.0,33.0,31.0,165.0
+Horsforth Vets - Horsforth,Dog (10-25kg),White Cross Vets - Guiseley,p479,4.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-guiseley/prices,0,410.0,63.0,63.0,55.0,33.0,31.0,165.0
+Horsforth Vets - Horsforth,Cat,White Cross Vets - Guiseley,p479,4.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-guiseley/prices,0,347.0,63.0,,55.0,33.0,31.0,165.0
+Horsforth Vets - Horsforth,Dog (10-25kg),White Cross Vets - Stanningley,p462,1.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-stanningley/prices,0,305.0,25.0,25.0,50.0,20.0,20.0,165.0
+Horsforth Vets - Horsforth,Cat,White Cross Vets - Stanningley,p462,1.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/white-cross-vets-stanningley/prices,0,280.0,25.0,,50.0,20.0,20.0,165.0
+Horsforth Vets - Horsforth,Dog (10-25kg),Yorkshire Vets - Armley,p474,3.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/yorkshire-vets-armley/prices,0,398.0,63.0,50.0,55.0,30.0,35.0,165.0
+Horsforth Vets - Horsforth,Cat,Yorkshire Vets - Armley,p474,3.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/yorkshire-vets-armley/prices,0,348.0,63.0,,55.0,30.0,35.0,165.0
+Horsforth Vets - Horsforth,Dog (10-25kg),Yorkshire Vets - Horsforth,p460,1.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/yorkshire-vets-horsforth/prices,0,398.0,63.0,50.0,55.0,30.0,35.0,165.0
+Horsforth Vets - Horsforth,Cat,Yorkshire Vets - Horsforth,p460,1.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/yorkshire-vets-horsforth/prices,0,348.0,63.0,,55.0,30.0,35.0,165.0
+Horsforth Vets - Horsforth,Dog (10-25kg),Yorkshire Vets - Hospital Thornbury,p473,3.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/yorkshire-vets-hospital-thornbury/prices,0,398.0,63.0,50.0,55.0,30.0,35.0,165.0
+Horsforth Vets - Horsforth,Cat,Yorkshire Vets - Hospital Thornbury,p473,3.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/yorkshire-vets-hospital-thornbury/prices,0,348.0,63.0,,55.0,30.0,35.0,165.0
+Horsforth Vets - Horsforth,Dog (10-25kg),Yorkshire Vets - Meanwood,p472,3.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/yorkshire-vets-meanwood/prices,0,398.0,63.0,50.0,55.0,30.0,35.0,165.0
+Horsforth Vets - Horsforth,Cat,Yorkshire Vets - Meanwood,p472,3.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/yorkshire-vets-meanwood/prices,0,348.0,63.0,,55.0,30.0,35.0,165.0
+Drove Vets - Hospital Croft Road,Dog (10-25kg),Swindon Bridgemead Vets4Pets,p522,1.7,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,322.0,67.0,57.0,55.0,22.0,21.0,100.0
+Drove Vets - Hospital Croft Road,Cat,Swindon Bridgemead Vets4Pets,p522,1.7,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,250.33,69.0,,55.0,22.0,21.0,83.33
+Drove Vets - Hospital Croft Road,Cat,Swindon Vets4Pets,p528,3.5,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon/,0,253.0,67.0,,50.0,20.0,16.0,100.0
+Drove Vets - Hospital Croft Road,Dog (10-25kg),Purton Vets - Purton,p529,4.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,471.33,75.0,63.0,55.0,37.0,38.0,203.33
+Drove Vets - Hospital Croft Road,Cat,Purton Vets - Purton,p529,4.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,408.33,75.0,,55.0,37.0,38.0,203.33
+Drove Vets - Hospital Croft Road,Dog (10-25kg),Shaw Vets - Shaw,p525,3.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,445.33,70.0,59.0,59.0,37.0,37.0,183.33
+Drove Vets - Hospital Croft Road,Cat,Shaw Vets - Shaw,p525,3.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,386.33,70.0,,59.0,37.0,37.0,183.33
+Drove Vets - Abbey Meads,Dog (10-25kg),Swindon Bridgemead Vets4Pets,p522,2.9,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,322.0,67.0,57.0,55.0,22.0,21.0,100.0
+Drove Vets - Abbey Meads,Cat,Swindon Bridgemead Vets4Pets,p522,2.9,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,250.33,69.0,,55.0,22.0,21.0,83.33
+Drove Vets - Abbey Meads,Cat,Swindon Vets4Pets,p528,3.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon/,0,253.0,67.0,,50.0,20.0,16.0,100.0
+Drove Vets - Abbey Meads,Dog (10-25kg),Archway Veterinary Surgery Highworth,p530,4.2,VetPartners,https://www.archwayvets.co.uk/prices,0,370.35,70.0,60.0,57.5,30.0,21.0,131.85
+Drove Vets - Abbey Meads,Cat,Archway Veterinary Surgery Highworth,p530,4.2,VetPartners,https://www.archwayvets.co.uk/prices,0,273.85,80.0,,57.5,30.0,21.0,85.35
+Drove Vets - Abbey Meads,Dog (10-25kg),Purton Vets - Purton,p529,3.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,471.33,75.0,63.0,55.0,37.0,38.0,203.33
+Drove Vets - Abbey Meads,Cat,Purton Vets - Purton,p529,3.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,408.33,75.0,,55.0,37.0,38.0,203.33
+Drove Vets - Abbey Meads,Dog (10-25kg),Shaw Vets - Shaw,p525,2.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,445.33,70.0,59.0,59.0,37.0,37.0,183.33
+Drove Vets - Abbey Meads,Cat,Shaw Vets - Shaw,p525,2.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,386.33,70.0,,59.0,37.0,37.0,183.33
+Drove Vets - Stratton,Dog (10-25kg),Swindon Bridgemead Vets4Pets,p522,3.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,322.0,67.0,57.0,55.0,22.0,21.0,100.0
+Drove Vets - Stratton,Cat,Swindon Bridgemead Vets4Pets,p522,3.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,250.33,69.0,,55.0,22.0,21.0,83.33
+Drove Vets - Stratton,Cat,Swindon Vets4Pets,p528,0.9,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon/,0,253.0,67.0,,50.0,20.0,16.0,100.0
+Drove Vets - Stratton,Dog (10-25kg),Archway Veterinary Surgery Highworth,p530,3.8,VetPartners,https://www.archwayvets.co.uk/prices,0,370.35,70.0,60.0,57.5,30.0,21.0,131.85
+Drove Vets - Stratton,Cat,Archway Veterinary Surgery Highworth,p530,3.8,VetPartners,https://www.archwayvets.co.uk/prices,0,273.85,80.0,,57.5,30.0,21.0,85.35
+Drove Vets - Stratton,Dog (10-25kg),Purton Vets - Purton,p529,5.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,471.33,75.0,63.0,55.0,37.0,38.0,203.33
+Drove Vets - Stratton,Cat,Purton Vets - Purton,p529,5.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,408.33,75.0,,55.0,37.0,38.0,203.33
+Drove Vets - Stratton,Dog (10-25kg),Shaw Vets - Shaw,p525,3.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,445.33,70.0,59.0,59.0,37.0,37.0,183.33
+Drove Vets - Stratton,Cat,Shaw Vets - Shaw,p525,3.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,386.33,70.0,,59.0,37.0,37.0,183.33
+Drove Vets - Ridgeway Farm,Dog (10-25kg),Swindon Bridgemead Vets4Pets,p522,2.0,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,322.0,67.0,57.0,55.0,22.0,21.0,100.0
+Drove Vets - Ridgeway Farm,Cat,Swindon Bridgemead Vets4Pets,p522,2.0,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,250.33,69.0,,55.0,22.0,21.0,83.33
+Drove Vets - Ridgeway Farm,Cat,Swindon Vets4Pets,p528,4.6,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon/,0,253.0,67.0,,50.0,20.0,16.0,100.0
+Drove Vets - Ridgeway Farm,Dog (10-25kg),Purton Vets - Purton,p529,1.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,471.33,75.0,63.0,55.0,37.0,38.0,203.33
+Drove Vets - Ridgeway Farm,Cat,Purton Vets - Purton,p529,1.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,408.33,75.0,,55.0,37.0,38.0,203.33
+Drove Vets - Ridgeway Farm,Dog (10-25kg),Shaw Vets - Shaw,p525,1.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,445.33,70.0,59.0,59.0,37.0,37.0,183.33
+Drove Vets - Ridgeway Farm,Cat,Shaw Vets - Shaw,p525,1.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,386.33,70.0,,59.0,37.0,37.0,183.33
+Drove Vets - Royal Wootton Bassett,Dog (10-25kg),Swindon Bridgemead Vets4Pets,p522,4.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,322.0,67.0,57.0,55.0,22.0,21.0,100.0
+Drove Vets - Royal Wootton Bassett,Cat,Swindon Bridgemead Vets4Pets,p522,4.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-swindon/vets4pets-swindon-bridgemead/,0,250.33,69.0,,55.0,22.0,21.0,83.33
+Drove Vets - Royal Wootton Bassett,Dog (10-25kg),Purton Vets - Purton,p529,3.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,471.33,75.0,63.0,55.0,37.0,38.0,203.33
+Drove Vets - Royal Wootton Bassett,Cat,Purton Vets - Purton,p529,3.5,IVC Evidensia,https://ivc.co.uk/find-a-vet/purton-vets-purton/prices,0,408.33,75.0,,55.0,37.0,38.0,203.33
+Drove Vets - Royal Wootton Bassett,Dog (10-25kg),Shaw Vets - Shaw,p525,3.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,445.33,70.0,59.0,59.0,37.0,37.0,183.33
+Drove Vets - Royal Wootton Bassett,Cat,Shaw Vets - Shaw,p525,3.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/shaw-vets-shaw/prices,0,386.33,70.0,,59.0,37.0,37.0,183.33
+Drove Vets - Marlborough,Dog (10-25kg),Hungerford Vet Hospital Hungerford,p540,7.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/hungerford-vet-hospital-hungerford/prices,0,387.0,70.0,55.0,60.0,37.0,20.0,145.0
+Drove Vets - Marlborough,Cat,Hungerford Vet Hospital Hungerford,p540,7.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/hungerford-vet-hospital-hungerford/prices,0,332.0,70.0,,60.0,37.0,20.0,145.0
+Drove Vets - Marlborough,Dog (10-25kg),Pewsey Vets - Pewsey,p539,6.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/pewsey-vets-pewsey/prices,0,387.0,70.0,55.0,60.0,37.0,20.0,145.0
+Drove Vets - Marlborough,Cat,Pewsey Vets - Pewsey,p539,6.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/pewsey-vets-pewsey/prices,0,332.0,70.0,,60.0,37.0,20.0,145.0
+Fauna Vets - Northwood,Dog (10-25kg),Medivet North Harrow,p394,3.5,Medivet,https://www.medivetgroup.com/vet-practices/north-harrow/,0,442.0,73.0,61.0,72.0,25.0,21.0,190.0
+Fauna Vets - Northwood,Cat,Medivet North Harrow,p394,3.5,Medivet,https://www.medivetgroup.com/vet-practices/north-harrow/,0,363.67,90.0,,72.0,25.0,21.0,155.67
+Fauna Vets - Northwood,Dog (10-25kg),Medivet South Harrow,p358,4.6,Medivet,https://www.medivetgroup.com/vet-practices/south-harrow/,0,387.33,86.0,71.0,65.0,24.0,21.0,120.33
+Fauna Vets - Northwood,Cat,Medivet South Harrow,p358,4.6,Medivet,https://www.medivetgroup.com/vet-practices/south-harrow/,0,296.0,86.0,,65.0,24.0,21.0,100.0
+Fauna Vets - Northwood,Dog (10-25kg),Medivet Ickenham,p430,3.3,Medivet,https://www.medivetgroup.com/vet-practices/ickenham/,0,350.67,75.0,62.0,60.0,25.0,21.0,107.67
+Fauna Vets - Northwood,Cat,Medivet Ickenham,p430,3.3,Medivet,https://www.medivetgroup.com/vet-practices/ickenham/,0,283.67,75.0,,60.0,25.0,21.0,102.67
+Fauna Vets - Northwood,Dog (10-25kg),Medivet Bushey Heath,p552,3.9,Medivet,https://www.medivetgroup.com/vet-practices/bushey-heath/,0,385.67,88.0,73.0,71.0,25.0,21.0,107.67
+Fauna Vets - Northwood,Cat,Medivet Bushey Heath,p552,3.9,Medivet,https://www.medivetgroup.com/vet-practices/bushey-heath/,0,312.67,93.0,,71.0,25.0,21.0,102.67
+Fauna Vets - Northwood,Dog (10-25kg),Medivet Carpenders Park,p545,2.2,Medivet,https://www.medivetgroup.com/vet-practices/carpenders-park/,0,356.33,81.0,67.0,63.0,22.0,21.0,102.33
+Fauna Vets - Northwood,Cat,Medivet Carpenders Park,p545,2.2,Medivet,https://www.medivetgroup.com/vet-practices/carpenders-park/,0,288.67,80.0,,63.0,22.0,21.0,102.67
+Fauna Vets - Northwood,Dog (10-25kg),Medivet Croxley Green,p546,2.7,Medivet,https://www.medivetgroup.com/vet-practices/croxley-green/,0,369.0,76.0,63.0,68.0,25.0,21.0,116.0
+Fauna Vets - Northwood,Cat,Medivet Croxley Green,p546,2.7,Medivet,https://www.medivetgroup.com/vet-practices/croxley-green/,0,293.0,79.0,,68.0,25.0,21.0,100.0
+Fauna Vets - Northwood,Dog (10-25kg),Medivet Denham,p553,3.9,Medivet,https://www.medivetgroup.com/vet-practices/denham/,0,328.67,69.0,57.0,59.0,25.0,21.0,97.67
+Fauna Vets - Northwood,Cat,Medivet Denham,p553,3.9,Medivet,https://www.medivetgroup.com/vet-practices/denham/,0,267.67,70.0,,59.0,25.0,21.0,92.67
+Fauna Vets - Northwood,Dog (10-25kg),Medivet Pinner,p543,1.7,Medivet,https://www.medivetgroup.com/vet-practices/pinner/,0,385.67,88.0,73.0,71.0,25.0,21.0,107.67
+Fauna Vets - Northwood,Cat,Medivet Pinner,p543,1.7,Medivet,https://www.medivetgroup.com/vet-practices/pinner/,0,312.67,93.0,,71.0,25.0,21.0,102.67
+Fauna Vets - Northwood,Dog (10-25kg),Medivet Stanmore,p556,5.0,Medivet,https://www.medivetgroup.com/vet-practices/stanmore/,0,365.0,85.0,71.0,65.0,15.0,21.0,108.0
+Fauna Vets - Northwood,Cat,Medivet Stanmore,p556,5.0,Medivet,https://www.medivetgroup.com/vet-practices/stanmore/,0,291.0,85.0,,65.0,15.0,21.0,105.0
+Fauna Vets - Northwood,Dog (10-25kg),Blythwood Vets Bushey,p549,3.4,Independent / other,https://www.blythwood.com/about-us/procedures-pricing,0,416.4,90.0,65.0,62.0,37.0,21.4,141.0
+Fauna Vets - Northwood,Cat,Blythwood Vets Bushey,p549,3.4,Independent / other,https://www.blythwood.com/about-us/procedures-pricing,0,326.07,90.0,,62.0,37.0,21.4,115.67
+Fauna Vets - Northwood,Dog (10-25kg),Joel Veterinary Centre,p542,1.4,CVS,https://www.cvsvets.com/south-east/joel-veterinary-centre/pricing,0,531.4,94.0,62.0,80.0,37.0,27.0,231.4
+Fauna Vets - Northwood,Cat,Joel Veterinary Centre,p542,1.4,CVS,https://www.cvsvets.com/south-east/joel-veterinary-centre/pricing,0,435.77,105.0,,80.0,37.0,27.0,186.77
+Fauna Vets - Northwood,Dog (10-25kg),Park Vets - Watford,p551,3.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/park-vets-watford/prices,0,443.0,80.0,67.0,63.0,37.0,31.0,165.0
+Fauna Vets - Northwood,Cat,Park Vets - Watford,p551,3.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/park-vets-watford/prices,0,376.0,80.0,,63.0,37.0,31.0,165.0
+ScotVet - Baillieston,Dog (10-25kg),Dennistoun Veterinary Centre,p597,4.3,CVS,https://www.cvsvets.com/scotland/dennistoun-veterinary-centre/pricing,0,476.63,84.0,57.0,66.0,39.0,27.0,203.63
+ScotVet - Baillieston,Cat,Dennistoun Veterinary Centre,p597,4.3,CVS,https://www.cvsvets.com/scotland/dennistoun-veterinary-centre/pricing,0,381.36,85.0,,66.0,39.0,27.0,164.36
+ScotVet - Baillieston,Dog (10-25kg),Bishopbriggs Vets - Chryston,p592,3.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/bishopbriggs-vets-chryston/prices,0,412.0,75.0,63.0,63.0,35.0,31.0,145.0
+ScotVet - Baillieston,Cat,Bishopbriggs Vets - Chryston,p592,3.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/bishopbriggs-vets-chryston/prices,0,349.0,75.0,,63.0,35.0,31.0,145.0
+ScotVet - Baillieston,Dog (10-25kg),Glenbrae Vets - Muirhead,p591,3.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/glenbrae-vets-muirhead/prices,0,449.33,75.0,63.0,60.0,33.0,35.0,183.33
+ScotVet - Baillieston,Cat,Glenbrae Vets - Muirhead,p591,3.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/glenbrae-vets-muirhead/prices,0,386.33,75.0,,60.0,33.0,35.0,183.33
+ScotVet - Baillieston,Dog (10-25kg),Taylor Vets - Cathkin,p595,4.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/taylor-vets-cathkin/prices,0,401.0,67.0,59.0,60.0,37.0,33.0,145.0
+ScotVet - Baillieston,Cat,Taylor Vets - Cathkin,p595,4.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/taylor-vets-cathkin/prices,0,342.0,67.0,,60.0,37.0,33.0,145.0
+ScotVet - Sandyhills,Cat,East Kilbride Vets for Pets,p600,5.0,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-for-pets-east-kilbride/,0,268.0,70.0,,52.0,10.0,21.0,115.0
+ScotVet - Sandyhills,Dog (10-25kg),Dennistoun Veterinary Centre,p597,2.6,CVS,https://www.cvsvets.com/scotland/dennistoun-veterinary-centre/pricing,0,476.63,84.0,57.0,66.0,39.0,27.0,203.63
+ScotVet - Sandyhills,Cat,Dennistoun Veterinary Centre,p597,2.6,CVS,https://www.cvsvets.com/scotland/dennistoun-veterinary-centre/pricing,0,381.36,85.0,,66.0,39.0,27.0,164.36
+ScotVet - Sandyhills,Dog (10-25kg),Bishopbriggs Vets - Bishopbriggs,p602,4.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/bishopbriggs-vets-bishopbriggs/prices,0,412.0,75.0,63.0,63.0,35.0,31.0,145.0
+ScotVet - Sandyhills,Cat,Bishopbriggs Vets - Bishopbriggs,p602,4.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/bishopbriggs-vets-bishopbriggs/prices,0,349.0,75.0,,63.0,35.0,31.0,145.0
+ScotVet - Sandyhills,Dog (10-25kg),Bishopbriggs Vets - Chryston,p592,4.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/bishopbriggs-vets-chryston/prices,0,412.0,75.0,63.0,63.0,35.0,31.0,145.0
+ScotVet - Sandyhills,Cat,Bishopbriggs Vets - Chryston,p592,4.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/bishopbriggs-vets-chryston/prices,0,349.0,75.0,,63.0,35.0,31.0,145.0
+ScotVet - Sandyhills,Dog (10-25kg),Glenbrae Vets - Muirhead,p591,3.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/glenbrae-vets-muirhead/prices,0,449.33,75.0,63.0,60.0,33.0,35.0,183.33
+ScotVet - Sandyhills,Cat,Glenbrae Vets - Muirhead,p591,3.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/glenbrae-vets-muirhead/prices,0,386.33,75.0,,60.0,33.0,35.0,183.33
+ScotVet - Sandyhills,Dog (10-25kg),Taylor Vets - Cathkin,p595,3.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/taylor-vets-cathkin/prices,0,401.0,67.0,59.0,60.0,37.0,33.0,145.0
+ScotVet - Sandyhills,Cat,Taylor Vets - Cathkin,p595,3.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/taylor-vets-cathkin/prices,0,342.0,67.0,,60.0,37.0,33.0,145.0
+ScotVet - Sandyhills,Dog (10-25kg),The Veterinary Centre Glasgow,p599,3.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-veterinary-centre-glasgow/prices,0,450.0,75.0,67.0,60.0,50.0,33.0,165.0
+ScotVet - Sandyhills,Cat,The Veterinary Centre Glasgow,p599,3.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-veterinary-centre-glasgow/prices,0,383.0,75.0,,60.0,50.0,33.0,165.0
+Thrums Vets - Kirriemuir,Dog (10-25kg),Abbey Vets - Forfar,p635,4.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/abbey-vets-forfar/prices,0,417.0,80.0,60.0,59.0,37.0,36.0,145.0
+Thrums Vets - Kirriemuir,Cat,Abbey Vets - Forfar,p635,4.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/abbey-vets-forfar/prices,0,357.0,80.0,,59.0,37.0,36.0,145.0
+Thrums Vets - Forfar,Dog (10-25kg),Abbey Vets - Forfar,p635,0.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/abbey-vets-forfar/prices,0,417.0,80.0,60.0,59.0,37.0,36.0,145.0
+Thrums Vets - Forfar,Cat,Abbey Vets - Forfar,p635,0.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/abbey-vets-forfar/prices,0,357.0,80.0,,59.0,37.0,36.0,145.0
+Thrums Vets - Scone,Dog (10-25kg),Tay Valley Vets,p639,2.1,VetPartners,https://tayvalleyvets.co.uk/prices,0,379.75,75.98,55.0,59.98,20.39,21.0,147.4
+Thrums Vets - Scone,Cat,Tay Valley Vets,p639,2.1,VetPartners,https://tayvalleyvets.co.uk/prices,0,311.56,64.99,,59.98,20.39,21.0,145.2
+Thrums Vets - Scone,Dog (10-25kg),Fair City Vets - Perth,p638,2.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/fair-city-vets-perth/prices,0,447.0,80.0,73.0,59.0,30.0,40.0,165.0
+Thrums Vets - Scone,Cat,Fair City Vets - Perth,p638,2.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/fair-city-vets-perth/prices,0,374.0,80.0,,59.0,30.0,40.0,165.0
+Thrums Vets - Scone,Dog (10-25kg),Tower Vets - Perth,p642,3.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/tower-vets-perth/prices,0,410.0,80.0,70.0,59.0,25.0,31.0,145.0
+Thrums Vets - Scone,Cat,Tower Vets - Perth,p642,3.8,IVC Evidensia,https://ivc.co.uk/find-a-vet/tower-vets-perth/prices,0,340.0,80.0,,59.0,25.0,31.0,145.0
+Huntsbridge Vets - Huntingdon,Dog (10-25kg),Medivet Brampton,p645,2.2,Medivet,https://www.medivetgroup.com/vet-practices/brampton/,0,362.33,72.0,60.0,59.0,25.0,21.0,125.33
+Huntsbridge Vets - Huntingdon,Cat,Medivet Brampton,p645,2.2,Medivet,https://www.medivetgroup.com/vet-practices/brampton/,0,293.33,75.0,,59.0,25.0,21.0,113.33
+Huntsbridge Vets - Huntingdon,Dog (10-25kg),Huntingdon Vets for Pets,p643,0.5,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-cambridgeshire/vets-for-pets-huntingdon/,0,302.33,69.0,50.0,54.0,15.0,21.0,93.33
+Huntsbridge Vets - Huntingdon,Dog (10-25kg),Cromwell Vets,p647,5.0,Linnaeus / AniCura (Mars),https://www.cromwellvets.co.uk/about-us/procedures-pricing,0,417.07,90.0,70.0,62.0,24.0,21.4,149.67
+Huntsbridge Vets - Huntingdon,Cat,Cromwell Vets,p647,5.0,Linnaeus / AniCura (Mars),https://www.cromwellvets.co.uk/about-us/procedures-pricing,0,330.07,90.0,,62.0,24.0,21.4,132.67
+Filey Vets - Filey,Dog (10-25kg),Cundall & Duffy Veterinary Centre,p658,6.8,CVS,https://www.cvsvets.com/yorkshire-and-humber/cundall-and-duffy-veterinary-centre/pricing,0,465.63,84.0,56.0,65.0,30.0,27.0,203.63
+Filey Vets - Filey,Cat,Cundall & Duffy Veterinary Centre,p658,6.8,CVS,https://www.cvsvets.com/yorkshire-and-humber/cundall-and-duffy-veterinary-centre/pricing,0,370.36,84.0,,65.0,30.0,27.0,164.36
+Filey Vets - Filey,Dog (10-25kg),Priory Vets - Bridlington,p659,8.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/priory-vets-bridlington/prices,0,444.33,63.0,55.0,55.0,35.0,33.0,203.33
+Filey Vets - Filey,Cat,Priory Vets - Bridlington,p659,8.7,IVC Evidensia,https://ivc.co.uk/find-a-vet/priory-vets-bridlington/prices,0,389.33,63.0,,55.0,35.0,33.0,203.33
+Fenton Vets - Haverfordwest,Dog (10-25kg),Medivet Milford Haven,p664,6.1,Medivet,https://www.medivetgroup.com/vet-practices/milford-haven/,0,349.67,73.0,61.0,60.0,25.0,21.0,109.67
+Fenton Vets - Haverfordwest,Cat,Medivet Milford Haven,p664,6.1,Medivet,https://www.medivetgroup.com/vet-practices/milford-haven/,0,285.67,73.0,,60.0,25.0,21.0,106.67
+Fenton Vets - Haverfordwest,Dog (10-25kg),Medivet Pembroke,p666,9.0,Medivet,https://www.medivetgroup.com/vet-practices/pembroke/,0,349.67,73.0,61.0,60.0,25.0,21.0,109.67
+Fenton Vets - Haverfordwest,Cat,Medivet Pembroke,p666,9.0,Medivet,https://www.medivetgroup.com/vet-practices/pembroke/,0,285.67,73.0,,60.0,25.0,21.0,106.67
+Fenton Vets - Haverfordwest,Dog (10-25kg),The Oak Vets - Clarbeston Road,p663,5.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-oak-vets-clarbeston-road/prices,0,382.0,70.0,59.0,53.0,22.0,33.0,145.0
+Fenton Vets - Haverfordwest,Cat,The Oak Vets - Clarbeston Road,p663,5.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-oak-vets-clarbeston-road/prices,0,323.0,70.0,,53.0,22.0,33.0,145.0
+Fenton Vets - Haverfordwest,Dog (10-25kg),The Oak Vets - Haverfordwest,p662,0.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-oak-vets-haverfordwest/prices,0,382.0,70.0,59.0,53.0,22.0,33.0,145.0
+Fenton Vets - Haverfordwest,Cat,The Oak Vets - Haverfordwest,p662,0.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-oak-vets-haverfordwest/prices,0,323.0,70.0,,53.0,22.0,33.0,145.0
+Fenton Vets - Pembroke Dock,Dog (10-25kg),Medivet Milford Haven,p664,4.7,Medivet,https://www.medivetgroup.com/vet-practices/milford-haven/,0,349.67,73.0,61.0,60.0,25.0,21.0,109.67
+Fenton Vets - Pembroke Dock,Cat,Medivet Milford Haven,p664,4.7,Medivet,https://www.medivetgroup.com/vet-practices/milford-haven/,0,285.67,73.0,,60.0,25.0,21.0,106.67
+Fenton Vets - Pembroke Dock,Dog (10-25kg),Medivet Pembroke,p666,1.3,Medivet,https://www.medivetgroup.com/vet-practices/pembroke/,0,349.67,73.0,61.0,60.0,25.0,21.0,109.67
+Fenton Vets - Pembroke Dock,Cat,Medivet Pembroke,p666,1.3,Medivet,https://www.medivetgroup.com/vet-practices/pembroke/,0,285.67,73.0,,60.0,25.0,21.0,106.67
+Fenton Vets - Pembroke Dock,Dog (10-25kg),The Oak Vets - Haverfordwest,p662,8.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-oak-vets-haverfordwest/prices,0,382.0,70.0,59.0,53.0,22.0,33.0,145.0
+Fenton Vets - Pembroke Dock,Cat,The Oak Vets - Haverfordwest,p662,8.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/the-oak-vets-haverfordwest/prices,0,323.0,70.0,,53.0,22.0,33.0,145.0
+Fenton Vets - Pembroke Dock,Dog (10-25kg),Market Hall Veterinary Centre - Kilgetty,p667,9.2,CVS,https://www.cvsvets.com/wales/market-hall-veterinary-centre-kilgetty/pricing,0,390.3,76.0,50.0,52.0,30.0,27.0,155.3
+Fenton Vets - Pembroke Dock,Cat,Market Hall Veterinary Centre - Kilgetty,p667,9.2,CVS,https://www.cvsvets.com/wales/market-hall-veterinary-centre-kilgetty/pricing,0,310.34,76.0,,52.0,30.0,27.0,125.34
+Oxford Vet Clinic - Marston,Dog (10-25kg),Medivet East Oxford,p678,3.0,Medivet,https://www.medivetgroup.com/vet-practices/east-oxford/,0,341.33,74.0,61.0,62.0,25.0,21.0,98.33
+Oxford Vet Clinic - Marston,Cat,Medivet East Oxford,p678,3.0,Medivet,https://www.medivetgroup.com/vet-practices/east-oxford/,0,286.33,79.0,,62.0,25.0,21.0,99.33
+Oxford Vet Clinic - Marston,Dog (10-25kg),Medivet Kidlington,p681,4.6,Medivet,https://www.medivetgroup.com/vet-practices/kidlington/,0,379.33,84.0,70.0,64.0,25.0,21.0,115.33
+Oxford Vet Clinic - Marston,Cat,Medivet Kidlington,p681,4.6,Medivet,https://www.medivetgroup.com/vet-practices/kidlington/,0,297.33,88.0,,64.0,25.0,21.0,99.33
+Oxford Vet Clinic - Marston,Dog (10-25kg),Medivet North Oxford,p670,1.4,Medivet,https://www.medivetgroup.com/vet-practices/north-oxford/,0,362.33,75.0,62.0,64.0,25.0,21.0,115.33
+Oxford Vet Clinic - Marston,Cat,Medivet North Oxford,p670,1.4,Medivet,https://www.medivetgroup.com/vet-practices/north-oxford/,0,293.33,84.0,,64.0,25.0,21.0,99.33
+Oxford Vet Clinic - Marston,Dog (10-25kg),Oxford Cowley Vets for Pets,p675,2.5,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-oxford/vets-for-pets-oxford-cowley/,0,345.33,62.0,54.0,49.0,18.0,21.0,141.33
+Oxford Vet Clinic - Marston,Cat,Oxford Cowley Vets for Pets,p675,2.5,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-oxford/vets-for-pets-oxford-cowley/,0,288.0,67.0,,49.0,18.0,21.0,133.0
+Oxford Vet Clinic - Marston,Dog (10-25kg),Beaumont Veterinary Centre - Botley,p674,2.4,CVS,https://www.cvsvets.com/south-east/beaumont-veterinary-centre-botley/pricing,0,520.4,96.0,64.0,71.0,31.0,27.0,231.4
+Oxford Vet Clinic - Marston,Cat,Beaumont Veterinary Centre - Botley,p674,2.4,CVS,https://www.cvsvets.com/south-east/beaumont-veterinary-centre-botley/pricing,0,411.77,96.0,,71.0,31.0,27.0,186.77
+Oxford Vet Clinic - Marston,Dog (10-25kg),Beaumont Veterinary Centre - Headington,p669,1.3,CVS,https://www.cvsvets.com/south-east/beaumont-veterinary-centre-headington/pricing,0,520.4,96.0,64.0,71.0,31.0,27.0,231.4
+Oxford Vet Clinic - Marston,Cat,Beaumont Veterinary Centre - Headington,p669,1.3,CVS,https://www.cvsvets.com/south-east/beaumont-veterinary-centre-headington/pricing,0,411.77,96.0,,71.0,31.0,27.0,186.77
+Oxford Vet Clinic - Marston,Dog (10-25kg),Beaumont Veterinary Centre - Kidlington,p680,4.0,CVS,https://www.cvsvets.com/south-east/beaumont-veterinary-centre-kidlington/pricing,0,520.4,96.0,64.0,71.0,31.0,27.0,231.4
+Oxford Vet Clinic - Marston,Cat,Beaumont Veterinary Centre - Kidlington,p680,4.0,CVS,https://www.cvsvets.com/south-east/beaumont-veterinary-centre-kidlington/pricing,0,411.77,96.0,,71.0,31.0,27.0,186.77
+Endrick Vets - Killearn,Cat,Bearsden Vets for Pets,p625,8.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-glasgow/vets4pets-bearsden/,0,314.67,83.5,,57.0,21.5,21.0,131.67
+Endrick Vets - Killearn,Dog (10-25kg),Drumchapel Vets for Pets,p631,8.9,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-drumchapel/,0,381.33,78.0,68.0,56.0,25.0,21.0,133.33
+Endrick Vets - Killearn,Cat,Drumchapel Vets for Pets,p631,8.9,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-drumchapel/,0,280.0,78.0,,56.0,25.0,21.0,100.0
+Endrick Vets - Killearn,Dog (10-25kg),Dumbarton Vets for Pets,p695,9.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-dumbarton/,0,356.17,70.5,58.0,58.0,23.0,20.0,126.67
+Endrick Vets - Killearn,Cat,Dumbarton Vets for Pets,p695,9.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-dumbarton/,0,284.57,70.5,,58.0,23.0,20.0,113.07
+Endrick Vets - Killearn,Dog (10-25kg),Bearsden Veterinary Centre,p627,8.0,CVS,https://www.cvsvets.com/scotland/bearsden-veterinary-centre/pricing,0,482.63,84.0,57.0,68.0,43.0,27.0,203.63
+Endrick Vets - Killearn,Cat,Bearsden Veterinary Centre,p627,8.0,CVS,https://www.cvsvets.com/scotland/bearsden-veterinary-centre/pricing,0,397.36,95.0,,68.0,43.0,27.0,164.36
+Endrick Vets - Killearn,Dog (10-25kg),Glenbrae Vets - Bearsden,p630,7.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/glenbrae-vets-bearsden/prices,0,449.33,75.0,63.0,60.0,33.0,35.0,183.33
+Endrick Vets - Killearn,Cat,Glenbrae Vets - Bearsden,p630,7.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/glenbrae-vets-bearsden/prices,0,386.33,75.0,,60.0,33.0,35.0,183.33
+Endrick Vets - Killearn,Dog (10-25kg),Boyce And Houston Vets - Clydebank,p694,8.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/boyce-and-houston-vets-clydebank/prices,0,401.0,80.0,65.0,60.0,30.0,21.0,145.0
+Endrick Vets - Killearn,Cat,Boyce And Houston Vets - Clydebank,p694,8.6,IVC Evidensia,https://ivc.co.uk/find-a-vet/boyce-and-houston-vets-clydebank/prices,0,336.0,80.0,,60.0,30.0,21.0,145.0
+Endrick Vets - Killearn,Dog (10-25kg),Glenbrae Vets - Dumbarton,p696,9.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/glenbrae-vets-dumbarton/prices,0,449.33,75.0,63.0,60.0,33.0,35.0,183.33
+Endrick Vets - Killearn,Cat,Glenbrae Vets - Dumbarton,p696,9.3,IVC Evidensia,https://ivc.co.uk/find-a-vet/glenbrae-vets-dumbarton/prices,0,386.33,75.0,,60.0,33.0,35.0,183.33
+Endrick Vets - Killearn,Dog (10-25kg),Jackson Vets - Balfron,p692,1.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/jackson-vets-balfron/prices,0,382.0,67.0,53.0,59.0,37.0,21.0,145.0
+Endrick Vets - Killearn,Cat,Jackson Vets - Balfron,p692,1.0,IVC Evidensia,https://ivc.co.uk/find-a-vet/jackson-vets-balfron/prices,0,329.0,67.0,,59.0,37.0,21.0,145.0
+Endrick Vets - Killearn,Dog (10-25kg),Mckenzie Vets - Alexandria,p693,8.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/mckenzie-vets-alexandria/prices,0,417.33,67.0,57.0,55.0,24.0,31.0,183.33
+Endrick Vets - Killearn,Cat,Mckenzie Vets - Alexandria,p693,8.2,IVC Evidensia,https://ivc.co.uk/find-a-vet/mckenzie-vets-alexandria/prices,0,360.33,67.0,,55.0,24.0,31.0,183.33
+Bluebell Vets - Bursledon,Cat,Southampton Vets for Pets,p715,4.9,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-southampton/vets-for-pets-southampton/,0,316.5,79.5,,63.5,27.5,21.0,125.0
+Bluebell Vets - Bursledon,Dog (10-25kg),Bitterne Vets4Pets,p702,2.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-southampton/vets4pets-bitterne/,0,430.83,72.5,63.0,58.5,24.5,24.0,188.33
+Bluebell Vets - Bursledon,Cat,Bitterne Vets4Pets,p702,2.1,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets-in-southampton/vets4pets-bitterne/,0,346.17,72.5,,58.5,24.5,24.0,166.67
+Bluebell Vets - Bursledon,Cat,Hedge End Vets4Pets,p703,2.3,Pets at Home (Vets for Pets),https://vets.petsathome.com/practices/vets4pets-hedge-end/,0,359.17,80.5,,61.5,30.5,21.0,165.67
+Bluebell Vets - Bursledon,Dog (10-25kg),Adelaide Veterinary Centre,p697,0.6,VetPartners,https://www.adelaidevets.co.uk/prices,0,431.34,55.0,39.0,54.0,30.0,20.0,233.34
+Bluebell Vets - Bursledon,Cat,Adelaide Veterinary Centre,p697,0.6,VetPartners,https://www.adelaidevets.co.uk/prices,0,379.15,62.0,,54.0,30.0,20.0,213.15
+Bluebell Vets - Bursledon,Dog (10-25kg),Animed Veterinary Centre - Botley,p706,2.7,CVS,https://www.cvsvets.com/south-east/animed-veterinary-centre-botley/pricing,0,489.14,91.0,56.0,65.0,28.0,27.0,222.14
+Bluebell Vets - Bursledon,Cat,Animed Veterinary Centre - Botley,p706,2.7,CVS,https://www.cvsvets.com/south-east/animed-veterinary-centre-botley/pricing,0,390.3,91.0,,65.0,28.0,27.0,179.3
+Bluebell Vets - Bursledon,Dog (10-25kg),Animed Veterinary Centre - Hedge End,p705,2.6,CVS,https://www.cvsvets.com/south-east/animed-veterinary-centre-hedge-end/pricing,0,489.14,91.0,56.0,65.0,28.0,27.0,222.14
+Bluebell Vets - Bursledon,Cat,Animed Veterinary Centre - Hedge End,p705,2.6,CVS,https://www.cvsvets.com/south-east/animed-veterinary-centre-hedge-end/pricing,0,390.3,91.0,,65.0,28.0,27.0,179.3
+Bluebell Vets - Bursledon,Dog (10-25kg),Animed Veterinary Centre - Locks Heath,p709,3.5,CVS,https://www.cvsvets.com/south-east/animed-veterinary-centre-locks-heath/pricing,0,489.14,91.0,56.0,65.0,28.0,27.0,222.14
+Bluebell Vets - Bursledon,Cat,Animed Veterinary Centre - Locks Heath,p709,3.5,CVS,https://www.cvsvets.com/south-east/animed-veterinary-centre-locks-heath/pricing,0,390.3,91.0,,65.0,28.0,27.0,179.3
+Bluebell Vets - Bursledon,Dog (10-25kg),Animed Veterinary Centre - Hamble,p699,1.9,CVS,https://www.cvsvets.com/south-east/southampton/animed-veterinary-centre-hamble/pricing,0,466.63,85.0,56.0,65.0,30.0,27.0,203.63
+Bluebell Vets - Bursledon,Cat,Animed Veterinary Centre - Hamble,p699,1.9,CVS,https://www.cvsvets.com/south-east/southampton/animed-veterinary-centre-hamble/pricing,0,370.36,84.0,,65.0,30.0,27.0,164.36
+Bluebell Vets - Bursledon,Dog (10-25kg),Animed Veterinary Centre - Southampton,p712,4.4,CVS,https://www.cvsvets.com/south-east/southampton/animed-veterinary-centre-southampton/pricing,0,466.63,85.0,56.0,65.0,30.0,27.0,203.63
+Bluebell Vets - Bursledon,Cat,Animed Veterinary Centre - Southampton,p712,4.4,CVS,https://www.cvsvets.com/south-east/southampton/animed-veterinary-centre-southampton/pricing,0,370.36,84.0,,65.0,30.0,27.0,164.36
+Bluebell Vets - Bursledon,Dog (10-25kg),Seadown Veterinary Hospital - Hythe,p711,4.2,CVS,https://www.cvsvets.com/south-east/southampton/seadown-veterinary-hospital-hythe/pricing,0,438.12,76.0,57.0,66.0,27.0,27.0,185.12
+Bluebell Vets - Bursledon,Cat,Seadown Veterinary Hospital - Hythe,p711,4.2,CVS,https://www.cvsvets.com/south-east/southampton/seadown-veterinary-hospital-hythe/pricing,0,345.42,76.0,,66.0,27.0,27.0,149.42
+Bluebell Vets - Bursledon,Dog (10-25kg),Beech House Vets - Bitterne,p704,2.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/beech-house-vets-bitterne/prices,0,399.0,80.0,65.0,63.0,33.0,33.0,125.0
+Bluebell Vets - Bursledon,Cat,Beech House Vets - Bitterne,p704,2.4,IVC Evidensia,https://ivc.co.uk/find-a-vet/beech-house-vets-bitterne/prices,0,334.0,80.0,,63.0,33.0,33.0,125.0
+Bluebell Vets - Bursledon,Dog (10-25kg),Heathside Vets - Locks Heath,p707,2.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/heathside-vets-locks-heath/prices,0,437.17,80.0,65.0,63.0,33.0,34.5,161.67
+Bluebell Vets - Bursledon,Cat,Heathside Vets - Locks Heath,p707,2.9,IVC Evidensia,https://ivc.co.uk/find-a-vet/heathside-vets-locks-heath/prices,0,353.83,80.0,,63.0,33.0,34.5,143.33
+Bluebell Vets - Bursledon,Dog (10-25kg),Shield Vets - Hedge End,p701,2.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/shield-vets-hedge-end/prices,0,533.67,85.0,77.0,67.0,39.0,34.0,231.67
+Bluebell Vets - Bursledon,Cat,Shield Vets - Hedge End,p701,2.1,IVC Evidensia,https://ivc.co.uk/find-a-vet/shield-vets-hedge-end/prices,0,456.67,85.0,,67.0,39.0,34.0,231.67

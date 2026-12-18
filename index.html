@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purr-ice Intelligence | Local vet price benchmarks | Practice Made Purrfect</title>
+<meta name="description" content="What every vet practice near Practice Made Purrfect's clients charges, from the price lists they publish under the CMA rules.">
+<link rel="icon" type="image/png" href="img/pmp.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --color-fg: #2b2b2b; --color-fg-muted: #5f6360; --color-bg: #f7f7f6; --color-panel: #ffffff; --color-border-line: #e2e2e2;
+  --color-ok: #2e7d5b; --color-warn: #a86400; --color-bad: #c0392b;
+  --font-anthropic-sans: "Open Sans", "Segoe UI", Arial, sans-serif; --font-anthropic-serif: Georgia, serif;
+  --cds-font-size-caption: 12.5px; --cds-font-size-body: 14px; --cds-font-size-heading: 19px; --cds-font-size-title: 28px;
+  --cds-font-weight-medium: 600;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 20px; --cds-gap-xl: 28px;
+  --cds-pad-xs: 6px; --cds-pad-sm: 10px; --cds-pad-md: 14px; --cds-pad-lg: 20px; --cds-pad-xl: 28px;
+  --cds-radius: 10px; --cds-chart-muted: #d6d6d3; --cds-chart-axis: #8f8f8f;
+}
+html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: 14px; }
+#dash-root { max-width: 1440px; margin: 0 auto; padding: 20px 20px 40px; box-sizing: border-box; }
+.dash-select { font: inherit; font-size: 15px; color: var(--color-fg); background-color: #fff; border: 1px solid var(--color-border-line); border-radius: 8px; padding: 8px 32px 8px 10px; min-width: 16rem; appearance: auto; }
+.dash-skeleton { position: relative; color: transparent !important; }
+.dash-skeleton::after { content: ""; position: absolute; left: 0; top: 30%; width: 60%; height: 40%; border-radius: 6px; background: #ececea; }
+/* needs the live dashboard */
+#report-error, #add-competitor, .pb-report, .pb-flag { display: none !important; }
+#competitors table th:last-child, #competitors table td:last-child { display: none; }
+.pb-static-note { margin-top: 18px; font-size: 12.5px; color: var(--color-fg-muted); text-align: center; }
+.pb-static-note a { color: inherit; }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+(function () {
+  const SOURCES = {"bench": "local_price_benchmarks.csv", "practices": "local_practices.csv", "detail": "local_price_detail.csv", "baskets": "local_baskets.csv", "compliance": "client_compliance.csv", "fgroups": "findings_groups.csv", "fregions": "findings_regions.csv", "fitems": "findings_items.csv", "ftracking": "findings_tracking.csv", "fchanges": "findings_changes.csv", "fbaskets": "findings_baskets.csv"}, STORE = ["subs", "myreports"];
+  const cache = {}, draws = {}, listeners = [];
+  const ok = (rows) => ({ status: 'ok', data: rows, columns: rows.columns || [], message: '', refreshing: false, truncated: false, meta: null });
+  STORE.forEach((id) => { const r = []; r.columns = []; cache[id] = ok(r); });
+  let pending = Object.keys(SOURCES).length;
+  Object.entries(SOURCES).forEach(([id, file]) => {
+    cache[id] = { status: 'loading', data: [], columns: [] };
+    fetch('data/' + file).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then((t) => { cache[id] = ok(d3.csvParse(t)); })
+      .catch((e) => { cache[id] = { status: 'error', data: [], columns: [], message: String(e) }; })
+      .finally(() => { if (--pending === 0) runAll(); });
+  });
+  function run(name) {
+    (draws[name] || []).forEach((fn) => document.querySelectorAll(`[data-draw="${name}"]`).forEach((el) => { try { fn(el); } catch (e) { console.error(name, e); } }));
+  }
+  function runAll() { listeners.forEach((f) => { try { f(); } catch (e) { console.error(e); } }); Object.keys(draws).forEach(run); }
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(runAll, 150); });
+  window.dash = {
+    data: (id) => cache[id] || { status: 'missing', data: [], columns: [] },
+    draw: (name, fn) => {
+      if (typeof fn === 'function') { (draws[name] = draws[name] || []).push(fn); run(name); }
+      else if (fn && typeof fn === 'object') { const m = new WeakMap(); (draws[name] = draws[name] || []).push((el) => { if (!m.has(el)) { el.replaceChildren(); m.set(el, fn.mount ? fn.mount(el) : null); } if (fn.update) fn.update(el, m.get(el)); }); run(name); }
+      else run(name);
+    },
+    onData: (fn) => { listeners.push(fn); try { fn(); } catch (e) { console.error(e); } },
+    setLink: (id) => { try { history.replaceState(null, '', '#' + id); } catch (e) {} },
+    colors: ['#82cdb1', '#e4716e', '#414141', '#8f8f8f'],
+    calc: () => {}, loader: () => {}, refresh: () => {}, params: () => ({}), setParams: () => {}, resetParams: () => {},
+  };
+  window.claude = { use: () => Promise.reject(new Error('Only available on the live dashboard')) };
+})();
+</script>
+</head>
+<body>
+<div id="dash-root">
+<style>
+  .pb-wrap { display: flex; flex-direction: column; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .pb-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--cds-gap-md); }
+  .pb-brand { --pmp-coral: #e4716e; --pmp-green: #414141; --pmp-mint: #82cdb1; font-family: "PMP Montserrat", Montserrat, sans-serif; }
+  .pb-powered { display: flex; align-items: center; gap: 10px; text-decoration: none; background: #fff; border: 1px solid #f3cfcd; border-radius: 999px; padding: 6px 8px 6px 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+  .pb-powered span { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pmp-green); }
+  .pb-powered img { height: 38px; width: auto; display: block; }
+  .pb-powered:hover, .pb-powered:focus-visible { border-color: var(--pmp-coral); }
+  .pb-brandfoot { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; padding: 14px 16px; border-top: 3px solid var(--pmp-mint); background: #fff; border-radius: 0 0 var(--cds-radius) var(--cds-radius); color: #414141; font-size: 13px; }
+  .pb-brandfoot strong { font-weight: 700; color: var(--pmp-coral); }
+  .pb-brandfoot a { color: var(--pmp-green); font-weight: 600; text-decoration-color: var(--pmp-mint); text-underline-offset: 3px; }
+  .pb-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .pb-lede { margin: 0; font-size: var(--cds-font-size-body); max-width: 62rem; }
+  .pb-lede b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .pb-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: flex-end; }
+  .pb-controls label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
+  .pb-controls .dash-select { min-width: 16rem; max-width: 100%; }
+  .pb-logo { display: flex; align-items: center; min-height: 64px; }
+  .pb-logo img { max-height: 64px; max-width: 220px; object-fit: contain; background: #fff; border-radius: var(--cds-radius); padding: 6px 10px; border: 1px solid var(--color-border-line); }
+  .pb-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+  .pb-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .pb-card h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-md) 0 var(--cds-gap-xs); }
+  .pb-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-md); max-width: 62rem; }
+  .pb-scroll { overflow-x: auto; }
+  .pb-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); font-variant-numeric: tabular-nums; }
+  .pb-table.wide { min-width: 58rem; }
+  .pb-table th { text-align: left; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .pb-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: middle; }
+  .pb-table td.num, .pb-table th.num { text-align: right; white-space: nowrap; }
+  .pb-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .pb-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); min-width: 16rem; }
+  .pb-range { width: 11rem; min-width: 9rem; }
+  .pb-pos { position: relative; padding: 20px 6px 0; }
+  .pb-pos-track { position: relative; height: 8px; border-radius: 999px; background: linear-gradient(90deg, #cfe9de, #e5e5e5 50%, #f6d3d2); }
+  .pb-pos-med { position: absolute; top: -4px; width: 2px; height: 16px; margin-left: -1px; background: var(--color-fg-muted); border-radius: 1px; }
+  .pb-pos-you { position: absolute; top: 50%; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; }
+  .pb-pos-dot { width: 14px; height: 14px; border-radius: 50%; background: #e4716e; border: 2px solid #fff; box-shadow: 0 0 0 1px #e4716e; }
+  .pb-pos-tag { position: absolute; bottom: 16px; font-size: 11px; font-weight: 600; line-height: 1; color: #fff; background: #e4716e; border-radius: 999px; padding: 2px 6px; white-space: nowrap; }
+  .pb-pos-left .pb-pos-tag { left: -2px; }
+  .pb-pos-right .pb-pos-tag { right: -2px; }
+  .pb-pos-ends { display: flex; justify-content: space-between; margin-top: 6px; font-size: 10px; color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .pb-pos-none .pb-pos-track { opacity: 0.6; }
+  .pb-key { display: inline-flex; align-items: center; gap: 6px; margin-right: 14px; white-space: nowrap; }
+  .pb-key-dot { width: 10px; height: 10px; border-radius: 50%; background: #e4716e; display: inline-block; }
+  .pb-key-med { width: 2px; height: 12px; background: var(--color-fg-muted); display: inline-block; }
+  .pb-key-bar { width: 34px; height: 6px; border-radius: 999px; background: linear-gradient(90deg, #cfe9de, #e5e5e5 50%, #f6d3d2); display: inline-block; }
+  .pb-tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); white-space: nowrap; border: 1px solid var(--color-border-line); }
+  .pb-tag.raise { color: var(--color-ok); border-color: var(--color-ok); }
+  .pb-tag.market { color: var(--color-fg); }
+  .pb-tag.review { color: var(--color-warn); border-color: var(--color-warn); }
+  .pb-tag.check { color: var(--color-bad); border-color: var(--color-bad); }
+  .pb-up { color: var(--color-ok); }
+  .pb-down { color: var(--color-warn); }
+  .pb-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; margin-bottom: var(--cds-gap-md); }
+  .pb-seg button { font: inherit; font-size: var(--cds-font-size-caption); background: transparent; color: var(--color-fg-muted); border: 0; padding: var(--cds-pad-xs) var(--cds-pad-md); cursor: pointer; }
+  .pb-seg button[aria-pressed="true"] { background: var(--color-bg); color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .pb-seg button:focus-visible { outline: 2px solid var(--color-fg); outline-offset: -2px; }
+  .pb-msg { color: var(--color-fg-muted); padding: var(--cds-pad-md) 0; }
+  .pb-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .pb-foot summary { cursor: pointer; }
+  .pb-foot ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2rem; }
+  .pb-table a { color: inherit; }
+  .pb-yes { color: var(--color-ok); font-weight: var(--cds-font-weight-medium); font-size: 1.1em; }
+  .pb-no { color: var(--color-bad); font-weight: var(--cds-font-weight-medium); font-size: 1.1em; }
+  .pb-pending { color: var(--color-warn); font-size: 1.1em; }
+  .pb-add { margin-top: var(--cds-gap-md); }
+  .pb-add summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .pb-form { display: flex; flex-direction: column; gap: var(--cds-gap-sm); max-width: 36rem; margin-top: var(--cds-gap-sm); }
+  .pb-form label { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .pb-form input, .pb-form textarea { font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); }
+  .pb-form-actions { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: center; }
+  .pb-btn { font: inherit; font-weight: var(--cds-font-weight-medium); background: var(--color-fg); color: var(--color-bg); border: 0; border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-md); cursor: pointer; }
+  .pb-bad { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+  .pb-wider { margin-top: var(--cds-gap-md); }
+  .pb-wider > summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); padding: var(--cds-pad-xs) 0; }
+  .pb-wider .pb-scroll { margin-top: var(--cds-gap-sm); }
+  .pb-report { font: inherit; font-size: var(--cds-font-size-caption); background: transparent; color: var(--color-fg-muted); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 1px 10px; cursor: pointer; white-space: nowrap; }
+  .pb-report:hover, .pb-report:focus-visible { color: var(--color-fg); border-color: var(--color-fg); }
+  .pb-flag { color: var(--color-warn); font-size: var(--cds-font-size-caption); white-space: nowrap; }
+  .pb-form select { max-width: 100%; }
+  .pb-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--color-border-line); }
+  .pb-tab { font: inherit; font-weight: var(--cds-font-weight-medium); background: transparent; border: 0; border-bottom: 3px solid transparent; color: var(--color-fg-muted); padding: var(--cds-pad-sm) var(--cds-pad-md); cursor: pointer; margin-bottom: -1px; }
+  .pb-tab[aria-selected="true"] { color: var(--color-fg); border-bottom-color: #e4716e; }
+  .pb-tab:focus-visible { outline: 2px solid var(--color-fg); outline-offset: -2px; }
+  .pb-panel { display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+  .pb-panel[hidden] { display: none; }
+  .pb-bars { display: flex; flex-direction: column; gap: 6px; margin: var(--cds-gap-sm) 0 var(--cds-gap-md); max-width: 46rem; }
+  .pb-bar-row { display: grid; grid-template-columns: minmax(7rem, 11rem) 1fr 4rem; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-body); }
+  .pb-bar-track { position: relative; height: 18px; }
+  .pb-bar-track::before { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--color-fg-muted); }
+  .pb-bar { position: absolute; top: 2px; height: 14px; border-radius: 3px; }
+  .pb-bar.up { background: #e4716e; }
+  .pb-bar.down { background: #4f9a7c; }
+  .pb-bar-val { text-align: right; font-variant-numeric: tabular-nums; }
+  .pb-bar-n { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .pb-heat { text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .pb-sticky { max-height: 78vh; overflow: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+  .pb-sticky .pb-table thead th { position: sticky; top: 0; z-index: 2; background: var(--color-panel); box-shadow: inset 0 -1px 0 var(--color-border-line); }
+  .pb-prices.pb-wide-on td:first-child, .pb-prices.pb-wide-on th:first-child { position: sticky; left: 0; z-index: 1; background: var(--color-panel); box-shadow: inset -1px 0 0 var(--color-border-line); }
+  .pb-prices.pb-wide-on thead th:first-child { z-index: 3; }
+  .pb-toggle-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-sm) var(--cds-gap-md); margin: 0 0 var(--cds-gap-md); padding: 12px 14px; background: #fdf1f0; border: 1px solid #f3cfcd; border-radius: var(--cds-radius); }
+  .pb-toggle { display: inline-flex; align-items: center; gap: 10px; font: inherit; font-size: 15px; font-weight: 700; background: #e4716e; color: #fff; border: 0; border-radius: 999px; padding: 10px 20px; cursor: pointer; box-shadow: 0 2px 6px rgba(228,113,110,0.35); }
+  .pb-toggle:hover { background: #d95f5c; }
+  .pb-toggle:focus-visible { outline: 3px solid #414141; outline-offset: 2px; }
+  .pb-toggle[aria-pressed="true"] { background: #414141; box-shadow: none; }
+  .pb-toggle-icon { display: inline-flex; gap: 2px; }
+  .pb-toggle-icon i { display: block; width: 4px; height: 14px; border-radius: 1px; background: currentColor; }
+  .pb-toggle-hint { font-size: var(--cds-font-size-caption); color: #414141; max-width: 34rem; }
+  .pb-pcol { min-width: 6.5rem; max-width: 9rem; white-space: normal !important; vertical-align: bottom; text-align: right !important; }
+  .pb-pcol a { color: inherit; }
+  .pb-pcol small { display: block; font-weight: 400; }
+  .pb-pcell { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .pb-pcell.lo { background: rgba(79,154,124,0.16); }
+  .pb-pcell.hi { background: rgba(228,113,110,0.18); }
+  .pb-pcell.odd { outline: 2px solid var(--color-warn); outline-offset: -2px; }
+  .pb-pcol.first, .pb-pcell.first { border-left: 2px solid var(--color-border-line); }
+  .pb-pcol.last, .pb-pcell.last { border-right: 2px solid var(--color-border-line); }
+  .pb-wide-on .pb-yours { font-weight: var(--cds-font-weight-medium); }
+  .pb-myreports { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); }
+  .pb-myreports li { display: flex; gap: 8px; align-items: baseline; }
+  .pb-rs { font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+  .pb-rs.open { color: var(--color-warn); }
+  .pb-rs.done { color: var(--color-ok); }
+  .pb-basket .pb-bar-row { grid-template-columns: minmax(9rem, 16rem) 1fr 5rem; }
+  .pb-basket .pb-bar-track::before { display: none; }
+  .pb-basket .pb-bar { left: 0; background: #c9d3cf; }
+  .pb-basket .pb-you .pb-bar { background: #e4716e; }
+  .pb-basket .pb-you { font-weight: 700; }
+  .pb-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 var(--cds-gap-md); padding: 0; list-style: none; }
+  .pb-chips li { font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 2px 10px; }
+  .pb-chips.miss li { border-color: #f3cfcd; background: #fdf1f0; }
+  .pb-chips.ok li { border-color: #cfe9de; background: #f1f8f5; }
+  .pb-score { font-size: 28px; font-weight: 700; color: #414141; }
+  /* hero: white with the brand's mint and charcoal, and a photo of the team */
+  .pb-hero { --pmp-ink: #414141; --pmp-mint: #82cdb1; --pmp-mint-soft: #eef8f4; --pmp-coral: #e4716e; background: #fff; border: 1px solid #e2e2e2; border-radius: calc(var(--cds-radius) * 2); overflow: hidden; color: var(--pmp-ink); }
+  .pb-hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: stretch; }
+  @media (max-width: 760px) { .pb-hero-grid { grid-template-columns: 1fr; } .pb-hero-photo { order: -1; max-height: 240px; } }
+  .pb-hero-text { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 26px 28px 24px; }
+  .pb-eyebrow { display: inline-block; margin-top: 6px; font-family: "PMP Montserrat", Montserrat, sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pmp-ink); background: var(--pmp-mint); border-radius: 999px; padding: 5px 14px; }
+  .pb-hero-title { margin: 0; font-family: "PMP Montserrat", Montserrat, sans-serif; font-weight: 800; font-size: clamp(26px, 3.2vw, 40px); line-height: 1.1; letter-spacing: -0.01em; color: var(--pmp-ink); }
+  .pb-hero-sub { margin: 0; max-width: 34rem; font-size: 15px; line-height: 1.55; color: #5f6360; }
+  .pb-hero-photo { margin: 0; position: relative; min-height: 220px; }
+  .pb-hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; display: block; }
+  .pb-hero-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,0) 18%); pointer-events: none; }
+  @media (max-width: 760px) { .pb-hero-photo::before { display: none; } }
+  .pb-hero .pb-powered { box-shadow: none; border-color: #e2e2e2; }
+  .pb-hero .pb-powered span { color: var(--pmp-ink); }
+  .pb-hero .pb-tabs { border-top: 1px solid #e2e2e2; border-bottom: 0; gap: 4px; padding: 0 20px; background: var(--pmp-mint-soft); }
+  .pb-hero .pb-tab { color: #5f6360; border: 0; border-bottom: 4px solid transparent; border-radius: 0; padding: 14px 16px 12px; margin: 0; font-family: "PMP Montserrat", Montserrat, sans-serif; font-weight: 700; font-size: 15px; }
+  .pb-hero .pb-tab:hover { color: var(--pmp-ink); }
+  .pb-hero .pb-tab[aria-selected="true"] { color: var(--pmp-ink); border-bottom-color: var(--pmp-mint); background: transparent; }
+  /* site bar and tiles */
+  .pb-sitebar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-lg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+  .pb-sitebar .pb-logo { flex: 0 0 auto; }
+  .pb-sitebar-main { flex: 1 1 22rem; display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .pb-site-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: flex; flex-direction: column; gap: var(--cds-gap-xs); max-width: 24rem; }
+  .pb-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: var(--cds-gap-md); }
+  .pb-tile { font: inherit; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 4px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-top: 4px solid #82cdb1; border-radius: var(--cds-radius); padding: 14px 16px; color: var(--color-fg); }
+  .pb-tile:hover, .pb-tile:focus-visible { border-color: #82cdb1; border-top-color: #e4716e; outline: none; }
+  .pb-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .pb-tile-num { font-family: "PMP Montserrat", Montserrat, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.1; color: #414141; font-variant-numeric: tabular-nums; }
+  .pb-tile-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  /* section tabs */
+  .pb-subnav { position: sticky; top: 0; z-index: 5; display: flex; flex-direction: column; gap: 8px; padding: 12px; background: #fff; border: 1px solid #e2e2e2; border-left: 6px solid #82cdb1; border-radius: var(--cds-radius); box-shadow: 0 4px 14px rgba(65,65,65,0.08); }
+  .pb-subnav-label { font-family: "PMP Montserrat", Montserrat, sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #414141; padding-left: 4px; }
+  .pb-subnav-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 8px; }
+  .pb-subtab { font: inherit; text-align: left; display: flex; flex-direction: column; gap: 2px; background: #f5f5f4; border: 2px solid transparent; border-radius: 10px; padding: 10px 14px; color: #414141; cursor: pointer; transition: background 0.15s, border-color 0.15s; }
+  .pb-subtab-title { font-family: "PMP Montserrat", Montserrat, sans-serif; font-weight: 800; font-size: 15px; }
+  .pb-subtab-note { font-size: 12px; color: #5f6360; }
+  .pb-subtab:hover { background: #eef8f4; border-color: #82cdb1; }
+  .pb-subtab[aria-selected="true"] { background: #82cdb1; border-color: #414141; color: #414141; box-shadow: 0 2px 0 #414141; }
+  .pb-subtab[aria-selected="true"] .pb-subtab-note { color: #414141; }
+  .pb-subtab:focus-visible { outline: 3px solid #e4716e; outline-offset: 2px; }
+  .pb-subpanel { display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+  .pb-subpanel[hidden] { display: none; }
+  .pb-card h2 { font-family: "PMP Montserrat", Montserrat, sans-serif; font-weight: 700; }
+  @media print { .pb-subpanel[hidden], .pb-panel[hidden] { display: flex !important; } .pb-subnav, .pb-tabs, .pb-toggle-row { display: none; } }
+  .pb-groupcap { text-align: left; font-size: var(--cds-font-size-caption); text-transform: uppercase; letter-spacing: 0.08em; color: #414141 !important; padding-top: var(--cds-pad-md) !important; }
+  .pb-allrow td { font-weight: 700; background: #f1f8f5; }
+</style>
+
+<div class="pb-wrap">
+  <header class="pb-hero pb-brand" id="header">
+    <div class="pb-hero-grid">
+      <div class="pb-hero-text">
+        <a class="pb-powered" id="powered-by" href="https://practicemadepurrfect.com/" target="_blank" rel="noopener">
+          <span>Powered by</span>
+          <img src="img/pmp.png" alt="Practice Made Purrfect">
+        </a>
+        <span class="pb-eyebrow">Purr-ice Intelligence</span>
+        <h1 class="pb-hero-title" id="title">Local vet price benchmarks</h1>
+        <p class="pb-hero-sub">What every practice near you charges, read from the price lists they publish under the CMA rules, and where your prices stand against them. Refreshed every Monday.</p>
+      </div>
+      <figure class="pb-hero-photo">
+        <img src="img/team.jpg" alt="The Practice Made Purrfect team at London Vet Show">
+      </figure>
+    </div>
+    <div class="pb-tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" class="pb-tab" id="tab-btn-local" aria-controls="local" aria-selected="true">Your local market</button>
+      <button type="button" role="tab" class="pb-tab" id="tab-btn-findings" aria-controls="findings" aria-selected="false">Market findings</button>
+    </div>
+  </header>
+
+  <section class="pb-panel" id="local" role="tabpanel" aria-labelledby="tab-btn-local">
+  <div class="pb-sitebar" id="controls">
+    <div class="pb-logo" id="client-logo" data-draw="logo"></div>
+    <div class="pb-sitebar-main">
+      <label class="pb-site-label">Client site
+        <select class="dash-select" id="site-select" data-draw="sites" aria-label="Client site" data-source="bench"></select>
+      </label>
+      <p class="pb-lede dash-skeleton" id="takeaway" data-draw="takeaway" data-source="bench practices">—</p>
+    </div>
+  </div>
+
+  <div class="pb-tiles" id="tiles">
+    <button type="button" class="pb-tile" data-goto="sec-competitors">
+      <span class="pb-tile-label">Practices within 5 miles</span>
+      <span class="pb-tile-num" data-draw="tile-practices" data-source="practices">—</span>
+      <span class="pb-tile-note" data-draw="tile-practices-note">—</span>
+    </button>
+    <button type="button" class="pb-tile" data-goto="sec-opportunities">
+      <span class="pb-tile-label">Pricing opportunities</span>
+      <span class="pb-tile-num" data-draw="tile-opps" data-source="bench">—</span>
+      <span class="pb-tile-note" data-draw="tile-opps-note">—</span>
+    </button>
+    <button type="button" class="pb-tile" data-goto="sec-basket">
+      <span class="pb-tile-label">A typical dog year here</span>
+      <span class="pb-tile-num" data-draw="tile-year" data-source="baskets">—</span>
+      <span class="pb-tile-note" data-draw="tile-year-note">—</span>
+    </button>
+    <button type="button" class="pb-tile" data-goto="sec-list">
+      <span class="pb-tile-label">Your published price list</span>
+      <span class="pb-tile-num" data-draw="tile-list" data-source="compliance">—</span>
+      <span class="pb-tile-note" data-draw="tile-list-note">—</span>
+    </button>
+  </div>
+
+  <nav class="pb-subnav" role="tablist" aria-label="Sections">
+    <span class="pb-subnav-label">Explore this practice's market</span>
+    <div class="pb-subnav-row">
+      <button type="button" role="tab" class="pb-subtab" id="sub-sec-competitors" aria-controls="sec-competitors" aria-selected="true">
+        <span class="pb-subtab-title">Competitors</span><span class="pb-subtab-note">Who's nearby and who publishes</span>
+      </button>
+      <button type="button" role="tab" class="pb-subtab" id="sub-sec-opportunities" aria-controls="sec-opportunities" aria-selected="false">
+        <span class="pb-subtab-title">Opportunities</span><span class="pb-subtab-note">What to market or raise</span>
+      </button>
+      <button type="button" role="tab" class="pb-subtab" id="sub-sec-basket" aria-controls="sec-basket" aria-selected="false">
+        <span class="pb-subtab-title">Typical year</span><span class="pb-subtab-note">A year's care, side by side</span>
+      </button>
+      <button type="button" role="tab" class="pb-subtab" id="sub-sec-list" aria-controls="sec-list" aria-selected="false">
+        <span class="pb-subtab-title">Price list check</span><span class="pb-subtab-note">Gaps and possible errors</span>
+      </button>
+      <button type="button" role="tab" class="pb-subtab" id="sub-sec-prices" aria-controls="sec-prices" aria-selected="false">
+        <span class="pb-subtab-title">All prices</span><span class="pb-subtab-note">Every item, every practice</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="pb-subpanel" id="sec-competitors" role="tabpanel" aria-labelledby="sub-sec-competitors">
+  <div class="pb-card" id="competitors" data-embeddable>
+    <h2>Competitors within 5 miles</h2>
+    <p class="pb-sub">Your closest competition. &#10004; means their prices are included in the comparison below. &#10008; means we don't have them yet. Click a name to open their price list or website. Something wrong? Press Report on that row.</p>
+    <div class="pb-scroll">
+      <table class="pb-table" data-source="practices" data-row-key="key" aria-label="Competitors within 5 miles">
+        <thead>
+          <tr>
+            <th>Included</th>
+            <th data-field="practice">Practice</th>
+            <th data-field="group">Group</th>
+            <th class="num" data-field="miles">Miles</th>
+            <th data-field="status">Status</th>
+            <th>Report</th>
+          </tr>
+        </thead>
+        <tbody data-draw="competitors-near"></tbody>
+      </table>
+    </div>
+    <details class="pb-wider" id="wider-area">
+      <summary>The wider area: 5 to 10 miles <span class="pb-muted" data-draw="wider-count" data-source="practices">—</span></summary>
+      <p class="pb-sub" data-draw="wider-note"></p>
+      <div class="pb-scroll">
+        <table class="pb-table" data-source="practices" data-row-key="key" aria-label="Competitors 5 to 10 miles away">
+        <thead>
+          <tr>
+            <th>Included</th>
+            <th data-field="practice">Practice</th>
+            <th data-field="group">Group</th>
+            <th class="num" data-field="miles">Miles</th>
+            <th data-field="status">Status</th>
+            <th>Report</th>
+          </tr>
+        </thead>
+          <tbody data-draw="competitors-wider"></tbody>
+        </table>
+      </div>
+    </details>
+    <details class="pb-add" id="report-error">
+      <summary>Report an error in this list</summary>
+      <form class="pb-form" id="report-form">
+        <p class="pb-muted">Tell us what's wrong and we'll correct it on the next update, for every practice that sees this competitor.</p>
+        <ul class="pb-myreports" data-draw="my-reports" data-source="myreports"></ul>
+        <label>Practice <select class="dash-select" name="key" data-draw="report-practice" data-source="practices" aria-label="Practice to report"></select></label>
+        <label>What's wrong?
+          <select class="dash-select" name="issue" aria-label="What's wrong">
+            <option value="">Choose one</option>
+            <option value="duplicate">Listed more than once</option>
+            <option value="wrong_group">Wrong group or owner</option>
+            <option value="closed">Closed or moved</option>
+            <option value="not_competitor">Not a competitor (equine, referral only, charity)</option>
+            <option value="wrong_link">Wrong website or price list link</option>
+            <option value="wrong_prices">Prices look wrong</option>
+            <option value="other">Something else</option>
+          </select>
+        </label>
+        <label>Correct details (optional) <input name="correct" maxlength="300" autocomplete="off" placeholder="e.g. same practice as Cromwell Vets (AniCura), or the right web address"></label>
+        <label>Notes (optional) <textarea name="notes" rows="2" maxlength="600"></textarea></label>
+        <div class="pb-form-actions">
+          <button type="submit" class="pb-btn">Send report</button>
+          <span class="pb-muted" id="rep-ok" hidden>Thanks. It's flagged in the list and we'll correct it on the next update.</span>
+          <span class="pb-bad" id="rep-pick" hidden>Please choose the practice and what's wrong.</span>
+          <span class="pb-bad" id="rep-err" hidden>That wasn't sent. Your access to this dashboard doesn't allow reports, so ask Practice Made Purrfect.</span>
+        </div>
+      </form>
+    </details>
+    <details class="pb-add" id="add-competitor">
+      <summary>Missing a competitor? Add it here</summary>
+      <form class="pb-form" id="add-competitor-form">
+        <p class="pb-muted">Adds a practice to this client site's list. We'll read its prices on the next run.</p>
+        <label>Practice name <input name="practice" required maxlength="120" autocomplete="off"></label>
+        <label>Price list web address <input name="url" type="url" required placeholder="https://" maxlength="400" autocomplete="off"></label>
+        <label>Notes (optional) <textarea name="notes" rows="2" maxlength="600" placeholder="e.g. independent, opened 2026, prices are in a PDF"></textarea></label>
+        <div class="pb-form-actions">
+          <button type="submit" class="pb-btn">Add competitor</button>
+          <span class="pb-muted" id="add-ok" hidden>Saved. It's now in the list above.</span>
+          <span class="pb-bad" id="add-err" hidden>That wasn't saved. Only editors of this dashboard can add competitors.</span>
+          <span class="pb-bad" id="add-url" hidden>Please give a web address starting https://</span>
+        </div>
+      </form>
+    </details>
+  </div>
+  </div>
+
+  <div class="pb-subpanel" id="sec-opportunities" role="tabpanel" aria-labelledby="sub-sec-opportunities" hidden>
+  <div class="pb-card" id="opportunities" data-embeddable>
+    <h2>Opportunities</h2>
+    <p class="pb-sub">Where this client's published price sits well away from the median of practices within <span data-draw="radius" data-source="bench" data-field="radius">—</span> miles. Needs at least 3 local prices for an item. Market it: a headline price clients compare, at least 10% below the median. Room to raise: a less-shopped item at least 10% below the median. Review: at least 15% above the median. Check listing: the price may not be like-for-like.</p>
+    <div class="pb-scroll pb-sticky">
+      <table class="pb-table wide" data-source="bench" data-row-key="key" aria-label="Pricing opportunities">
+        <thead>
+          <tr>
+            <th data-field="opportunity">Opportunity</th>
+            <th data-field="item">Item</th>
+            <th data-field="band">Patient</th>
+            <th class="num" data-field="client_price">Your price</th>
+            <th class="num" data-field="median">Local median</th>
+            <th class="num" data-field="min">Cheapest local</th>
+            <th class="num" data-field="gap">Gap</th>
+            <th data-field="note">What it means</th>
+          </tr>
+        </thead>
+        <tbody data-draw="opps" class="dash-skeleton"></tbody>
+      </table>
+    </div>
+  </div>
+  </div>
+
+  <div class="pb-subpanel" id="sec-basket" role="tabpanel" aria-labelledby="sub-sec-basket" hidden>
+  <div class="pb-card" id="basket" data-embeddable>
+    <h2>A typical year here, against local practices</h2>
+    <p class="pb-sub">The same basket of routine care priced at every practice that publishes all of it: an annual booster, kennel cough (dogs), one consultation, one nail clip, one prescription and a third of a dental (one every three years). Flea and worm treatment isn't included.</p>
+    <div class="pb-seg" role="group" aria-label="Which pet">
+      <button type="button" data-pet="Dog (10-25kg)" aria-pressed="true">Dog (10 to 25kg)</button>
+      <button type="button" data-pet="Cat" aria-pressed="false">Cat</button>
+    </div>
+    <p class="pb-lede" data-draw="basket-line" data-source="baskets">—</p>
+    <div class="pb-bars pb-basket" data-draw="basket-bars" data-source="baskets"></div>
+  </div>
+  </div>
+
+  <div class="pb-subpanel" id="sec-list" role="tabpanel" aria-labelledby="sub-sec-list" hidden>
+  <div class="pb-card" id="price-list-check" data-embeddable>
+    <h2>Your published price list</h2>
+    <p class="pb-sub">How this practice's own list measures up against the CMA's standard list of items. Independents must publish from March 2027, so this is a head start. Items marked to check are a long way from the local median and are worth a second look.</p>
+    <div data-draw="compliance" data-source="compliance"></div>
+  </div>
+  </div>
+
+  <div class="pb-subpanel" id="sec-prices" role="tabpanel" aria-labelledby="sub-sec-prices" hidden>
+  <div class="pb-card" id="prices" data-embeddable>
+    <h2>Prices within <span data-draw="radius" data-source="bench" data-field="radius">—</span> miles</h2>
+    <p class="pb-sub">Standard (non-plan) prices including VAT from every practice within <span data-draw="radius" data-source="bench" data-field="radius">—</span> miles with a readable published list.</p>
+    <p class="pb-sub"><span class="pb-key"><span class="pb-key-bar"></span>Local prices, cheapest to dearest</span><span class="pb-key"><span class="pb-key-med"></span>Local median</span><span class="pb-key"><span class="pb-key-dot"></span>Your price</span>Hover a bar for the detail. With each practice's prices showing, green is the cheapest, pink the dearest, and an amber outline marks a price far from the median, often a sign it was read wrongly.</p>
+    <div class="pb-seg" role="group" aria-label="Which items">
+      <button type="button" data-kind="" aria-pressed="true">All items</button>
+      <button type="button" data-kind="Headline" aria-pressed="false">Headline items</button>
+      <button type="button" data-kind="Margin item" aria-pressed="false">Margin items</button>
+    </div>
+    <div class="pb-toggle-row">
+      <button type="button" class="pb-toggle" id="toggle-practices" aria-pressed="false">
+        <span class="pb-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="pb-toggle-off">Show each practice's prices</span>
+        <span class="pb-toggle-on" hidden>Hide each practice's prices</span>
+      </button>
+      <span class="pb-toggle-hint">See every competitor's price side by side with yours. Handy for spotting anything we've read wrongly.</span>
+    </div>
+    <div class="pb-scroll pb-sticky">
+      <table class="pb-table wide pb-prices" data-source="bench detail practices" data-row-key="key" aria-label="Local price comparison">
+        <thead>
+          <tr data-draw="rows-head"></tr>
+        </thead>
+        <tbody data-draw="rows" class="dash-skeleton"></tbody>
+      </table>
+    </div>
+  </div>
+  </div>
+
+  </section>
+
+  <section class="pb-panel" id="findings" role="tabpanel" aria-labelledby="tab-btn-findings" hidden>
+    <p class="pb-lede">What the published prices say about the market as a whole. Based on <b data-draw="f-count" data-source="fgroups">—</b> group and independent practices near our clients, so it leans towards the areas we work in. Treat it as a guide, not a census.</p>
+
+    <div class="pb-card" id="f-year" data-embeddable>
+      <h2>What does a typical year cost?</h2>
+      <p class="pb-sub">The same basket as on each practice's page: an annual booster, kennel cough (dogs), one consultation, one nail clip, one prescription and a third of a dental. Only practices that publish every item are counted. Flea and worm treatment isn't included.</p>
+      <p class="pb-lede" data-draw="f-year-line" data-source="fbaskets">—</p>
+      <div class="pb-scroll">
+        <table class="pb-table" data-source="fbaskets" data-row-key="name" aria-label="Typical year cost by group and region">
+          <thead>
+            <tr>
+              <th data-field="name">Group or region</th>
+              <th class="num" data-field="dog_median">Dog (10 to 25kg)</th>
+              <th class="num" data-field="dog_low">Cheapest to dearest</th>
+              <th class="num" data-field="cat_median">Cat</th>
+              <th class="num" data-field="dog_practices">Practices</th>
+            </tr>
+          </thead>
+          <tbody data-draw="f-year-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pb-card" id="f-groups" data-embeddable>
+      <h2>Are some groups dearer than others?</h2>
+      <p class="pb-sub">Each practice's prices compared with the market median for the same item, across up to 60 items, then averaged for the group. 0% is the middle of the market.</p>
+      <div class="pb-bars" data-draw="f-group-bars" data-source="fgroups"></div>
+      <h3>Typical prices by group</h3>
+      <p class="pb-sub">Median of each group's practices. Dog prices are for a 10 to 25kg dog where the group sizes them. The consult range shows how much one group's practices differ from each other.</p>
+      <div class="pb-scroll">
+        <table class="pb-table wide" data-source="fgroups" data-row-key="group" aria-label="Typical prices by group">
+          <thead>
+            <tr>
+              <th data-field="group">Group</th>
+              <th class="num" data-field="practices">Practices</th>
+              <th class="num" data-field="First consult">First consult</th>
+              <th class="num" data-field="consult_lowest">Consult range</th>
+              <th class="num" data-field="Dog booster">Dog booster</th>
+              <th class="num" data-field="Cat castration">Cat castration</th>
+              <th class="num" data-field="Dog spay (10-25kg)">Dog spay</th>
+              <th class="num" data-field="Dog dental (10-25kg)">Dog dental</th>
+              <th class="num" data-field="Dog euthanasia (10-25kg)">Dog euthanasia</th>
+              <th class="num" data-field="Dog individual cremation (10-25kg)">Individual cremation</th>
+              <th class="num" data-field="Prescription fee">Prescription fee</th>
+            </tr>
+          </thead>
+          <tbody data-draw="f-group-table"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pb-card" id="f-items" data-embeddable>
+      <h2>Where each group is dear or cheap</h2>
+      <p class="pb-sub">Each group's median against the market median, item by item. Pink is dearer than the market, green is cheaper. A blank means too few of that group's practices list the item.</p>
+      <div class="pb-scroll">
+        <table class="pb-table wide" data-source="fitems" data-row-key="item" aria-label="Group prices against the market, by item">
+          <thead><tr data-draw="f-item-head"></tr></thead>
+          <tbody data-draw="f-item-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pb-card" id="f-regions" data-embeddable>
+      <h2>Is there a regional difference?</h2>
+      <p class="pb-sub">The same measure by region. Part of any gap comes from which groups are strongest in each region, and regions with few practices in our data are less reliable.</p>
+      <div class="pb-bars" data-draw="f-region-bars" data-source="fregions"></div>
+    </div>
+
+    <div class="pb-card" id="f-changes" data-embeddable>
+      <h2>Who changes their prices, and which way?</h2>
+      <p class="pb-sub" data-draw="f-tracking" data-source="ftracking">—</p>
+      <div class="pb-scroll">
+        <table class="pb-table" data-source="fchanges" aria-label="Price changes seen">
+          <thead>
+            <tr>
+              <th data-field="group">Group</th>
+              <th class="num">Practices changing</th>
+              <th class="num">Prices up</th>
+              <th class="num">Prices down</th>
+              <th class="num" data-field="pct">Typical change</th>
+            </tr>
+          </thead>
+          <tbody data-draw="f-change-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details class="pb-foot" id="notes">
+    <summary>How this works and what's left out</summary>
+    <ul>
+      <li>Groups covered: CVS, IVC Evidensia, Medivet, Pets at Home (Vets for Pets), VetPartners and the Linnaeus/AniCura brand sites, plus independents whose own websites publish a readable price list. Independents don't have to publish until March 2027.</li>
+      <li>Practices come from each group's directory and from OpenStreetMap. OpenStreetMap can include old names, closed sites and duplicates, so treat the crosses as a starting point. Add anything missing with "Missing a competitor?".</li>
+      <li>Where a practice lists several versions of an item, the standard in-hours one is used. Referral, telephone, new-client offers and extra images or extractions are left out.</li>
+      <li>Weight bands differ between practices. A price for a range such as "under 20kg" counts towards every standard band it covers.</li>
+      <li>Your price comes from the client's own published list. Clients without a readable list show no opportunities yet.</li>
+      <li>Euthanasia and cremation are treated as items clients don't shop around for, so a low price there shows as room to raise rather than something to market.</li>
+    </ul>
+  </details>
+
+  <div class="pb-brandfoot pb-brand" id="brand-footer">
+    <span>Powered by <strong>Practice Made Purrfect</strong>. Marketing and business consultancy for independent vet practices.</span>
+    <a href="https://practicemadepurrfect.com/" target="_blank" rel="noopener">practicemadepurrfect.com</a>
+  </div>
+</div>
+
+<script>
+  window.PB = window.PB || { site: null, kind: '' };
+  const fmt = (v) => { if (v === null || v === undefined || v === '') return '—'; const n = +v; return isFinite(n) ? '£' + (Number.isInteger(n) ? d3.format(',')(n) : d3.format(',.2f')(n)) : '—'; };
+  const enc = (s) => String(s).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D').replace(/,/g, '%2C');
+  const cell = (txt, cls) => { const c = document.createElement('td'); c.textContent = txt; if (cls) c.className = cls; return c; };
+  const msgRow = (tb, cols, t) => { const tr = document.createElement('tr'); const td = cell(t, 'pb-msg'); td.colSpan = cols; tr.append(td); tb.replaceChildren(tr); };
+  const link = (url, text) => { const td = document.createElement('td'); if (/^https?:\/\//i.test(url || '')) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text; td.append(a); } else { td.textContent = '—'; td.className = 'pb-muted'; } return td; };
+  const gapCell = (g) => { const c = cell(g || '—', 'num'); if (g && g.startsWith('-')) c.classList.add('pb-up'); else if (g && g.startsWith('+') && parseInt(g, 10) >= 15) c.classList.add('pb-down'); return c; };
+  Object.assign(window.PB, { fmt, enc, cell, msgRow, link, gapCell });
+  window.PB.sites = (rows) => Array.from(new Set(rows.map((r) => r.site_label))).sort((a, b) => a.localeCompare(b, 'en-GB'));
+  window.PB.current = (rows) => { const s = window.PB.sites(rows); if (!window.PB.site || !s.includes(window.PB.site)) window.PB.site = s[0] || null; return window.PB.site; };
+  window.PB.logos = {
+    'Bluebell Vets': 'img/bluebell-vets.png',
+    'Burford Lane Vets': 'img/burford-lane-vets.png', 'Drove Vets': 'img/drove-vets.png',
+    'Fauna Vets': 'img/fauna-vets.png', 'Fenton Vets': 'img/fenton-vets.png',
+    'Filey Vets': 'img/filey-vets.png', 'Heath Vets': 'img/heath-vets.png',
+    'Huntsbridge Vets': 'img/huntsbridge-vets.png', 'Oxford Vet Clinic': 'img/oxford-vet-clinic.png',
+    'PetPeople Vets': 'img/petpeople-vets.png', 'Saltburn Vets': 'img/saltburn-vets.png',
+    'Sandymoor Vets': 'img/sandymoor-vets.png', 'ScotVet': 'img/scotvet.png',
+    'South Moor Vets': 'img/south-moor-vets.png', 'Stellar Vets': 'img/stellar-vets.png',
+    'Taylor Vets': 'img/taylor-vets.png', 'Thrums Vets': 'img/thrums-vets.png',
+    'Westbrook Vets': 'img/westbrook-vets.png', 'Endrick Vets': 'img/endrick-vets.png',
+    'Cherry Blossom Vets': 'img/cherry-blossom-vets.png', 'Horsforth Vets': 'img/horsforth-vets.png',
+  };
+  window.PB.redraw = () => ['logo', 'takeaway', 'tile-practices', 'tile-practices-note', 'tile-opps', 'tile-opps-note', 'tile-year', 'tile-year-note', 'tile-list', 'tile-list-note', 'radius', 'wider-note', 'competitors-near', 'competitors-wider', 'wider-count', 'report-practice', 'my-reports', 'opps', 'basket-line', 'basket-bars', 'compliance', 'rows-head', 'rows'].forEach((n) => dash.draw(n));
+
+  document.querySelectorAll('.pb-seg[aria-label="Which items"] button').forEach((b) => b.addEventListener('click', () => {
+    window.PB.kind = b.dataset.kind;
+    document.querySelectorAll('.pb-seg[aria-label="Which items"] button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    dash.draw('rows');
+  }));
+
+  dash.draw('sites', (sel) => {
+    const b = dash.data('bench');
+    if (b.status !== 'ok') { sel.replaceChildren(); return; }
+    const cur = window.PB.current(b.data);
+    sel.replaceChildren(...window.PB.sites(b.data).map((s) => new Option(s, s)));
+    sel.value = cur;
+    sel.onchange = () => { window.PB.site = sel.value; window.PB.redraw(); };
+  });
+
+  dash.draw('logo', (el) => {
+    const b = dash.data('bench');
+    if (b.status !== 'ok') { el.replaceChildren(); return; }
+    const site = window.PB.current(b.data);
+    const row = b.data.find((r) => r.site_label === site);
+    const src = row && window.PB.logos[row.client];
+    if (!src) { el.replaceChildren(); return; }
+    const img = document.createElement('img'); img.src = src; img.alt = row.client + ' logo';
+    el.replaceChildren(img);
+  });
+
+  dash.draw('takeaway', (el) => {
+    const b = dash.data('bench'), p = dash.data('practices');
+    if (b.status === 'loading' || p.status === 'loading') { el.textContent = '—'; return; }
+    el.classList.remove('dash-skeleton');
+    if (b.status !== 'ok' || p.status !== 'ok') { el.textContent = 'The price data could not be loaded.'; return; }
+    const site = window.PB.current(b.data);
+    const rows = b.data.filter((r) => r.site_label === site);
+    const prac = p.data.filter((r) => r.site_label === site);
+    const near = prac.filter((r) => +r.miles <= 5);
+    const priced = (list) => list.filter((r) => r.status === 'Prices published' || r.status === 'Group prices included').length;
+    const n = (k) => rows.filter((r) => r.opportunity === k).length;
+    const parts = [];
+    const B = (t) => { const e = document.createElement('b'); e.textContent = t; return e; };
+    const T = (t) => document.createTextNode(t);
+    parts.push(B(site), T(`: ${near.length} practices within 5 miles (${priced(near)} with prices we can compare), and ${prac.length - near.length} more within 10 miles.`));
+    const hasClient = rows.some((r) => r.client_price !== null && r.client_price !== '');
+    const maxN = Math.max(0, ...rows.map((r) => +r.n || 0));
+    if (!rows.length) parts.push(T(' None of them publishes prices we can read yet, so there is nothing to compare against.'));
+    else if (!hasClient) parts.push(T(' We don\u2019t have this client\u2019s own published prices yet, so there are no opportunities to show.'));
+    else if (maxN < 3) parts.push(T(' Too few local prices to call anything out yet.'));
+    if (window.PB.radius(site) > 5) parts.push(T(' Fewer than 3 practices within 5 miles publish prices, so the price comparison uses everything within 10 miles.'));
+    else {
+      parts.push(T(' '), B(String(n('Room to raise'))), T(' items with room to raise, '), B(String(n('Market it'))), T(' headline prices worth marketing'));
+      parts.push(T(n('Review') ? `, ${n('Review')} to review.` : '.'));
+      if (n('Check listing')) parts.push(T(` ${n('Check listing')} listed prices need checking.`));
+    }
+    el.replaceChildren(...parts);
+  });
+
+  dash.draw('opps', (tb) => {
+    const b = dash.data('bench');
+    if (b.status === 'loading') { tb.replaceChildren(); return; }
+    tb.classList.remove('dash-skeleton');
+    if (b.status !== 'ok') { window.PB.msgRow(tb, 8, 'The price data could not be loaded.'); return; }
+    const site = window.PB.current(b.data);
+    const order = { 'Check listing': 0, 'Room to raise': 1, 'Market it': 2, 'Review': 3 };
+    const rows = b.data.filter((r) => r.site_label === site && r.opportunity in order)
+      .sort((a, c) => order[a.opportunity] - order[c.opportunity] || (+c.median - +c.client_price) - (+a.median - +a.client_price));
+    const hasClient = b.data.some((r) => r.site_label === site && r.client_price !== null && r.client_price !== '');
+    const siteRows = b.data.filter((r) => r.site_label === site);
+    const maxN = Math.max(0, ...siteRows.map((r) => +r.n || 0));
+    if (!rows.length) {
+      window.PB.msgRow(tb, 8, !siteRows.length ? `None of the practices within ${window.PB.radius(site)} miles publishes prices we can read yet, so there is nothing to compare against.`
+        : !hasClient ? 'No client prices yet. Once this client publishes a readable price list, or we load one for them, opportunities appear here.'
+        : maxN < 3 ? `Fewer than 3 practices within ${window.PB.radius(site)} miles publish readable prices. Too few to call anything out yet.`
+        : 'Prices are in line with the local market: nothing stands out.');
+      return;
+    }
+    const cls = { 'Room to raise': 'raise', 'Market it': 'market', 'Review': 'review', 'Check listing': 'check' };
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = window.PB.enc(r.key);
+      const t = document.createElement('td'); const s = document.createElement('span'); s.className = 'pb-tag ' + cls[r.opportunity]; s.textContent = r.opportunity; t.append(s);
+      tr.append(t, window.PB.cell(r.item), window.PB.cell(r.band), window.PB.cell(window.PB.fmt(r.client_price), 'num'), window.PB.cell(window.PB.fmt(r.median), 'num'),
+        window.PB.cell(window.PB.fmt(r.min), 'num'), window.PB.gapCell(r.gap), window.PB.cell(r.note, 'pb-note'));
+      return tr;
+    }));
+  });
+
+  window.PB.showAll = false;
+  const BASE_HEAD = [['Item', ''], ['Patient', ''], ['Practices', 'num'], ['Cheapest', 'num'], ['Median', 'num'], ['Dearest', 'num'], ['Where you sit', ''], ['Your price', 'num'], ['Gap', 'num'], ['Nearest practice', ''], ['Cheapest practice', '']];
+  window.PB.priceCols = () => {
+    // practices with a price in this site's comparison, nearest first
+    const d = dash.data('detail'), p = dash.data('practices'), b = dash.data('bench');
+    if (!window.PB.showAll || d.status !== 'ok' || p.status !== 'ok' || b.status !== 'ok') return null;
+    const site = window.PB.current(b.data);
+    const prices = new Map();
+    for (const r of d.data) if (r.site_label === site) prices.set(`${r.item}|${r.band}|${r.pid}`, +r.price);
+    const ids = new Set(d.data.filter((r) => r.site_label === site).map((r) => r.pid));
+    const cols = p.data.filter((r) => r.site_label === site && ids.has(r.pid)).sort((a, c) => +a.miles - +c.miles);
+    return { cols, prices };
+  };
+  document.querySelectorAll('#toggle-practices').forEach((btn) => btn.addEventListener('click', () => {
+    window.PB.showAll = !window.PB.showAll;
+    btn.setAttribute('aria-pressed', String(window.PB.showAll));
+    btn.querySelectorAll('.pb-toggle-off').forEach((s) => { s.hidden = window.PB.showAll; });
+    btn.querySelectorAll('.pb-toggle-on').forEach((s) => { s.hidden = !window.PB.showAll; });
+    document.querySelectorAll('.pb-prices').forEach((t) => t.classList.toggle('pb-wide-on', window.PB.showAll));
+    dash.draw('rows-head'); dash.draw('rows');
+  }));
+  dash.draw('rows-head', (tr) => {
+    const cells = BASE_HEAD.map(([t, cls]) => { const th = document.createElement('th'); th.textContent = t; if (cls) th.className = cls; return th; });
+    const pc = window.PB.priceCols();
+    const extra = [];
+    if (pc) pc.cols.forEach((c, i) => {
+      const th = document.createElement('th'); th.className = 'pb-pcol' + (i === 0 ? ' first' : '') + (i === pc.cols.length - 1 ? ' last' : '');
+      if (/^https?:\/\//i.test(c.url || '')) { const a = document.createElement('a'); a.href = c.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = c.practice; th.append(a); }
+      else th.append(document.createTextNode(c.practice));
+      const sm = document.createElement('small'); sm.textContent = `${c.miles} mi \u00b7 ${c.group.replace(/ \(.*\)$/, '')}`; th.append(sm);
+      th.title = `${c.practice} (${c.group}), ${c.miles} miles away`;
+      extra.push(th);
+    });
+    cells.splice(8, 0, ...extra);  // straight after "Your price"
+    tr.replaceChildren(...cells);
+  });
+
+  dash.draw('rows', (tb) => {
+    const b = dash.data('bench');
+    if (b.status === 'loading') { tb.replaceChildren(); return; }
+    tb.classList.remove('dash-skeleton');
+    if (b.status !== 'ok') { window.PB.msgRow(tb, 11, 'The price data could not be loaded.'); return; }
+    const site = window.PB.current(b.data);
+    const rows = b.data.filter((r) => r.site_label === site && (!window.PB.kind || r.kind === window.PB.kind));
+    if (!rows.length) { window.PB.msgRow(tb, 11, `No practices within ${window.PB.radius(window.PB.site)} miles publish readable prices for these items yet.`); return; }
+    const pc = window.PB.priceCols();
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = window.PB.enc(r.key);
+      const rangeTd = document.createElement('td'); rangeTd.className = 'pb-range';
+      const lo = +r.min, hi = +r.max, md = +r.median, cp = r.client_price === '' || r.client_price === null ? null : +r.client_price;
+      const pct = (v) => hi === lo ? 50 : Math.max(0, Math.min(100, ((v - lo) / (hi - lo)) * 100));
+      const el = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e; };
+      const wrap = el('div', 'pb-pos');
+      const track = el('div', 'pb-pos-track');
+      const med = el('span', 'pb-pos-med'); med.style.left = pct(md) + '%'; track.append(med);
+      let tip = `${r.n} local practices charge ${window.PB.fmt(lo)} to ${window.PB.fmt(hi)}. Median ${window.PB.fmt(md)}.`;
+      if (cp !== null) {
+        const where = cp < lo ? 'cheaper than every local practice' : cp > hi ? 'dearer than every local practice' : cp < md ? 'below the local median' : cp > md ? 'above the local median' : 'right on the local median';
+        const you = el('span', 'pb-pos-you'); you.style.left = pct(cp) + '%';
+        if (pct(cp) < 12) you.classList.add('pb-pos-left'); else if (pct(cp) > 88) you.classList.add('pb-pos-right');
+        you.append(el('span', 'pb-pos-tag', 'You'), el('span', 'pb-pos-dot'));
+        track.append(you);
+        tip += ` Yours is ${window.PB.fmt(cp)}, ${where}.`;
+      } else { tip += ' We don\u2019t have your price for this.'; wrap.classList.add('pb-pos-none'); }
+      const ends = el('div', 'pb-pos-ends'); ends.append(el('span', '', 'Cheapest'), el('span', '', 'Dearest'));
+      wrap.append(track, ends); wrap.title = tip; wrap.setAttribute('role', 'img'); wrap.setAttribute('aria-label', `${r.item}, ${r.band}: ${tip}`);
+      rangeTd.append(wrap);
+      const yours = window.PB.cell(window.PB.fmt(r.client_price), 'num'); yours.classList.add('pb-yours');
+      tr.append(window.PB.cell(r.item), window.PB.cell(r.band), window.PB.cell(r.n, 'num'), window.PB.cell(window.PB.fmt(lo), 'num'), window.PB.cell(window.PB.fmt(md), 'num'),
+        window.PB.cell(window.PB.fmt(hi), 'num'), rangeTd, yours);
+      if (pc) pc.cols.forEach((c, i) => {
+        const v = pc.prices.get(`${r.item}|${r.band}|${c.pid}`);
+        const td = document.createElement('td'); td.className = 'pb-pcell' + (i === 0 ? ' first' : '') + (i === pc.cols.length - 1 ? ' last' : '');
+        if (v !== undefined) {
+          td.textContent = window.PB.fmt(v);
+          if (+r.n > 1 && v === lo) td.classList.add('lo'); else if (+r.n > 1 && v === hi) td.classList.add('hi');
+          if (md && (v > md * 2.5 || v < md / 2.5)) td.classList.add('odd');
+          td.title = `${c.practice}: ${window.PB.fmt(v)} (median ${window.PB.fmt(md)})`;
+        }
+        tr.append(td);
+      });
+      tr.append(window.PB.gapCell(r.gap), window.PB.cell(r.nearest, 'pb-muted'), window.PB.cell(r.cheapest, 'pb-muted'));
+      return tr;
+    }));
+  });
+
+  const NEAR = 5;
+  window.PB.radius = (site) => { const b = dash.data('bench'); const r = b.status === 'ok' ? b.data.find((x) => x.site_label === site) : null; return r ? +r.radius || NEAR : 10; };
+  dash.draw('radius', (el) => { const b = dash.data('bench'); el.textContent = b.status === 'ok' ? String(window.PB.radius(window.PB.current(b.data))) : '—'; });
+  dash.draw('wider-note', (el) => {
+    const b = dash.data('bench');
+    if (b.status !== 'ok') { el.textContent = ''; return; }
+    el.textContent = window.PB.radius(window.PB.current(b.data)) > NEAR
+      ? 'Too few practices within 5 miles publish prices, so for this site the comparison below includes these too.'
+      : 'For reference only. Their prices aren\u2019t in the comparison below.';
+  });
+  const included = (r) => r.status === 'Prices published' || r.status === 'Group prices included';
+  window.PB.compRows = () => {
+    const p = dash.data('practices'), b = dash.data('bench');
+    if (p.status !== 'ok' || b.status !== 'ok') return { state: p.status === 'loading' || b.status === 'loading' ? 'loading' : 'error', rows: [] };
+    const site = window.PB.current(b.data);
+    const rows = p.data.filter((r) => r.site_label === site).sort((a, c) => (included(c) - included(a)) || (+a.miles - +c.miles));
+    return { state: 'ok', site, rows };
+  };
+  window.PB.reported = () => { const m = dash.data('myreports'); return new Set(m.status === 'ok' ? m.data.filter((r) => !r.resolved).map((r) => r.key) : []); };
+  window.PB.openReport = (key) => {
+    document.querySelectorAll('#report-form select[name="key"]').forEach((s) => { s.value = key; });
+    document.querySelectorAll('#report-error').forEach((d) => { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+    document.querySelectorAll('#report-form select[name="issue"]').forEach((s) => s.focus({ preventScroll: true }));
+  };
+  const mark = (cls, ch, label) => { const td = document.createElement('td'); const sp = document.createElement('span'); sp.className = cls; sp.textContent = ch; sp.setAttribute('aria-label', label); sp.title = label; td.append(sp); return td; };
+  const nameCell = (name, url) => { const td = document.createElement('td'); if (/^https?:\/\//i.test(url || '')) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = name; td.append(a); } else td.textContent = name; return td; };
+  const compTr = (r, flagged) => {
+    const tr = document.createElement('tr'); tr.dataset.key = window.PB.enc(r.key);
+    const yes = included(r);
+    const statusTd = window.PB.cell(r.status === 'Prices published' ? 'Prices included' : r.status, 'pb-muted');
+    const act = document.createElement('td');
+    if (flagged) { const f = document.createElement('span'); f.className = 'pb-flag'; f.textContent = '\u2691 Reported'; act.append(f); }
+    else { const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'pb-report'; btn.textContent = 'Report'; btn.setAttribute('aria-label', 'Report an error with ' + r.practice); btn.addEventListener('click', () => window.PB.openReport(r.key)); act.append(btn); }
+    tr.append(yes ? mark('pb-yes', '\u2714', 'Prices included') : mark('pb-no', '\u2718', 'Prices not included'),
+      nameCell(r.practice, r.url), window.PB.cell(r.group, 'pb-muted'), window.PB.cell(r.miles, 'num'), statusTd, act);
+    return tr;
+  };
+
+  dash.draw('competitors-near', (tb) => {
+    const c = window.PB.compRows();
+    if (c.state === 'loading') { tb.replaceChildren(); return; }
+    if (c.state !== 'ok') { window.PB.msgRow(tb, 6, 'The practice list could not be loaded.'); return; }
+    const flagged = window.PB.reported();
+    const out = c.rows.filter((r) => +r.miles <= NEAR).map((r) => compTr(r, flagged.has(r.key)));
+    const s = dash.data('subs');
+    for (const r of (s.status === 'ok' ? s.data.filter((x) => x.site_label === c.site) : [])) {
+      const tr = document.createElement('tr');
+      tr.append(mark('pb-pending', '\u23F3', 'Submitted, not yet read'), nameCell(r.practice, r.url), window.PB.cell('Added by PMP', 'pb-muted'),
+        window.PB.cell('—', 'num'), window.PB.cell('Submitted, prices read on next run' + (r.notes ? ' (' + r.notes + ')' : ''), 'pb-muted'), window.PB.cell(''));
+      out.push(tr);
+    }
+    if (!out.length) { window.PB.msgRow(tb, 6, 'No practices found within 5 miles. See the wider area below.'); return; }
+    tb.replaceChildren(...out);
+  });
+
+  dash.draw('competitors-wider', (tb) => {
+    const c = window.PB.compRows();
+    if (c.state === 'loading') { tb.replaceChildren(); return; }
+    if (c.state !== 'ok') { window.PB.msgRow(tb, 6, 'The practice list could not be loaded.'); return; }
+    const flagged = window.PB.reported();
+    const out = c.rows.filter((r) => +r.miles > NEAR).map((r) => compTr(r, flagged.has(r.key)));
+    if (!out.length) { window.PB.msgRow(tb, 6, 'No other practices between 5 and 10 miles.'); return; }
+    tb.replaceChildren(...out);
+  });
+
+  dash.draw('wider-count', (el) => {
+    const c = window.PB.compRows();
+    if (c.state !== 'ok') { el.textContent = '—'; return; }
+    const w = c.rows.filter((r) => +r.miles > NEAR);
+    el.textContent = `(${w.length} practice${w.length === 1 ? '' : 's'}, ${w.filter(included).length} with prices)`;
+  });
+
+  dash.draw('report-practice', (sel) => {
+    const c = window.PB.compRows();
+    const keep = sel.value;
+    sel.replaceChildren(new Option('Choose a practice', ''), ...(c.state === 'ok' ? c.rows.slice().sort((a, b) => +a.miles - +b.miles) : [])
+      .map((r) => new Option(`${r.practice} (${r.group}, ${r.miles} mi)`, r.key)));
+    sel.value = keep;
+    if (sel.value !== keep) sel.value = '';
+  });
+
+  document.querySelectorAll('#report-form').forEach((form) => form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const show = (id) => ['rep-ok', 'rep-err', 'rep-pick'].forEach((x) => document.querySelectorAll('#' + x).forEach((el) => { el.hidden = x !== id; }));
+    const fd = new FormData(form);
+    const key = String(fd.get('key') || ''), issue = String(fd.get('issue') || '');
+    if (!key || !issue) { show('rep-pick'); return; }
+    const p = dash.data('practices'); const r = (p.status === 'ok' ? p.data : []).find((x) => x.key === key) || {};
+    try {
+      const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+      await db.collection(`data/users/${await user.id()}/feedback/reports`).add({
+        key, site_label: r.site_label || window.PB.site, practice: r.practice || '', group: r.group || '', miles: r.miles || '',
+        issue, correct: String(fd.get('correct') || '').trim(), notes: String(fd.get('notes') || '').trim(), submitted_at: new Date().toISOString() });
+      form.reset(); show('rep-ok');
+    } catch { show('rep-err'); }
+  }));
+
+  document.querySelectorAll('#add-competitor-form').forEach((form) => form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const show = (id) => ['add-ok', 'add-err', 'add-url'].forEach((x) => document.querySelectorAll('#' + x).forEach((el) => { el.hidden = x !== id; }));
+    const fd = new FormData(form);
+    const practice = String(fd.get('practice') || '').trim(), url = String(fd.get('url') || '').trim(), notes = String(fd.get('notes') || '').trim();
+    if (!practice) return;
+    if (!/^https?:\/\//i.test(url)) { show('add-url'); return; }
+    try {
+      const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+      await db.collection('data/shared/competitor_submissions').add({ site_label: window.PB.site, practice, url, notes, submitted_by: await user.id(), submitted_at: new Date().toISOString() });
+      form.reset(); show('add-ok');
+    } catch { show('add-err'); }
+  }));
+
+  // Tabs: Your local market | Market findings
+  const showTab = (id) => {
+    document.querySelectorAll('.pb-tab').forEach((b) => b.setAttribute('aria-selected', String(b.getAttribute('aria-controls') === id)));
+    document.querySelectorAll('.pb-panel').forEach((s) => { s.hidden = s.id !== id; });
+    document.querySelectorAll('#controls, #takeaway').forEach((el) => { el.hidden = id !== 'local'; });
+    if (dash.setLink) dash.setLink(id);
+  };
+  document.querySelectorAll('.pb-tab').forEach((b) => b.addEventListener('click', () => showTab(b.getAttribute('aria-controls'))));
+
+  const pctTxt = (v) => (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(v).toFixed(Math.abs(v) < 10 && v % 1 ? 1 : 0) + '%';
+  const bars = (el, rows, labelKey, noun) => {
+    const max = Math.max(5, ...rows.map((r) => Math.abs(+r.vs_market_pct)));
+    el.replaceChildren(...rows.map((r) => {
+      const v = +r.vs_market_pct;
+      const row = document.createElement('div'); row.className = 'pb-bar-row';
+      const lab = document.createElement('div'); lab.textContent = r[labelKey] + ' ';
+      const n = document.createElement('span'); n.className = 'pb-bar-n'; n.textContent = `(${r.practices})`; lab.append(n);
+      const track = document.createElement('div'); track.className = 'pb-bar-track';
+      const bar = document.createElement('div'); bar.className = 'pb-bar ' + (v >= 0 ? 'up' : 'down');
+      const w = Math.abs(v) / max * 50;
+      bar.style.width = w + '%'; bar.style.left = (v >= 0 ? 50 : 50 - w) + '%';
+      track.append(bar);
+      const val = document.createElement('div'); val.className = 'pb-bar-val'; val.textContent = v === 0 ? 'Market' : pctTxt(v);
+      val.dataset.source = el.dataset.source; val.dataset.field = 'vs_market_pct'; val.dataset.where = `${labelKey}=${encodeURIComponent(r[labelKey])}`;
+      row.title = v === 0 ? `${r[labelKey]}: in line with the market (${r.practices} ${noun})` : `${r[labelKey]}: typically ${Math.abs(v)}% ${v > 0 ? 'dearer' : 'cheaper'} than the market (${r.practices} ${noun})`;
+      row.append(lab, track, val);
+      return row;
+    }));
+  };
+  const loadingOr = (el, d, msg) => { if (d.status === 'loading') { el.replaceChildren(); return true; } if (d.status !== 'ok' || !d.data.length) { el.textContent = msg; return true; } return false; };
+
+  dash.draw('f-count', (el) => { const d = dash.data('fgroups'); el.textContent = d.status === 'ok' ? String(d.data.reduce((a, r) => a + (+r.practices || 0), 0)) : '—'; });
+  dash.draw('f-group-bars', (el) => { const d = dash.data('fgroups'); if (loadingOr(el, d, 'The group figures could not be loaded.')) return; bars(el, d.data, 'group', 'practices'); });
+  dash.draw('f-region-bars', (el) => { const d = dash.data('fregions'); if (loadingOr(el, d, 'The regional figures could not be loaded.')) return; bars(el, d.data, 'region', 'practices'); });
+
+  dash.draw('f-group-table', (tb) => {
+    const d = dash.data('fgroups');
+    if (d.status === 'loading') { tb.replaceChildren(); return; }
+    if (d.status !== 'ok') { window.PB.msgRow(tb, 11, 'The group figures could not be loaded.'); return; }
+    const F = window.PB.fmt, C = window.PB.cell;
+    tb.replaceChildren(...d.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = window.PB.enc(r.group);
+      tr.append(C(r.group), C(r.practices, 'num'), C(F(r['First consult']), 'num'),
+        C(r.consult_lowest ? `${F(r.consult_lowest)} to ${F(r.consult_highest)}` : '—', 'num pb-muted'),
+        C(F(r['Dog booster']), 'num'), C(F(r['Cat castration']), 'num'), C(F(r['Dog spay (10-25kg)']), 'num'), C(F(r['Dog dental (10-25kg)']), 'num'),
+        C(F(r['Dog euthanasia (10-25kg)']), 'num'), C(F(r['Dog individual cremation (10-25kg)']), 'num'), C(F(r['Prescription fee']), 'num'));
+      return tr;
+    }));
+  });
+
+  const itemGroups = (d) => (d.columns || Object.keys(d.data[0] || {})).filter((c) => !['item', 'market_median', 'practices'].includes(c));
+  dash.draw('f-item-head', (tr) => {
+    const d = dash.data('fitems');
+    const th = (t, cls) => { const e = document.createElement('th'); e.textContent = t; if (cls) e.className = cls; return e; };
+    if (d.status !== 'ok') { tr.replaceChildren(th('Item'), th('Market median', 'num')); return; }
+    tr.replaceChildren(th('Item'), th('Market median', 'num'), ...itemGroups(d).map((g) => th(g, 'pb-heat')));
+  });
+  dash.draw('f-item-rows', (tb) => {
+    const d = dash.data('fitems');
+    if (d.status === 'loading') { tb.replaceChildren(); return; }
+    if (d.status !== 'ok') { window.PB.msgRow(tb, 9, 'The item figures could not be loaded.'); return; }
+    const gs = itemGroups(d);
+    tb.replaceChildren(...d.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = window.PB.enc(r.item);
+      tr.append(window.PB.cell(r.item), window.PB.cell(window.PB.fmt(r.market_median), 'num'));
+      for (const g of gs) {
+        const td = document.createElement('td'); td.className = 'pb-heat';
+        const v = r[g] === '' || r[g] === null || r[g] === undefined ? null : +r[g];
+        td.textContent = v === null ? '' : v === 0 ? '0%' : pctTxt(v);
+        if (v !== null) {
+          const a = Math.min(Math.abs(v), 50) / 50 * 0.55 + 0.08;
+          td.style.background = v > 0 ? `rgba(228,113,110,${a})` : v < 0 ? `rgba(79,154,124,${a})` : 'transparent';
+          td.title = `${g}, ${r.item}: ${v === 0 ? 'in line with' : Math.abs(v) + '% ' + (v > 0 ? 'above' : 'below')} the market median of ${window.PB.fmt(r.market_median)}`;
+        }
+        tr.append(td);
+      }
+      return tr;
+    }));
+  });
+
+  dash.draw('f-tracking', (el) => {
+    const d = dash.data('ftracking');
+    if (d.status !== 'ok' || !d.data.length) { el.textContent = '—'; return; }
+    const t = d.data[0];
+    const since = new Date(t.tracking_since + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    el.textContent = +t.price_changes
+      ? `We've tracked ${t.practices_tracked} practices since ${since}. Each price change is listed by group below.`
+      : `We started tracking ${t.practices_tracked} practices on ${since}, so there's no history yet. Once prices are re-checked each week, this shows which groups change prices most often and whether they go up or down.`;
+  });
+  dash.draw('f-change-rows', (tb) => {
+    const d = dash.data('fchanges');
+    if (d.status === 'loading') { tb.replaceChildren(); return; }
+    if (d.status !== 'ok' || !d.data.length) { window.PB.msgRow(tb, 5, 'No price changes seen yet.'); return; }
+    const by = d3.group(d.data, (r) => r.group);
+    const rows = Array.from(by, ([g, rs]) => ({ g, n: new Set(rs.map((r) => r.practice_url)).size, up: rs.filter((r) => +r.new > +r.old).length, down: rs.filter((r) => +r.new < +r.old).length, med: d3.median(rs, (r) => +r.pct) }))
+      .sort((a, b) => b.n - a.n);
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.append(window.PB.cell(r.g), window.PB.cell(r.n, 'num'), window.PB.cell(r.up, 'num'), window.PB.cell(r.down, 'num'), window.PB.cell(r.med == null ? '—' : pctTxt(r.med), 'num'));
+      return tr;
+    }));
+  });
+
+  const ISSUE = { duplicate: 'listed more than once', wrong_group: 'wrong group', closed: 'closed or moved', not_competitor: 'not a competitor', wrong_link: 'wrong link', wrong_prices: 'prices look wrong', other: 'something else' };
+  dash.draw('my-reports', (ul) => {
+    const m = dash.data('myreports');
+    const rows = m.status === 'ok' ? m.data.slice().sort((a, b) => String(b.submitted_at).localeCompare(String(a.submitted_at))) : [];
+    ul.replaceChildren(...rows.map((r) => {
+      const li = document.createElement('li');
+      const s = document.createElement('span'); s.className = 'pb-rs ' + (r.resolved ? 'done' : 'open');
+      s.textContent = r.resolved ? '\u2714 Fixed' : '\u2691 Waiting';
+      const t = document.createElement('span');
+      t.textContent = `${r.practice} (${r.site_label}): ${ISSUE[r.issue] || r.issue}` + (r.resolved && r.resolution ? `. ${r.resolution}` : '');
+      li.append(s, t); return li;
+    }));
+  });
+
+  window.PB.pet = 'Dog (10-25kg)';
+  document.querySelectorAll('.pb-seg[aria-label="Which pet"] button').forEach((b) => b.addEventListener('click', () => {
+    window.PB.pet = b.dataset.pet;
+    document.querySelectorAll('.pb-seg[aria-label="Which pet"] button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    dash.draw('basket-line'); dash.draw('basket-bars');
+  }));
+  window.PB.basketRows = () => {
+    const d = dash.data('baskets'), b = dash.data('bench');
+    if (d.status !== 'ok' || b.status !== 'ok') return null;
+    const site = window.PB.current(b.data);
+    return d.data.filter((r) => r.site_label === site && r.pet === window.PB.pet).sort((a, c) => +a.total - +c.total);
+  };
+  dash.draw('basket-line', (el) => {
+    const rows = window.PB.basketRows();
+    if (!rows) { el.textContent = '—'; return; }
+    const you = rows.find((r) => r.is_client === '1'), loc = rows.filter((r) => r.is_client !== '1');
+    const pet = window.PB.pet === 'Cat' ? 'cat' : '10 to 25kg dog';
+    if (!loc.length) { el.textContent = 'Not enough local practices publish every item in the basket yet.'; return; }
+    const md = d3.median(loc, (r) => +r.total), F = window.PB.fmt;
+    if (!you) { el.textContent = `A typical year for a ${pet} costs ${F(loc[0].total)} to ${F(loc[loc.length - 1].total)} locally (median ${F(Math.round(md))}). We can't price it here yet because this practice's list doesn't show every item in the basket (see below).`; return; }
+    const rank = loc.filter((r) => +r.total < +you.total).length;
+    const diff = +you.total - md;
+    const B = (t) => { const e = document.createElement('b'); e.textContent = t; return e; };
+    const T = (t) => document.createTextNode(t);
+    el.replaceChildren(T(`A typical year for a ${pet} costs `), B(F(you.total)), T(' here, '),
+      B(`${F(Math.abs(Math.round(diff)))} ${diff >= 0 ? 'more' : 'less'}`), T(` than the local median of ${F(Math.round(md))}. `),
+      T(rank === 0 ? `That's the cheapest of the ${loc.length + 1} practices compared.` : rank === loc.length ? `That's the dearest of the ${loc.length + 1} practices compared.` : `${rank} of ${loc.length} local practices are cheaper.`));
+  });
+  dash.draw('basket-bars', (el) => {
+    const rows = window.PB.basketRows();
+    if (!rows || !rows.length) { el.replaceChildren(); return; }
+    const max = d3.max(rows, (r) => +r.total);
+    el.replaceChildren(...rows.map((r) => {
+      const row = document.createElement('div'); row.className = 'pb-bar-row' + (r.is_client === '1' ? ' pb-you' : '');
+      const lab = document.createElement('div');
+      if (r.is_client === '1') lab.textContent = 'Your practice';
+      else { lab.textContent = r.practice + ' '; const n = document.createElement('span'); n.className = 'pb-bar-n'; n.textContent = `${r.miles} mi`; lab.append(n); }
+      const track = document.createElement('div'); track.className = 'pb-bar-track';
+      const bar = document.createElement('div'); bar.className = 'pb-bar'; bar.style.width = (+r.total / max * 100) + '%'; track.append(bar);
+      const val = document.createElement('div'); val.className = 'pb-bar-val'; val.textContent = window.PB.fmt(r.total);
+      const F = window.PB.fmt;
+      row.title = `${r.is_client === '1' ? 'Your practice' : r.practice}: booster ${F(r.booster)}${r.kennel_cough ? ', kennel cough ' + F(r.kennel_cough) : ''}, consult ${F(r.consult)}, nail clip ${F(r.nail_clip)}, prescription ${F(r.prescription)}, a third of a dental ${F(r.dental_third)}`;
+      row.append(lab, track, val); return row;
+    }));
+  });
+  dash.draw('compliance', (el) => {
+    const d = dash.data('compliance'), b = dash.data('bench');
+    if (d.status !== 'ok' || b.status !== 'ok') { el.textContent = '—'; return; }
+    const site = window.PB.current(b.data);
+    const client = (b.data.find((r) => r.site_label === site) || {}).client || site.split(' - ')[0];
+    const rows = d.data.filter((r) => r.client === client);
+    const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+    if (!rows.length) { el.replaceChildren(mk('p', 'pb-muted', 'No check for this practice yet.')); return; }
+    if (rows.some((r) => r.status === 'Not readable')) { el.replaceChildren(mk('p', 'pb-muted', 'We can\u2019t read this practice\u2019s price list yet, so there\u2019s nothing to check. If they send us their prices we can load them in.')); return; }
+    const items = rows.filter((r) => r.status === 'Listed' || r.status === 'Missing');
+    const listed = items.filter((r) => r.status === 'Listed'), missing = items.filter((r) => r.status === 'Missing'), checks = rows.filter((r) => r.status === 'Check');
+    const score = mk('p', ''); score.append(mk('span', 'pb-score', `${listed.length} of ${items.length}`), document.createTextNode(' standard items found on the published list.'));
+    const parts = [score];
+    if (missing.length) { parts.push(mk('h3', '', 'Not found on the list')); const ul = mk('ul', 'pb-chips miss'); missing.forEach((r) => ul.append(mk('li', '', r.item))); parts.push(ul); }
+    if (checks.length) { parts.push(mk('h3', '', 'Worth checking')); const ul = mk('ul', ''); checks.forEach((r) => { const li = mk('li', ''); li.append(mk('b', '', r.item + ': '), document.createTextNode(r.detail)); ul.append(li); }); parts.push(ul); }
+    const det = mk('details', ''); det.append(mk('summary', 'pb-muted', `Items found (${listed.length})`)); const ok = mk('ul', 'pb-chips ok'); listed.forEach((r) => ok.append(mk('li', '', r.item + (r.detail ? ' (not offered)' : '')))); det.append(ok); parts.push(det);
+    el.replaceChildren(...parts);
+  });
+
+  // section tabs inside "Your local market"
+  const showSub = (id) => {
+    document.querySelectorAll('.pb-subtab').forEach((b) => b.setAttribute('aria-selected', String(b.getAttribute('aria-controls') === id)));
+    document.querySelectorAll('.pb-subpanel').forEach((s) => { s.hidden = s.id !== id; });
+    if (dash.setLink) dash.setLink(id);
+  };
+  document.querySelectorAll('.pb-subtab').forEach((b) => b.addEventListener('click', () => showSub(b.getAttribute('aria-controls'))));
+  document.querySelectorAll('.pb-tile').forEach((t) => t.addEventListener('click', () => {
+    showSub(t.dataset.goto);
+    document.querySelectorAll('.pb-subnav').forEach((n) => n.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  }));
+  const startHash = (location.hash || '').slice(1);
+  if (startHash === 'findings') showTab('findings');
+  else if (document.getElementById(startHash) && document.getElementById(startHash).classList.contains('pb-subpanel')) showSub(startHash);
+  let printHidden = [];
+  window.addEventListener('beforeprint', () => { printHidden = [...document.querySelectorAll('.pb-subpanel[hidden], .pb-panel[hidden]')]; printHidden.forEach((s) => { s.hidden = false; }); });
+  window.addEventListener('afterprint', () => { printHidden.forEach((s) => { s.hidden = true; }); printHidden = []; });
+
+  // headline tiles
+  const siteNow = () => { const b = dash.data('bench'); return b.status === 'ok' ? window.PB.current(b.data) : null; };
+  dash.draw('tile-practices', (el) => {
+    const p = dash.data('practices'), site = siteNow();
+    if (p.status !== 'ok' || !site) { el.textContent = '—'; return; }
+    el.textContent = String(p.data.filter((r) => r.site_label === site && +r.miles <= 5).length);
+  });
+  dash.draw('tile-practices-note', (el) => {
+    const p = dash.data('practices'), site = siteNow();
+    if (p.status !== 'ok' || !site) { el.textContent = ''; return; }
+    const near = p.data.filter((r) => r.site_label === site && +r.miles <= 5);
+    const priced = near.filter((r) => r.status === 'Prices published' || r.status === 'Group prices included').length;
+    el.textContent = `${priced} publish prices we can compare`;
+  });
+  const oppCounts = () => {
+    const b = dash.data('bench'), site = siteNow();
+    if (b.status !== 'ok' || !site) return null;
+    const rows = b.data.filter((r) => r.site_label === site);
+    const n = (k) => rows.filter((r) => r.opportunity === k).length;
+    return { market: n('Market it'), raise: n('Room to raise'), review: n('Review'), check: n('Check listing'), hasClient: rows.some((r) => r.client_price !== '' && r.client_price !== null) };
+  };
+  dash.draw('tile-opps', (el) => { const c = oppCounts(); el.textContent = !c ? '—' : c.hasClient ? String(c.market + c.raise + c.review + c.check) : '—'; });
+  dash.draw('tile-opps-note', (el) => { const c = oppCounts(); el.textContent = !c ? '' : c.hasClient ? `${c.market} to market, ${c.raise} room to raise, ${c.review} to review` : 'Needs this practice\u2019s own prices'; });
+  const yearRow = () => {
+    const d = dash.data('baskets'), site = siteNow();
+    if (d.status !== 'ok' || !site) return null;
+    const rows = d.data.filter((r) => r.site_label === site && r.pet === 'Dog (10-25kg)');
+    const loc = rows.filter((r) => r.is_client !== '1');
+    return { you: rows.find((r) => r.is_client === '1'), med: loc.length ? d3.median(loc, (r) => +r.total) : null, n: loc.length };
+  };
+  dash.draw('tile-year', (el) => { const y = yearRow(); el.textContent = y && y.you ? window.PB.fmt(Math.round(+y.you.total)) : '—'; });
+  dash.draw('tile-year-note', (el) => {
+    const y = yearRow();
+    if (!y) { el.textContent = ''; return; }
+    if (!y.you) { el.textContent = y.med ? `Local median ${window.PB.fmt(Math.round(y.med))}. Not priced here yet` : 'Not enough local prices yet'; return; }
+    if (!y.med) { el.textContent = 'Not enough local prices to compare'; return; }
+    const diff = Math.round(+y.you.total - y.med);
+    el.textContent = `${window.PB.fmt(Math.abs(diff))} ${diff >= 0 ? 'above' : 'below'} the local median of ${window.PB.fmt(Math.round(y.med))}`;
+  });
+  const listScore = () => {
+    const d = dash.data('compliance'), b = dash.data('bench'), site = siteNow();
+    if (d.status !== 'ok' || !site) return null;
+    const client = ((b.data || []).find((r) => r.site_label === site) || {}).client || site.split(' - ')[0];
+    const rows = d.data.filter((r) => r.client === client);
+    if (!rows.length || rows.some((r) => r.status === 'Not readable')) return { unreadable: true };
+    const items = rows.filter((r) => r.status === 'Listed' || r.status === 'Missing');
+    return { listed: items.filter((r) => r.status === 'Listed').length, total: items.length, checks: rows.filter((r) => r.status === 'Check').length };
+  };
+  dash.draw('tile-list', (el) => { const s = listScore(); el.textContent = !s || s.unreadable ? '—' : `${s.listed}/${s.total}`; });
+  dash.draw('tile-list-note', (el) => { const s = listScore(); el.textContent = !s ? '' : s.unreadable ? 'We can\u2019t read it yet' : `standard items listed${s.checks ? `, ${s.checks} to check` : ''}`; });
+
+  // market findings: typical year
+  dash.draw('f-year-line', (el) => {
+    const d = dash.data('fbaskets');
+    if (d.status !== 'ok' || !d.data.length) { el.textContent = '—'; return; }
+    const all = d.data.find((r) => r.kind === 'All practices'), gs = d.data.filter((r) => r.kind === 'Group' && r.dog_median !== '');
+    const rs = d.data.filter((r) => r.kind === 'Region' && r.dog_median !== '');
+    const F = window.PB.fmt, lo = gs[0], hi = gs[gs.length - 1], rlo = rs[0], rhi = rs[rs.length - 1];
+    const B = (t) => { const e = document.createElement('b'); e.textContent = t; return e; }, T = (t) => document.createTextNode(t);
+    el.replaceChildren(T('A typical year for a 10 to 25kg dog costs '), B(F(all.dog_median)), T(` across ${all.dog_practices} practices (a cat ${F(all.cat_median)}). `),
+      T(`By group it runs from ${F(lo.dog_median)} at ${lo.name} to ${F(hi.dog_median)} at ${hi.name}, `), B(F(+hi.dog_median - +lo.dog_median) + ' apart'),
+      T(`. By region, from ${F(rlo.dog_median)} in the ${rlo.name} to ${F(rhi.dog_median)} in the ${rhi.name}.`));
+  });
+  dash.draw('f-year-rows', (tb) => {
+    const d = dash.data('fbaskets');
+    if (d.status === 'loading') { tb.replaceChildren(); return; }
+    if (d.status !== 'ok') { window.PB.msgRow(tb, 5, 'The typical-year figures could not be loaded.'); return; }
+    const F = window.PB.fmt, C = window.PB.cell, out = [];
+    let kind = '';
+    for (const r of d.data) {
+      if (r.kind !== kind && r.kind !== 'All practices') { kind = r.kind; const tr = document.createElement('tr'); const th = document.createElement('th'); th.colSpan = 5; th.className = 'pb-groupcap'; th.textContent = kind === 'Group' ? 'By group' : 'By region'; tr.append(th); out.push(tr); }
+      const tr = document.createElement('tr'); tr.dataset.key = window.PB.enc(r.name);
+      if (r.kind === 'All practices') tr.className = 'pb-allrow';
+      tr.append(C(r.name), C(r.dog_median === '' ? '—' : F(r.dog_median), 'num'), C(r.dog_low === '' ? '—' : `${F(r.dog_low)} to ${F(r.dog_high)}`, 'num pb-muted'),
+        C(r.cat_median === '' ? '—' : F(r.cat_median), 'num'), C(r.dog_practices, 'num'));
+      out.push(tr);
+    }
+    tb.replaceChildren(...out);
+  });
+</script>
+
+<p class="pb-static-note">Snapshot of the Practice Made Purrfect price tool, built 18 December 2026. Reporting errors and adding competitors work on the <a href="https://claude.ai/artifact/1tESgB3xsGVJGUmhxsZJ6r">live dashboard</a>.</p>
+</div>
+</body>
+</html>
