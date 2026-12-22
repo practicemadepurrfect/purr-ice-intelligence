@@ -1,18 +1,18 @@
 kind,name,dog_practices,dog_median,dog_low,dog_high,cat_practices,cat_median
-All practices,All practices,379,405,226,535,386,334
-Group,Vets for Pets,36,349,226,437,47,294
-Group,VetPartners,48,369,294,447,44,313
+All practices,All practices,387,406,226,535,394,334
+Group,Vets for Pets,38,354,226,437,49,291
+Group,VetPartners,52,369,294,522,48,314
 Group,Linnaeus / AniCura,6,375,366,417,6,313
 Group,Medivet,90,378,294,515,90,297
-Group,IVC Evidensia,145,430,290,535,145,360
-Group,CVS,52,472,390,531,52,378
+Group,IVC Evidensia,146,430,290,535,146,360
+Group,CVS,53,472,390,531,53,378
 Region,North East,7,358,328,472,7,294
-Region,North West,56,369,294,502,57,318
+Region,North West,57,369,294,502,58,317
 Region,Eastern,16,370,302,535,15,299
 Region,Wales,5,382,350,390,5,310
-Region,Yorkshire and the Humber,32,398,305,466,29,347
-Region,London,67,400,300,535,67,323
+Region,Yorkshire and the Humber,33,398,305,466,31,347
+Region,London,71,401,300,535,70,322
 Region,Scotland,29,412,296,483,32,342
 Region,South West,37,417,322,483,38,357
 Region,East Midlands,9,420,347,473,10,350
-Region,South East,97,447,311,534,100,372
+Region,South East,99,447,311,534,102,372
