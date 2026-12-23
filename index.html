@@ -24,9 +24,6 @@ html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); fon
 .dash-select { font: inherit; font-size: 15px; color: var(--color-fg); background-color: #fff; border: 1px solid var(--color-border-line); border-radius: 8px; padding: 8px 32px 8px 10px; min-width: 16rem; appearance: auto; }
 .dash-skeleton { position: relative; color: transparent !important; }
 .dash-skeleton::after { content: ""; position: absolute; left: 0; top: 30%; width: 60%; height: 40%; border-radius: 6px; background: #ececea; }
-/* needs the live dashboard */
-#report-error, #add-competitor, .pb-report, .pb-flag { display: none !important; }
-#competitors table th:last-child, #competitors table td:last-child { display: none; }
 .pb-static-note { margin-top: 18px; font-size: 12.5px; color: var(--color-fg-muted); text-align: center; }
 .pb-static-note a { color: inherit; }
 </style>
@@ -62,7 +59,21 @@ html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); fon
     colors: ['#82cdb1', '#e4716e', '#414141', '#8f8f8f'],
     calc: () => {}, loader: () => {}, refresh: () => {}, params: () => ({}), setParams: () => {}, resetParams: () => {},
   };
-  window.claude = { use: () => Promise.reject(new Error('Only available on the live dashboard')) };
+  // Saving: the page's two forms go to Netlify Forms instead of the dashboard's store.
+  const FORMS = { 'feedback/reports': 'price-report', 'competitor_submissions': 'competitor-add' };
+  const post = (formName, row) => {
+    const body = new URLSearchParams({ 'form-name': formName });
+    Object.entries(row).forEach(([k, v]) => body.append(k, v == null ? '' : String(v)));
+    return fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() })
+      .then((r) => { if (!r.ok) throw new Error('Form not saved (' + r.status + ')'); return { id: 'netlify' }; });
+  };
+  const db = { collection: (path) => ({ add: (row) => {
+    const hit = Object.keys(FORMS).find((k) => path.endsWith(k));
+    return hit ? post(FORMS[hit], row) : Promise.reject(new Error('Not saved on the website'));
+  } }) };
+  window.claude = { use: (what) => what === 'db' ? Promise.resolve(db)
+    : what === 'user' ? Promise.resolve({ id: () => Promise.resolve('website visitor') })
+    : Promise.reject(new Error('Only available on the live dashboard')) };
 })();
 </script>
 </head>
@@ -1180,7 +1191,9 @@ html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); fon
   });
 </script>
 
-<p class="pb-static-note">Snapshot of the Practice Made Purrfect price tool, built 22 December 2026. Reporting errors and adding competitors work on the <a href="https://claude.ai/artifact/1tESgB3xsGVJGUmhxsZJ6r">live dashboard</a>.</p>
+<p class="pb-static-note">Practice Made Purrfect price tool, data as at 23 December 2026.</p>
 </div>
+<form name="price-report" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="key"><input name="site_label"><input name="practice"><input name="group"><input name="miles"><input name="issue"><input name="correct"><input name="notes"><input name="submitted_at"></form>
+<form name="competitor-add" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="site_label"><input name="practice"><input name="url"><input name="notes"><input name="submitted_by"><input name="submitted_at"></form>
 </body>
 </html>
